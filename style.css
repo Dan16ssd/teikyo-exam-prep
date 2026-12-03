@@ -104,3 +104,8 @@ svg .f5{fill:rgba(120,70,170,.35)}
 svg .f6{fill:rgba(29,36,51,.75)}
 svg .sq-tp{fill:#b4232c}svg .sq-fn{fill:#e8a0a4}svg .sq-fp{fill:#e0782f}svg .sq-n{fill:#dfe3ea}
 @media(max-width:860px){.fcard{grid-template-columns:1fr}.sliders label{grid-template-columns:120px 1fr}}
+/* Lao mode */
+body.lo{font-family:"Noto Sans Lao","Phetsarath OT","Saysettha OT","Leelawadee UI",system-ui,sans-serif;line-height:1.8}
+body.lo .en{display:none!important}
+body:not(.lo) .lo{display:none!important}
+.langbtn{margin-left:14px;background:#e0782f;color:#fff;border:0;border-radius:6px;padding:6px 14px;font:700 14px "Noto Sans Lao",system-ui,sans-serif;cursor:pointer}

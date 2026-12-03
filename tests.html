@@ -4,22 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Practice Tests — Teikyo Exchange Exam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="wide">
-<div class="topnav"><a href="index.html">Lessons</a><a href="formulas.html">Formula explainer</a><a href="tests.html" class="on">Practice tests</a></div>
+<div class="topnav"><a href="index.html" data-lo="ບົດຮຽນ">Lessons</a><a href="formulas.html" data-lo="ອະທິບາຍສູດ">Formula explainer</a><a href="tests.html" class="on" data-lo="ບົດທົດສອບ">Practice tests</a></div>
 <main class="solo">
 <div id="pbar"><div class="pbar-track"><div id="pbar-fill"></div></div><span id="pbar-text"></span></div>
 <div id="home">
-<p class="kicker">Practice tests</p>
-<h1>Test yourself</h1>
-<p class="lede">There are 6 topic tests (about 95 questions), a mixed mock test that draws 20 new random questions every time, and a number drill that never runs out. A test counts as <strong>passed at 80%</strong>. Your best scores are saved in this browser.</p>
+<p class="kicker" data-lo="ບົດທົດສອບ">Practice tests</p>
+<h1 data-lo="ທົດສອບຕົນເອງ">Test yourself</h1>
+<p class="lede" data-lo="ມີບົດທົດສອບ 6 ຫົວຂໍ້ (ປະມານ 95 ຂໍ້), ບົດສອບເສັງທົດລອງແບບປະສົມທີ່ສຸ່ມ 20 ຂໍ້ໃໝ່ທຸກເທື່ອ, ແລະ ແບບຝຶກຄິດໄລ່ທີ່ບໍ່ມີວັນໝົດ. ບົດທົດສອບຖືວ່າ&lt;strong&gt;ຜ່ານເມື່ອໄດ້ 80%&lt;/strong&gt;. ຄະແນນດີທີ່ສຸດຖືກບັນທຶກໄວ້ໃນບຣາວເຊີນີ້. ຄໍາຖາມເປັນພາສາອັງກິດ ເພາະການສອບເສັງ ແລະ ການຮຽນທີ່ຍີ່ປຸ່ນເປັນພາສາອັງກິດ.">There are 6 topic tests (about 95 questions), a mixed mock test that draws 20 new random questions every time, and a number drill that never runs out. A test counts as <strong>passed at 80%</strong>. Your best scores are saved in this browser.</p>
 <div id="cards" class="cards"></div>
-<p class="muted">How to use: take each topic test once. For every red answer, read the explanation and go back to that lesson. Retake until you pass, then do the mixed test and 30+ drill problems a day.</p>
-<p><button id="resetT">Reset all test scores</button></p>
+<p class="muted" data-lo="ວິທີໃຊ້: ເຮັດແຕ່ລະບົດທົດສອບໜຶ່ງເທື່ອ. ຂໍ້ທີ່ຜິດ (ສີແດງ) ໃຫ້ອ່ານຄໍາອະທິບາຍ ແລະ ກັບໄປອ່ານບົດຮຽນນັ້ນ. ເຮັດຄືນຈົນຜ່ານ, ແລ້ວເຮັດບົດປະສົມ ແລະ ແບບຝຶກຄິດໄລ່ 30 ຂໍ້ຂຶ້ນໄປຕໍ່ມື້.">How to use: take each topic test once. For every red answer, read the explanation and go back to that lesson. Retake until you pass, then do the mixed test and 30+ drill problems a day.</p>
+<p><button id="resetT" data-lo="ລຶບຄະແນນທັງໝົດ">Reset all test scores</button></p>
 </div>
 <div id="stage" hidden></div>
 </main>
+<script src="lang.js"></script>
 <script src="bank.js"></script>
 <script src="tests.js"></script>
 </body>

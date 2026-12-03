@@ -8,39 +8,42 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
   onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}]})"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="topnav"><a href="index.html" class="on">Lessons</a><a href="formulas.html">Formula explainer</a><a href="tests.html">Practice tests</a></div>
+<div class="topnav"><a href="index.html" class="on" data-lo="ບົດຮຽນ">Lessons</a><a href="formulas.html" data-lo="ອະທິບາຍສູດ">Formula explainer</a><a href="tests.html" data-lo="ບົດທົດສອບ">Practice tests</a></div>
 <nav id="toc">
   <div class="brand">Teikyo Prep</div>
   <div id="countdown"></div>
-  <a href="#exam">0 · The exam</a>
-  <a href="#plan">1 · 4-day plan</a>
-  <a href="#math" data-u="m">2 · Mathematics<i class="mini"><b></b></i></a>
-  <a href="#stats" data-u="s">3 · Statistics<i class="mini"><b></b></i></a>
-  <a href="#metrics" data-u="e">4 · Econometrics<i class="mini"><b></b></i></a>
-  <a href="#econ" data-u="g">5 · General Economics<i class="mini"><b></b></i></a>
-  <a href="#english" data-u="i">6 · English &amp; interview<i class="mini"><b></b></i></a>
-  <a href="#mock">7 · Mock exam</a>
-  <a href="formulas.html"><b>→ Formula explainer (visual)</b></a>
-  <a href="tests.html"><b>→ Practice tests</b></a>
-  <a href="#sheet">8 · Formula sheet</a>
-  <a href="#tactics">9 · Exam-day tactics</a>
+  <a href="#exam"><span data-lo="0 · ກ່ຽວກັບການສອບເສັງ">0 · The exam</span></a>
+  <a href="#plan"><span data-lo="1 · ແຜນ 4 ມື້">1 · 4-day plan</span></a>
+  <a href="#math" data-u="m"><span data-lo="2 · ຄະນິດສາດ">2 · Mathematics</span><i class="mini"><b></b></i></a>
+  <a href="#stats" data-u="s"><span data-lo="3 · ສະຖິຕິ">3 · Statistics</span><i class="mini"><b></b></i></a>
+  <a href="#metrics" data-u="e"><span data-lo="4 · ເສດຖະມິຕິ">4 · Econometrics</span><i class="mini"><b></b></i></a>
+  <a href="#econ" data-u="g"><span data-lo="5 · ເສດຖະສາດທົ່ວໄປ">5 · General Economics</span><i class="mini"><b></b></i></a>
+  <a href="#english" data-u="i"><span data-lo="6 · ພາສາອັງກິດ ແລະ ການສໍາພາດ">6 · English &amp; interview</span><i class="mini"><b></b></i></a>
+  <a href="#mock"><span data-lo="7 · ບົດສອບເສັງທົດລອງ">7 · Mock exam</span></a>
+  <a href="formulas.html"><b data-lo="→ ອະທິບາຍສູດ (ພາບ)">→ Formula explainer (visual)</b></a>
+  <a href="tests.html"><b data-lo="→ ບົດທົດສອບ">→ Practice tests</b></a>
+  <a href="#sheet"><span data-lo="8 · ສູດລວມ 1 ໜ້າ">8 · Formula sheet</span></a>
+  <a href="#tactics"><span data-lo="9 · ເຕັກນິກມື້ສອບເສັງ">9 · Exam-day tactics</span></a>
 </nav>
 
 <main>
 <div id="pbar"><div class="pbar-track"><div id="pbar-fill"></div></div><span id="pbar-text">0%</span></div>
 <header>
-  <p class="kicker">NUOL · Faculty of Economics &amp; Business Management → Teikyo University (Japan)</p>
-  <h1>Learning materials for the selection exam</h1>
-  <p class="lede">Exam: <strong>Monday 7 December 2026</strong>. Exchange: 2 semesters from <strong>September 2027</strong>, Hachioji Campus, all lectures in English.
+  <p class="kicker" data-lo="ມຊ · ຄະນະເສດຖະສາດ ແລະ ບໍລິຫານທຸລະກິດ → Teikyo University (ຍີ່ປຸ່ນ)">NUOL · Faculty of Economics &amp; Business Management → Teikyo University (Japan)</p>
+  <h1 data-lo="ບົດຮຽນກຽມສອບເສັງຄັດເລືອກ">Learning materials for the selection exam</h1>
+  <p class="lede en">Exam: <strong>Monday 7 December 2026</strong>. Exchange: 2 semesters from <strong>September 2027</strong>, Hachioji Campus, all lectures in English.
   These lessons teach exactly what the faculty letter says you will be judged on: <em>General Economics, Econometrics, Mathematics, Statistics</em>, plus English. Each lesson explains the idea first (<em>Understand it</em>), then gives worked examples to solve yourself. Tick a lesson's box when you can do its examples without looking, and the progress bar fills. Progress is saved in this browser.</p>
+<p class="lede lo">ສອບເສັງ: <strong>ວັນຈັນ ທີ 7 ທັນວາ 2026</strong>. ໂຄງການແລກປ່ຽນ: 2 ພາກຮຽນ ເລີ່ມ <strong>ເດືອນກັນຍາ 2027</strong>, ວິທະຍາເຂດ Hachioji, ສອນເປັນພາສາອັງກິດທັງໝົດ. ບົດຮຽນເຫຼົ່ານີ້ສອນສິ່ງທີ່ໜັງສືແຈ້ງການກໍານົດໄວ້ພໍດີ: <em>ເສດຖະສາດທົ່ວໄປ, ເສດຖະມິຕິ, ຄະນິດສາດ, ສະຖິຕິ</em> ແລະ ພາສາອັງກິດ. ແຕ່ລະບົດອະທິບາຍແນວຄິດກ່ອນ (<em>ເຂົ້າໃຈມັນ</em>) ແລ້ວມີຕົວຢ່າງໃຫ້ແກ້ເອງ. ໝາຍ ✓ ບົດຮຽນເມື່ອທ່ານເຮັດຕົວຢ່າງໄດ້ໂດຍບໍ່ເບິ່ງຄໍາຕອບ, ແຖບຄວາມຄືບໜ້າຈະເພີ່ມຂຶ້ນ. ຄໍາສັບວິຊາການ ແລະ ສູດຍັງເປັນພາສາອັງກິດ ເພາະການສອບເສັງ ແລະ ການຮຽນທີ່ຍີ່ປຸ່ນເປັນພາສາອັງກິດ.</p>
 </header>
 
 <!-- ============================================================ -->
 <section id="exam">
-<h2>0 · What this exam actually is</h2>
+<h2 data-lo="0 · ການສອບເສັງນີ້ແມ່ນຫຍັງແທ້">0 · What this exam actually is</h2>
+<div class="en">
 <p>Source: NUOL Office of International Relations, letter No. 1562 dated 30 Nov 2026, based on the MOU between NUOL and Teikyo University (renewed 11 Nov 2025).</p>
 <table>
 <tr><th>Item</th><th>Detail</th></tr>
@@ -51,11 +54,25 @@
 </table>
 <div class="callout warn"><strong>About past papers:</strong> no past papers for this selection exam are published anywhere online. It is written by your own faculty. Faculty-written selection tests almost always pull from the core courses you already took in years 1–2: Principles of Micro/Macro, Math for Economists, Statistics I, and Intro Econometrics. So these lessons train <em>those</em> problem types. Two things are worth doing today: ask a senior who went on TAEP before (NUOL students have gone since 2014) what format they got, and ask the faculty office whether the test is written-only or also has an interview.</div>
 <div class="callout"><strong>The scoring reality:</strong> most students can define terms. What gets you ranked in the top 15 is (a) <em>calculating</em> correctly and fast (equilibrium, elasticity, optimisation, regression coefficients, test statistics) and (b) <em>explaining in English</em>. These lessons put most of their weight on those two.</div>
+</div>
+<div class="lo">
+<p>ທີ່ມາ: ໜັງສືແຈ້ງການຂອງຫ້ອງການສົ່ງເສີມ ແລະ ພົວພັນຕ່າງປະເທດ ມະຫາວິທະຍາໄລແຫ່ງຊາດ ເລກທີ 1562, ລົງວັນທີ 30 ພະຈິກ 2026, ອີງຕາມບົດບັນທຶກຄວາມເຂົ້າໃຈ (MOU) ລະຫວ່າງ ມຊ ແລະ Teikyo University (ຕໍ່ອາຍຸວັນທີ 11 ພະຈິກ 2025).</p>
+<table>
+<tr><th>ຫົວຂໍ້</th><th>ລາຍລະອຽດ</th></tr>
+<tr><td>ໂຄງການ</td><td>TAEP (Teikyo University Asia Exchange Program) ດໍາເນີນໂດຍຄະນະເສດຖະສາດຂອງ Teikyo ທີ່ວິທະຍາເຂດ Hachioji, ໂຕກຽວ. ເລີ່ມແຕ່ປີ 2014, ມີມະຫາວິທະຍາໄລຄູ່ຮ່ວມມືໃນ 7 ປະເທດອາຊີຕາເວັນອອກສຽງໃຕ້, ທຸກວິຊາສອນເປັນພາສາອັງກິດ.</td></tr>
+<tr><td>ຈໍານວນ</td><td>ຄະນະຈະສະເໜີ <strong>10–15 ຄົນ</strong>. ທ່ານແຂ່ງຂັນເພື່ອອັນດັບ, ສະນັ້ນຕ້ອງໄດ້ຄະແນນສູງກວ່າຄົນອື່ນ ບໍ່ແມ່ນພຽງແຕ່ຜ່ານ.</td></tr>
+<tr><td>ເງື່ອນໄຂ</td><td>(1) ນັກສຶກສາປີ 2, ຄະແນນສະເລ່ຍ (GPA) ≥ 3.00 &nbsp;(2) ເວົ້າ ແລະ ຂຽນພາສາອັງກິດໄດ້ດີ &nbsp;(3) ມີຄວາມຮູ້ດ້ານ General Economics, Econometrics, Mathematics, Statistics &nbsp;(4) ສຸຂະພາບດີ</td></tr>
+<tr><td>ຫຼັງສອບເສັງ</td><td>ຄະນະສົ່ງລາຍຊື່ (PDF + Word) ແລະ ໃບຄະແນນ ໃຫ້ຫ້ອງການພົວພັນຕ່າງປະເທດ (ຫ້ອງ 107) <strong>ພາຍໃນວັນທີ 17 ທັນວາ 2026</strong>. Teikyo ເປັນຜູ້ຄັດເລືອກສຸດທ້າຍ ແລະ ແຈ້ງຜົນຜ່ານ ມຊ.</td></tr>
+</table>
+<div class="callout warn"><strong>ກ່ຽວກັບຂໍ້ສອບເກົ່າ:</strong> ບໍ່ມີຂໍ້ສອບເກົ່າຂອງການຄັດເລືອກນີ້ເຜີຍແຜ່ຢູ່ໃນອິນເຕີເນັດ, ຂໍ້ສອບອອກໂດຍຄະນະຂອງທ່ານເອງ. ຂໍ້ສອບຄັດເລືອກທີ່ຄະນະອອກເອງ ມັກດຶງມາຈາກວິຊາຫຼັກທີ່ທ່ານຮຽນແລ້ວໃນປີ 1–2: ຫຼັກເສດຖະສາດຈຸລະພາກ/ມະຫາພາກ, ຄະນິດສາດສໍາລັບນັກເສດຖະສາດ, ສະຖິຕິ I ແລະ ເສດຖະມິຕິເບື້ອງຕົ້ນ. ບົດຮຽນເຫຼົ່ານີ້ຈຶ່ງຝຶກໂຈດ<em>ປະເພດນັ້ນ</em>. ສິ່ງທີ່ຄວນເຮັດມື້ນີ້: ຖາມອ້າຍເອື້ອຍທີ່ເຄີຍໄປ TAEP (ນັກສຶກສາ ມຊ ໄປມາແຕ່ປີ 2014) ວ່າຂໍ້ສອບເປັນແບບໃດ, ແລະ ຖາມຫ້ອງການຄະນະວ່າມີແຕ່ຂຽນ ຫຼື ມີສໍາພາດນໍາ.</div>
+<div class="callout"><strong>ຄວາມຈິງຂອງການໃຫ້ຄະແນນ:</strong> ນັກສຶກສາສ່ວນຫຼາຍໃຫ້ຄໍານິຍາມໄດ້. ສິ່ງທີ່ເຮັດໃຫ້ທ່ານຕິດ 15 ອັນດັບທໍາອິດແມ່ນ (ກ) <em>ຄິດໄລ່</em>ຖືກ ແລະ ໄວ (ຈຸດດຸນຍະພາບ, ຄວາມຢືດຢຸ່ນ, ການຫາຄ່າເໝາະສົມ, ສໍາປະສິດ regression, ຄ່າສະຖິຕິທົດສອບ) ແລະ (ຂ) <em>ອະທິບາຍເປັນພາສາອັງກິດ</em>ໄດ້. ບົດຮຽນເຫຼົ່ານີ້ເນັ້ນສອງຢ່າງນີ້ເປັນຫຼັກ.</div>
+</div>
 </section>
 
 <!-- ============================================================ -->
 <section id="plan">
-<h2>1 · The 4-day plan (3–6 Dec)</h2>
+<h2 data-lo="1 · ແຜນ 4 ມື້ (3–6 ທັນວາ)">1 · The 4-day plan (3–6 Dec)</h2>
+<div class="en">
 <table class="plan">
 <tr><th>Day</th><th>Morning (3h)</th><th>Afternoon (3h)</th><th>Evening (1.5h)</th></tr>
 <tr><td><strong>Thu 3</strong></td><td>§2 Math: derivatives, optimisation, Lagrange</td><td>§5 Micro: equilibrium, elasticity, tax, monopoly</td><td>§6 Write your 60-second self-introduction and say it aloud 5×</td></tr>
@@ -63,15 +80,27 @@
 <tr><td><strong>Sat 5</strong></td><td>§4 Econometrics: OLS by hand, interpretation</td><td>§4 Assumptions &amp; violations; §2 matrices</td><td>§6 Practise 8 interview answers out loud</td></tr>
 <tr><td><strong>Sun 6</strong></td><td>§7 Mock exam, timed, closed book (2h)</td><td>Mark it. Re-do every wrong question from its section.</td><td>Read §8 formula sheet twice. Sleep by 22:00.</td></tr>
 </table>
-<p class="muted">Rule: never "read" a worked example. Cover the solution, solve it yourself, then compare.</p>
+<p class="muted en">Rule: never "read" a worked example. Cover the solution, solve it yourself, then compare.</p>
+</div>
+<div class="lo">
+<table class="plan">
+<tr><th>ມື້</th><th>ຕອນເຊົ້າ (3 ຊມ)</th><th>ຕອນບ່າຍ (3 ຊມ)</th><th>ຕອນແລງ (1.5 ຊມ)</th></tr>
+<tr><td><strong>ພະຫັດ 3</strong></td><td>§2 ຄະນິດສາດ: ອະນຸພັນ, ການຫາຄ່າເໝາະສົມ, Lagrange</td><td>§5 ຈຸລະພາກ: ດຸນຍະພາບ, ຄວາມຢືດຢຸ່ນ, ພາສີ, ຜູ້ຜູກຂາດ</td><td>§6 ຂຽນການແນະນໍາຕົວ 60 ວິນາທີ ແລະ ເວົ້າອອກສຽງ 5 ເທື່ອ</td></tr>
+<tr><td><strong>ສຸກ 4</strong></td><td>§3 ສະຖິຕິ: ພັນລະນາ, ຄວາມເປັນໄປໄດ້, ການແຈກຢາຍ</td><td>§3 ການອະນຸມານ: CI, ການທົດສອບສົມມຸດຕິຖານ (ເຮັດທຸກຕົວຢ່າງ)</td><td>§5 ມະຫາພາກ: GDP, ຕົວຄູນ, ນະໂຍບາຍ</td></tr>
+<tr><td><strong>ເສົາ 5</strong></td><td>§4 ເສດຖະມິຕິ: OLS ດ້ວຍມື, ການຕີຄວາມໝາຍ</td><td>§4 ສົມມຸດຕິຖານ ແລະ ການລະເມີດ; §2 ມາຕຣິກ</td><td>§6 ຝຶກຕອບຄໍາຖາມສໍາພາດ 8 ຂໍ້ ອອກສຽງ</td></tr>
+<tr><td><strong>ອາທິດ 6</strong></td><td>§7 ສອບເສັງທົດລອງ, ຈັບເວລາ, ປິດປຶ້ມ (2 ຊມ)</td><td>ກວດຄະແນນ. ເຮັດຂໍ້ທີ່ຜິດຄືນໃໝ່ຈາກບົດຂອງມັນ.</td><td>ອ່ານ §8 ສູດລວມ 2 ເທື່ອ. ນອນກ່ອນ 22:00.</td></tr>
+</table>
+<p class="muted">ກົດ: ຢ່າພຽງແຕ່ “ອ່ານ” ຕົວຢ່າງ. ປິດຄໍາຕອບ, ແກ້ເອງກ່ອນ, ແລ້ວຈຶ່ງປຽບທຽບ. ໃຊ້ໜ້າ <a href="tests.html">ບົດທົດສອບ</a> ທຸກແລງ.</p>
+</div>
 </section>
 
 <!-- ============================================================ -->
 <section id="math">
-<h2>2 · Mathematics for economics</h2>
+<h2 data-lo="2 · ຄະນິດສາດສໍາລັບເສດຖະສາດ">2 · Mathematics for economics</h2>
 
-<h3><label><input type="checkbox" data-k="m1"> 2.1 Derivative rules you must do without thinking</label></h3>
-<div class="learn"><span class="tag">Understand it</span>A derivative answers one question: <em>if I change x by a tiny amount, how much does y change?</em> It is the slope of the curve at a point. In economics we almost never care about totals alone; we care about the <strong>next unit</strong>. Should the firm produce one more bag of rice? Compare the extra revenue (marginal revenue, the derivative of TR) with the extra cost (marginal cost, the derivative of TC). That is why every "marginal" concept in your economics courses is simply a derivative. Learn the five rules below until you can apply them without looking, because every later lesson uses them.</div>
+<h3><label><input type="checkbox" data-k="m1"> <span data-lo="2.1 ກົດການຫາອະນຸພັນທີ່ຕ້ອງເຮັດໄດ້ໂດຍບໍ່ຕ້ອງຄິດ">2.1 Derivative rules you must do without thinking</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>A derivative answers one question: <em>if I change x by a tiny amount, how much does y change?</em> It is the slope of the curve at a point. In economics we almost never care about totals alone; we care about the <strong>next unit</strong>. Should the firm produce one more bag of rice? Compare the extra revenue (marginal revenue, the derivative of TR) with the extra cost (marginal cost, the derivative of TC). That is why every "marginal" concept in your economics courses is simply a derivative. Learn the five rules below until you can apply them without looking, because every later lesson uses them.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ອະນຸພັນ (derivative) ຕອບຄໍາຖາມດຽວ: <em>ຖ້າ x ປ່ຽນແປງໜ້ອຍໜຶ່ງ, y ຈະປ່ຽນແປງເທົ່າໃດ?</em> ມັນຄືຄວາມຊັນ (slope) ຂອງເສັ້ນສະແດງຢູ່ຈຸດນັ້ນ. ໃນເສດຖະສາດ ເຮົາສົນໃຈ<strong>ໜ່ວຍຕໍ່ໄປ</strong>ສະເໝີ: ບໍລິສັດຄວນຜະລິດເຂົ້າເພີ່ມອີກໜຶ່ງຖົງບໍ? ໃຫ້ປຽບທຽບລາຍຮັບເພີ່ມ (MR = ອະນຸພັນຂອງ TR) ກັບຕົ້ນທຶນເພີ່ມ (MC = ອະນຸພັນຂອງ TC). ສະນັ້ນທຸກແນວຄິດ “marginal” ກໍຄືອະນຸພັນ. ຈົ່ງຈື່ກົດ 5 ຂໍ້ລຸ່ມນີ້ໃຫ້ຂຶ້ນໃຈ ເພາະທຸກບົດຕໍ່ໄປຕ້ອງໃຊ້.</div>
 <table>
 <tr><th>Rule</th><th>Formula</th></tr>
 <tr><td>Power</td><td>\( \frac{d}{dx}x^n = nx^{n-1} \)</td></tr>
@@ -82,8 +111,9 @@
 </table>
 <p>The economics meaning: <strong>marginal = derivative</strong>. MC = dTC/dQ, MR = dTR/dQ, MPL = ∂Q/∂L, MU = ∂U/∂x.</p>
 
-<h3><label><input type="checkbox" data-k="m2"> 2.2 Optimisation (one variable)</label></h3>
-<div class="learn"><span class="tag">Understand it</span>At the top of a hill the ground is flat, and the same is true at the bottom of a valley. So the highest or lowest point of a function is where the slope is zero: f'(x) = 0. That alone doesn't tell you hill or valley. The second derivative does: if the slope is <em>falling</em> (f'' &lt; 0) you are at a hill top (maximum); if it is <em>rising</em> (f'' &gt; 0) you are at a valley floor (minimum). Firms maximise profit and minimise cost, so this two-step test is the most-used tool in the whole exam.</div>
+<h3><label><input type="checkbox" data-k="m2"> <span data-lo="2.2 ການຫາຄ່າເໝາະສົມ (ຕົວແປດຽວ)">2.2 Optimisation (one variable)</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>At the top of a hill the ground is flat, and the same is true at the bottom of a valley. So the highest or lowest point of a function is where the slope is zero: f'(x) = 0. That alone doesn't tell you hill or valley. The second derivative does: if the slope is <em>falling</em> (f'' &lt; 0) you are at a hill top (maximum); if it is <em>rising</em> (f'' &gt; 0) you are at a valley floor (minimum). Firms maximise profit and minimise cost, so this two-step test is the most-used tool in the whole exam.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ຢູ່ຈອມພູ ພື້ນດິນຮາບພຽງ, ຢູ່ກົ້ນຮ່ອມກໍເຊັ່ນກັນ. ສະນັ້ນຈຸດສູງສຸດ ຫຼື ຕໍ່າສຸດ ແມ່ນບ່ອນທີ່ຄວາມຊັນເທົ່າກັບສູນ: f′(x) = 0. ແຕ່ມັນບໍ່ບອກວ່າແມ່ນຈອມພູ ຫຼື ຮ່ອມ. ອະນຸພັນຂັ້ນສອງບອກໄດ້: ຖ້າ f″ &lt; 0 (ຄວາມຊັນກໍາລັງຫຼຸດ) ແມ່ນຄ່າສູງສຸດ (maximum); ຖ້າ f″ &gt; 0 ແມ່ນຄ່າຕໍ່າສຸດ (minimum). ບໍລິສັດຊອກຫາກໍາໄລສູງສຸດ ແລະ ຕົ້ນທຶນຕໍ່າສຸດ, ສະນັ້ນວິທີ 2 ຂັ້ນຕອນນີ້ແມ່ນເຄື່ອງມືທີ່ໃຊ້ຫຼາຍທີ່ສຸດໃນການສອບເສັງ.</div>
 <p>Step 1: set \(f'(x)=0\). Step 2: check \(f''(x)\): positive means minimum, negative means maximum.</p>
 <div class="ex"><p class="q">Find and classify the stationary point of \( f(x) = 3x^2 - 12x + 5 \).</p>
 <details><summary>Solution</summary><p>\(f'(x)=6x-12=0 \Rightarrow x=2\). \(f''(x)=6>0\), so it is a <strong>minimum</strong>. \(f(2)=12-24+5=-7\).</p></details></div>
@@ -91,15 +121,17 @@
 <div class="ex"><p class="q">A firm has TR = 100Q − 2Q² and TC = 10 + 20Q. Find profit-maximising Q, P and profit.</p>
 <details><summary>Solution</summary><p>\(\pi = 100Q-2Q^2-10-20Q\). \(\pi' = 80-4Q=0 \Rightarrow Q=20\). \(\pi''=-4<0\) so it is a max. Price comes from TR = PQ, so P = 100 − 2Q = <strong>60</strong>. Profit = 1200 − 410 = <strong>790</strong>. (Same as MR = MC: 100 − 4Q = 20.)</p></details></div>
 
-<h3><label><input type="checkbox" data-k="m3"> 2.3 Partial derivatives &amp; production functions</label></h3>
-<div class="learn"><span class="tag">Understand it</span>When output depends on two inputs, capital K and labour L, we ask how output changes if we change <em>one</em> input and hold the other fixed. That is a partial derivative: treat the other variable as a constant number and differentiate as usual. The Cobb–Douglas function is the standard example because its exponents have a direct meaning: each exponent is the % change in output from a 1% change in that input. Add the exponents to see what happens when you scale <em>all</em> inputs up together (returns to scale).</div>
+<h3><label><input type="checkbox" data-k="m3"> <span data-lo="2.3 ອະນຸພັນບາງສ່ວນ ແລະ ຟັງຊັນການຜະລິດ">2.3 Partial derivatives &amp; production functions</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>When output depends on two inputs, capital K and labour L, we ask how output changes if we change <em>one</em> input and hold the other fixed. That is a partial derivative: treat the other variable as a constant number and differentiate as usual. The Cobb–Douglas function is the standard example because its exponents have a direct meaning: each exponent is the % change in output from a 1% change in that input. Add the exponents to see what happens when you scale <em>all</em> inputs up together (returns to scale).</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ເມື່ອຜົນຜະລິດຂຶ້ນກັບປັດໃຈສອງຢ່າງ ທຶນ K ແລະ ແຮງງານ L, ເຮົາຖາມວ່າຜົນຜະລິດປ່ຽນເທົ່າໃດ ຖ້າປ່ຽນປັດໃຈ<em>ດຽວ</em> ແລະ ຮັກສາອີກປັດໃຈໄວ້ຄົງທີ່. ນັ້ນຄືອະນຸພັນບາງສ່ວນ (partial derivative): ຖືຕົວແປອື່ນເປັນຕົວເລກຄົງທີ່ ແລ້ວຫາອະນຸພັນຕາມປົກກະຕິ. ໃນຟັງຊັນ Cobb–Douglas ເລກກໍາລັງແຕ່ລະຕົວບອກວ່າ ຖ້າປັດໃຈນັ້ນເພີ່ມ 1%, ຜົນຜະລິດເພີ່ມຈັກ %. ບວກເລກກໍາລັງເຂົ້າກັນ ເພື່ອຮູ້ວ່າເມື່ອເພີ່ມທຸກປັດໃຈພ້ອມກັນ ຈະເກີດຫຍັງຂຶ້ນ (returns to scale).</div>
 <p>Cobb–Douglas \(Q = AK^{\alpha}L^{\beta}\): \(MP_L = \beta AK^{\alpha}L^{\beta-1}\), \(MP_K=\alpha AK^{\alpha-1}L^{\beta}\).<br>
 Returns to scale: \(\alpha+\beta>1\) increasing, \(=1\) constant, \(<1\) decreasing. Exponents are output elasticities: a 1% rise in L raises Q by β%.</p>
 <div class="ex"><p class="q">\(Q = 4K^{0.5}L^{0.5}\). Find MPL at K = 16, L = 4. What returns to scale?</p>
 <details><summary>Solution</summary><p>\(MP_L = 2K^{0.5}L^{-0.5} = 2(4)/2 = \mathbf{4}\). 0.5 + 0.5 = 1, so <strong>constant returns to scale</strong>.</p></details></div>
 
-<h3><label><input type="checkbox" data-k="m4"> 2.4 Constrained optimisation (Lagrange)</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Real choices have limits. A student wants the most satisfaction but has a fixed budget. Lagrange's method handles this: add the constraint to the objective with a multiplier λ, then set every partial derivative to zero. The key insight from the first two equations is that at the best choice, <strong>the ratio of marginal utilities equals the ratio of prices</strong>. In other words, the last kip spent on each good gives the same satisfaction. If it didn't, you could move money from one good to the other and be better off.</div>
+<h3><label><input type="checkbox" data-k="m4"> <span data-lo="2.4 ການຫາຄ່າເໝາະສົມແບບມີເງື່ອນໄຂ (Lagrange)">2.4 Constrained optimisation (Lagrange)</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Real choices have limits. A student wants the most satisfaction but has a fixed budget. Lagrange's method handles this: add the constraint to the objective with a multiplier λ, then set every partial derivative to zero. The key insight from the first two equations is that at the best choice, <strong>the ratio of marginal utilities equals the ratio of prices</strong>. In other words, the last kip spent on each good gives the same satisfaction. If it didn't, you could move money from one good to the other and be better off.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ການເລືອກໃນຊີວິດຈິງມີຂໍ້ຈໍາກັດ. ນັກສຶກສາຢາກໄດ້ຄວາມພໍໃຈສູງສຸດ ແຕ່ມີງົບປະມານຈໍາກັດ. ວິທີ Lagrange ແກ້ບັນຫານີ້: ເອົາເງື່ອນໄຂ (constraint) ມາບວກໃສ່ດ້ວຍຕົວຄູນ λ, ແລ້ວໃຫ້ທຸກອະນຸພັນບາງສ່ວນເທົ່າກັບສູນ. ບົດຮຽນສໍາຄັນ: ຢູ່ຈຸດທີ່ດີທີ່ສຸດ <strong>ອັດຕາສ່ວນຂອງ MU ເທົ່າກັບອັດຕາສ່ວນຂອງລາຄາ</strong>, ໝາຍຄວາມວ່າເງິນກີບສຸດທ້າຍທີ່ໃຊ້ໃນແຕ່ລະສິນຄ້າໃຫ້ຄວາມພໍໃຈເທົ່າກັນ. ຖ້າບໍ່ເທົ່າກັນ, ທ່ານສາມາດຍ້າຍເງິນຈາກສິນຄ້າໜຶ່ງໄປອີກສິນຄ້າໜຶ່ງ ແລ້ວຈະດີຂຶ້ນ.</div>
 <p>Max \(f(x,y)\) subject to \(g(x,y)=c\): build \(\mathcal{L}=f+\lambda(c-g)\), set all three partials to 0. λ = how much the objective rises if the constraint (budget) increases by 1, i.e. the <em>marginal utility of income</em>.</p>
 <div class="ex"><p class="q">Max U = xy subject to 2x + 4y = 80.</p>
 <details><summary>Solution</summary><p>\(\mathcal{L}=xy+\lambda(80-2x-4y)\)<br>
@@ -107,22 +139,25 @@ Returns to scale: \(\alpha+\beta>1\) increasing, \(=1\) constant, \(<1\) decreas
 Divide the first two: y/x = 2/4, so x = 2y. Then 4y + 4y = 80, giving <strong>y = 10, x = 20</strong>, U = 200, λ = y/2 = <strong>5</strong>.<br>
 Shortcut for Cobb–Douglas \(U=x^a y^b\): spend share a/(a+b) of income on x. Here half of 80 is 40, and 40/2 = 20 ✓.</p></details></div>
 
-<h3><label><input type="checkbox" data-k="m5"> 2.5 Matrices (2×2 and Cramer's rule)</label></h3>
-<div class="learn"><span class="tag">Understand it</span>A matrix is a compact way to write a system of equations, such as several markets that affect each other. The determinant is one number that tells you whether the system has a unique solution: if |A| = 0, the equations are not independent (one is a copy or combination of another) and there is no unique answer. Cramer's rule is a quick recipe for 2×2 and 3×3 systems: replace one column with the right-hand-side numbers, take the determinant, divide by |A|.</div>
+<h3><label><input type="checkbox" data-k="m5"> <span data-lo="2.5 ມາຕຣິກ (2×2 ແລະ ກົດ Cramer)">2.5 Matrices (2×2 and Cramer's rule)</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>A matrix is a compact way to write a system of equations, such as several markets that affect each other. The determinant is one number that tells you whether the system has a unique solution: if |A| = 0, the equations are not independent (one is a copy or combination of another) and there is no unique answer. Cramer's rule is a quick recipe for 2×2 and 3×3 systems: replace one column with the right-hand-side numbers, take the determinant, divide by |A|.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ມາຕຣິກ (matrix) ແມ່ນວິທີຂຽນລະບົບສົມຜົນໃຫ້ສັ້ນ. ດີເທີມິແນັງ (determinant) ແມ່ນຕົວເລກດຽວທີ່ບອກວ່າລະບົບມີຄໍາຕອບດຽວ ຫຼື ບໍ່: ຖ້າ |A| = 0 ສົມຜົນບໍ່ເປັນອິດສະຫຼະຕໍ່ກັນ (ສົມຜົນໜຶ່ງຊໍ້າກັບອີກສົມຜົນ) ແລະ ບໍ່ມີຄໍາຕອບດຽວ. ກົດ Cramer ແມ່ນສູດໄວສໍາລັບລະບົບ 2×2 ແລະ 3×3: ແທນຖັນໜຶ່ງດ້ວຍຕົວເລກເບື້ອງຂວາ, ຫາດີເທີມິແນັງ, ແລ້ວຫານໃຫ້ |A|.</div>
 <p>\(A=\begin{pmatrix}a&b\\c&d\end{pmatrix}\): \(|A|=ad-bc\), \(A^{-1}=\frac{1}{|A|}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}\). The inverse exists only if |A| ≠ 0.<br>
 Cramer: \(x = |A_x|/|A|\), where \(A_x\) replaces column 1 with the constants.</p>
 <div class="ex"><p class="q">Solve 2x + y = 7, 5x + 3y = 18 using Cramer's rule.</p>
 <details><summary>Solution</summary><p>|A| = 2·3 − 1·5 = 1. |A<sub>x</sub>| = 7·3 − 1·18 = 3, so x = 3. |A<sub>y</sub>| = 2·18 − 7·5 = 1, so y = 1. Check: 6 + 1 = 7 ✓, 15 + 3 = 18 ✓.</p></details></div>
 <p class="muted">3×3 determinant: expand along row 1: \(a(ei-fh)-b(di-fg)+c(dh-eg)\). Practise one before the exam.</p>
 
-<h3><label><input type="checkbox" data-k="m6"> 2.6 Integration &amp; surplus</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Integration is the reverse of differentiation: it adds up many small pieces to get an area. Economists use it for surplus. The demand curve shows the most each buyer is <em>willing</em> to pay; the market price is what they <em>actually</em> pay. The gap, added over all buyers, is consumer surplus, which is the area between the demand curve and the price line. For straight-line demand you can just use the triangle formula, but the integral works for any curve.</div>
+<h3><label><input type="checkbox" data-k="m6"> <span data-lo="2.6 ການອິນທິເກຣດ ແລະ ສ່ວນເກີນ">2.6 Integration &amp; surplus</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Integration is the reverse of differentiation: it adds up many small pieces to get an area. Economists use it for surplus. The demand curve shows the most each buyer is <em>willing</em> to pay; the market price is what they <em>actually</em> pay. The gap, added over all buyers, is consumer surplus, which is the area between the demand curve and the price line. For straight-line demand you can just use the triangle formula, but the integral works for any curve.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ການອິນທິເກຣດ (integration) ແມ່ນກົງກັນຂ້າມກັບການຫາອະນຸພັນ: ມັນບວກຕ່ອນນ້ອຍໆຫຼາຍຕ່ອນເຂົ້າກັນເພື່ອຫາເນື້ອທີ່. ນັກເສດຖະສາດໃຊ້ມັນຫາສ່ວນເກີນ (surplus). ເສັ້ນອຸປະສົງບອກລາຄາສູງສຸດທີ່ຜູ້ຊື້ແຕ່ລະຄົນ<em>ເຕັມໃຈ</em>ຈ່າຍ; ລາຄາຕະຫຼາດແມ່ນສິ່ງທີ່ເຂົາເຈົ້າ<em>ຈ່າຍແທ້</em>. ຊ່ອງຫວ່າງນີ້ ບວກລວມທຸກຄົນ ແມ່ນສ່ວນເກີນຜູ້ບໍລິໂພກ (consumer surplus): ເນື້ອທີ່ລະຫວ່າງເສັ້ນອຸປະສົງ ແລະ ເສັ້ນລາຄາ. ຖ້າເສັ້ນອຸປະສົງເປັນເສັ້ນຊື່ ໃຊ້ສູດສາມຫຼ່ຽມໄດ້ເລີຍ.</div>
 <p>\(\int x^n dx = \frac{x^{n+1}}{n+1}+C\). Consumer surplus = \(\int_0^{Q^*}D(Q)\,dQ - P^*Q^*\). Producer surplus = \(P^*Q^*-\int_0^{Q^*}S(Q)\,dQ\).</p>
 <div class="ex"><p class="q">Demand P = 50 − Q, market price 20. Find consumer surplus.</p>
 <details><summary>Solution</summary><p>Q* = 30. \(\int_0^{30}(50-Q)dQ = 1500-450=1050\). CS = 1050 − 600 = <strong>450</strong> (same as the triangle ½·30·30).</p></details></div>
 
-<h3><label><input type="checkbox" data-k="m7"> 2.7 Finance maths &amp; logs</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Money today is worth more than the same money later, because today's money can earn interest. Compounding means you earn interest on your interest, which is why growth is multiplied, not added: (1 + r)<sup>n</sup>. Discounting runs the same idea backwards to find what future money is worth today. Logarithms turn multiplication into addition and turn % changes into simple differences. That is why econometric models use ln so often (lesson 4.2).</div>
+<h3><label><input type="checkbox" data-k="m7"> <span data-lo="2.7 ຄະນິດສາດການເງິນ ແລະ log">2.7 Finance maths &amp; logs</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Money today is worth more than the same money later, because today's money can earn interest. Compounding means you earn interest on your interest, which is why growth is multiplied, not added: (1 + r)<sup>n</sup>. Discounting runs the same idea backwards to find what future money is worth today. Logarithms turn multiplication into addition and turn % changes into simple differences. That is why econometric models use ln so often (lesson 4.2).</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ເງິນມື້ນີ້ມີຄ່າຫຼາຍກວ່າເງິນຈໍານວນດຽວກັນໃນອະນາຄົດ ເພາະເງິນມື້ນີ້ສາມາດໄດ້ດອກເບ້ຍ. ດອກເບ້ຍທົບຕົ້ນ (compounding) ໝາຍເຖິງໄດ້ດອກເບ້ຍຈາກດອກເບ້ຍ, ຈຶ່ງເປັນການຄູນ ບໍ່ແມ່ນການບວກ: (1 + r)<sup>n</sup>. ການຫຼຸດມູນຄ່າ (discounting) ແມ່ນແນວຄິດດຽວກັນແຕ່ຄິດກັບຄືນ ເພື່ອຫາມູນຄ່າປັດຈຸບັນ. ລອກາລິດ (log) ປ່ຽນການຄູນເປັນການບວກ ແລະ ປ່ຽນ % ການປ່ຽນແປງເປັນຜົນລົບງ່າຍໆ, ຈຶ່ງໃຊ້ ln ຫຼາຍໃນເສດຖະມິຕິ (ບົດ 4.2).</div>
 <p>FV = \(PV(1+r)^n\) &nbsp;·&nbsp; PV = \(FV/(1+r)^n\) &nbsp;·&nbsp; continuous: \(Pe^{rt}\) &nbsp;·&nbsp; Rule of 70: doubling time ≈ 70 / growth %.<br>
 Logs: \(\ln(ab)=\ln a+\ln b\), \(\ln(a^n)=n\ln a\), \(\Delta \ln x \approx\) % change / 100.</p>
 <div class="ex"><p class="q">(a) 5,000 at 8% for 2 years? (b) PV of 1,000 received in 3 years at 10%? (c) GDP grows 7%/yr. How long to double?</p>
@@ -131,17 +166,19 @@ Logs: \(\ln(ab)=\ln a+\ln b\), \(\ln(a^n)=n\ln a\), \(\Delta \ln x \approx\) % c
 
 <!-- ============================================================ -->
 <section id="stats">
-<h2>3 · Statistics</h2>
+<h2 data-lo="3 · ສະຖິຕິ">3 · Statistics</h2>
 
-<h3><label><input type="checkbox" data-k="s1"> 3.1 Descriptive statistics</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Before any test you must summarise data. The mean is the balance point; the median is the middle value and is not pulled by extreme values (that is why "median income" is reported). Variance measures how spread out values are: the average squared distance from the mean. We divide by n − 1 for a sample because the sample mean is itself estimated from the same data, which uses up one piece of information (one "degree of freedom"). Standard deviation is the square root, so it is back in the original units.</div>
+<h3><label><input type="checkbox" data-k="s1"> <span data-lo="3.1 ສະຖິຕິພັນລະນາ">3.1 Descriptive statistics</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Before any test you must summarise data. The mean is the balance point; the median is the middle value and is not pulled by extreme values (that is why "median income" is reported). Variance measures how spread out values are: the average squared distance from the mean. We divide by n − 1 for a sample because the sample mean is itself estimated from the same data, which uses up one piece of information (one "degree of freedom"). Standard deviation is the square root, so it is back in the original units.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ກ່ອນທົດສອບໃດໆ ຕ້ອງສະຫຼຸບຂໍ້ມູນກ່ອນ. ຄ່າສະເລ່ຍ (mean) ແມ່ນຈຸດສົມດຸນ; ຄ່າກາງ (median) ແມ່ນຄ່າຢູ່ເຄິ່ງກາງ ແລະ ບໍ່ຖືກດຶງໂດຍຄ່າທີ່ສູງ ຫຼື ຕໍ່າຜິດປົກກະຕິ (ຈຶ່ງນິຍົມລາຍງານ “ລາຍຮັບກາງ”). ຄວາມແປປວນ (variance) ວັດແທກວ່າຂໍ້ມູນກະຈາຍຫຼາຍປານໃດ: ສະເລ່ຍຂອງໄລຍະຫ່າງຍົກກໍາລັງສອງຈາກຄ່າສະເລ່ຍ. ເຮົາຫານດ້ວຍ <strong>n − 1</strong> ສໍາລັບຕົວຢ່າງ ເພາະຄ່າສະເລ່ຍຕົວຢ່າງຖືກຄິດໄລ່ຈາກຂໍ້ມູນດຽວກັນ ຈຶ່ງເສຍ “ອົງສາອິດສະຫຼະ” ໄປໜຶ່ງ. ສ່ວນບ່ຽງເບນມາດຕະຖານ (SD) ແມ່ນຮາກທີສອງ ເພື່ອກັບມາເປັນຫົວໜ່ວຍເດີມ.</div>
 <p>Mean \(\bar x=\frac{\sum x}{n}\). Sample variance \(s^2=\frac{\sum(x-\bar x)^2}{n-1}\) (divide by <strong>n − 1</strong>, a classic trap). Population variance divides by N. Coefficient of variation = s / x̄.</p>
 <div class="ex"><p class="q">Data: 4, 8, 6, 5, 7. Find mean, median, sample variance, SD.</p>
 <details><summary>Solution</summary><p>Mean 6. Sorted 4,5,6,7,8, so median 6. Squared deviations 4,4,0,1,1, sum 10. s² = 10/4 = <strong>2.5</strong>, s = <strong>1.58</strong>.</p></details></div>
 <p>Skew: mean &gt; median means right-skewed (income data usually is).</p>
 
-<h3><label><input type="checkbox" data-k="s2"> 3.2 Probability</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Probability is a number between 0 and 1 for how likely an event is. The addition rule stops you counting the overlap twice. Conditional probability P(A|B) means "probability of A <em>once we know</em> B happened": we shrink our world to B only. Two events are independent if knowing one tells you nothing about the other. Bayes' rule flips a conditional: from P(test positive | fraud) to P(fraud | test positive). Most people get this wrong because they ignore how rare the event is to begin with.</div>
+<h3><label><input type="checkbox" data-k="s2"> <span data-lo="3.2 ຄວາມເປັນໄປໄດ້">3.2 Probability</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Probability is a number between 0 and 1 for how likely an event is. The addition rule stops you counting the overlap twice. Conditional probability P(A|B) means "probability of A <em>once we know</em> B happened": we shrink our world to B only. Two events are independent if knowing one tells you nothing about the other. Bayes' rule flips a conditional: from P(test positive | fraud) to P(fraud | test positive). Most people get this wrong because they ignore how rare the event is to begin with.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ຄວາມເປັນໄປໄດ້ (probability) ແມ່ນຕົວເລກລະຫວ່າງ 0 ແລະ 1. ກົດການບວກ ປ້ອງກັນບໍ່ໃຫ້ນັບສ່ວນທີ່ຊ້ອນກັນສອງເທື່ອ. ຄວາມເປັນໄປໄດ້ແບບມີເງື່ອນໄຂ P(A|B) ໝາຍເຖິງ “ໂອກາດຂອງ A <em>ເມື່ອຮູ້ແລ້ວວ່າ</em> B ເກີດຂຶ້ນ”. ສອງເຫດການເປັນອິດສະຫຼະ ຖ້າການຮູ້ເຫດການໜຶ່ງບໍ່ບອກຫຍັງກ່ຽວກັບອີກເຫດການ. ກົດ Bayes ປີ້ນເງື່ອນໄຂ: ຈາກ P(ກວດພົບ | ສໍ້ໂກງ) ໄປເປັນ P(ສໍ້ໂກງ | ກວດພົບ). ຄົນສ່ວນຫຼາຍຕອບຜິດ ເພາະລືມວ່າເຫດການນັ້ນເກີດຂຶ້ນໜ້ອຍປານໃດ (base rate).</div>
 <p>\(P(A\cup B)=P(A)+P(B)-P(A\cap B)\) · \(P(A|B)=\frac{P(A\cap B)}{P(B)}\) · Independent ⇔ \(P(A\cap B)=P(A)P(B)\).<br>
 Bayes: \(P(A|B)=\frac{P(B|A)P(A)}{P(B|A)P(A)+P(B|A^c)P(A^c)}\).</p>
 <div class="ex"><p class="q">P(A) = 0.3, P(B) = 0.5, P(A∩B) = 0.1. Find P(A∪B), P(A|B). Are A, B independent?</p>
@@ -149,22 +186,25 @@ Bayes: \(P(A|B)=\frac{P(B|A)P(A)}{P(B|A)P(A)+P(B|A^c)P(A^c)}\).</p>
 <div class="ex"><p class="q">1% of firms are fraudulent. An audit flags 95% of frauds and wrongly flags 5% of honest firms. A firm is flagged. P(fraud)?</p>
 <details><summary>Solution</summary><p>\(\frac{0.95(0.01)}{0.95(0.01)+0.05(0.99)}=\frac{0.0095}{0.059}=\mathbf{0.161}\). Only 16%! This "base rate" lesson is a favourite exam question.</p></details></div>
 
-<h3><label><input type="checkbox" data-k="s3"> 3.3 Distributions</label></h3>
-<div class="learn"><span class="tag">Understand it</span>A distribution describes all possible outcomes and how likely each is. The binomial counts successes in n yes/no trials (how many of 5 customers buy). The normal is the bell curve; any normal can be turned into the standard normal Z by subtracting the mean and dividing by the SD, so one table works for everything. The Central Limit Theorem is why statistics works at all: averages of large samples are approximately normal <em>even if the original data are not</em>, and their spread shrinks as n grows (σ/√n).</div>
+<h3><label><input type="checkbox" data-k="s3"> <span data-lo="3.3 ການແຈກຢາຍ">3.3 Distributions</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>A distribution describes all possible outcomes and how likely each is. The binomial counts successes in n yes/no trials (how many of 5 customers buy). The normal is the bell curve; any normal can be turned into the standard normal Z by subtracting the mean and dividing by the SD, so one table works for everything. The Central Limit Theorem is why statistics works at all: averages of large samples are approximately normal <em>even if the original data are not</em>, and their spread shrinks as n grows (σ/√n).</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ການແຈກຢາຍ (distribution) ອະທິບາຍທຸກຜົນທີ່ອາດເກີດຂຶ້ນ ແລະ ໂອກາດຂອງແຕ່ລະອັນ. Binomial ນັບຈໍານວນຄັ້ງທີ່ສໍາເລັດໃນ n ການທົດລອງແບບ ແມ່ນ/ບໍ່ແມ່ນ (ລູກຄ້າ 5 ຄົນ ມີຈັກຄົນຊື້). Normal ແມ່ນເສັ້ນໂຄ້ງຮູບລະຄັງ; ທຸກການແຈກຢາຍປົກກະຕິ ປ່ຽນເປັນ Z ມາດຕະຖານໄດ້ ໂດຍລົບຄ່າສະເລ່ຍ ແລະ ຫານດ້ວຍ SD, ສະນັ້ນໃຊ້ຕາຕະລາງດຽວໄດ້ທຸກກໍລະນີ. ທິດສະດີ Central Limit ແມ່ນເຫດຜົນທີ່ສະຖິຕິໃຊ້ໄດ້: ຄ່າສະເລ່ຍຂອງຕົວຢ່າງໃຫຍ່ ມີການແຈກຢາຍໃກ້ຄຽງ normal <em>ເຖິງວ່າຂໍ້ມູນເດີມບໍ່ແມ່ນ normal</em>, ແລະ ການກະຈາຍຂອງມັນນ້ອຍລົງເມື່ອ n ໃຫຍ່ຂຶ້ນ (σ/√n).</div>
 <p><strong>Binomial</strong>: \(P(X=k)=\binom{n}{k}p^k(1-p)^{n-k}\), mean np, variance np(1−p).<br>
 <strong>Normal</strong>: standardise \(Z=\frac{X-\mu}{\sigma}\). Memorise: P(|Z| &lt; 1.645) = 0.90, P(|Z| &lt; 1.96) = 0.95, P(|Z| &lt; 2.576) = 0.99. The 68–95–99.7 rule covers ±1, ±2, ±3 SD.<br>
 <strong>CLT</strong>: for large n (≥ 30), \(\bar X \sim N(\mu, \sigma^2/n)\) whatever the population shape. Standard error = σ/√n.</p>
 <div class="ex"><p class="q">(a) n = 5, p = 0.4: P(X = 2)? (b) Scores ~ N(70, 10²): P(score &gt; 85)?</p>
 <details><summary>Solution</summary><p>(a) 10 × 0.16 × 0.216 = <strong>0.3456</strong>. (b) Z = 1.5, so P = 1 − 0.9332 = <strong>0.0668</strong>.</p></details></div>
 
-<h3><label><input type="checkbox" data-k="s4"> 3.4 Confidence intervals</label></h3>
-<div class="learn"><span class="tag">Understand it</span>We almost never know the true population mean, so we estimate it from a sample and give a range rather than a single number. The width depends on three things: how confident you want to be (z = 1.96 for 95%), how variable the data are (σ), and how much data you have (√n). More data gives a narrower interval. Use z when σ is known or n is large; use t (fatter tails) when you estimate σ with s from a small sample.</div>
+<h3><label><input type="checkbox" data-k="s4"> <span data-lo="3.4 ຊ່ວງຄວາມເຊື່ອໝັ້ນ">3.4 Confidence intervals</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>We almost never know the true population mean, so we estimate it from a sample and give a range rather than a single number. The width depends on three things: how confident you want to be (z = 1.96 for 95%), how variable the data are (σ), and how much data you have (√n). More data gives a narrower interval. Use z when σ is known or n is large; use t (fatter tails) when you estimate σ with s from a small sample.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ເຮົາແທບບໍ່ເຄີຍຮູ້ຄ່າສະເລ່ຍແທ້ຂອງປະຊາກອນ, ຈຶ່ງປະມານຈາກຕົວຢ່າງ ແລະ ໃຫ້ເປັນຊ່ວງ ແທນທີ່ຈະເປັນຕົວເລກດຽວ. ຄວາມກວ້າງຂອງຊ່ວງຂຶ້ນກັບ 3 ຢ່າງ: ຢາກໝັ້ນໃຈປານໃດ (z = 1.96 ສໍາລັບ 95%), ຂໍ້ມູນແປປວນປານໃດ (σ), ແລະ ມີຂໍ້ມູນຫຼາຍປານໃດ (√n). ຂໍ້ມູນຫຼາຍ → ຊ່ວງແຄບລົງ. ໃຊ້ z ເມື່ອຮູ້ σ ຫຼື n ໃຫຍ່; ໃຊ້ t (ຫາງໜາກວ່າ) ເມື່ອປະມານ σ ດ້ວຍ s ຈາກຕົວຢ່າງນ້ອຍ.</div>
 <p>σ known or n large: \(\bar x \pm z_{\alpha/2}\frac{\sigma}{\sqrt n}\). σ unknown and n small: \(\bar x \pm t_{\alpha/2,\,n-1}\frac{s}{\sqrt n}\). Proportion: \(\hat p\pm z\sqrt{\hat p(1-\hat p)/n}\).</p>
 <div class="ex"><p class="q">n = 36, x̄ = 50, σ = 12. Build a 95% CI.</p>
 <details><summary>Solution</summary><p>SE = 12/6 = 2. 50 ± 1.96(2) = <strong>(46.08, 53.92)</strong>. Interpretation in English: "If we repeated the sampling many times, 95% of intervals built this way would contain the true mean." Do NOT say "95% probability μ is in this interval".</p></details></div>
 
-<h3><label><input type="checkbox" data-k="s5"> 3.5 Hypothesis testing: the 5-step recipe</label></h3>
-<div class="learn"><span class="tag">Understand it</span>A hypothesis test is like a court case. H₀ is "innocent" (no effect, no difference). We only reject it if the evidence is strong, meaning our sample would be very unlikely if H₀ were true. The test statistic measures how many standard errors our estimate is away from the H₀ value. If it is beyond the critical value (or p &lt; α), we reject. We never "accept" H₀, just as a court says "not guilty", not "innocent". Convicting an innocent person is a Type I error; letting a guilty one go is Type II.</div>
+<h3><label><input type="checkbox" data-k="s5"> <span data-lo="3.5 ການທົດສອບສົມມຸດຕິຖານ: ສູດ 5 ຂັ້ນຕອນ">3.5 Hypothesis testing: the 5-step recipe</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>A hypothesis test is like a court case. H₀ is "innocent" (no effect, no difference). We only reject it if the evidence is strong, meaning our sample would be very unlikely if H₀ were true. The test statistic measures how many standard errors our estimate is away from the H₀ value. If it is beyond the critical value (or p &lt; α), we reject. We never "accept" H₀, just as a court says "not guilty", not "innocent". Convicting an innocent person is a Type I error; letting a guilty one go is Type II.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ການທົດສອບສົມມຸດຕິຖານ ຄືກັບການຕັດສິນຄະດີໃນສານ. H₀ ແມ່ນ “ບໍລິສຸດ” (ບໍ່ມີຜົນກະທົບ, ບໍ່ມີຄວາມແຕກຕ່າງ). ເຮົາປະຕິເສດມັນ ພຽງແຕ່ເມື່ອຫຼັກຖານແຂງແຮງ: ຕົວຢ່າງຂອງເຮົາຈະເກີດຂຶ້ນຍາກຫຼາຍ ຖ້າ H₀ ເປັນຄວາມຈິງ. ຄ່າສະຖິຕິທົດສອບວັດແທກວ່າຄ່າປະມານຫ່າງຈາກຄ່າ H₀ ຈັກ standard error. ຖ້າເກີນຄ່າວິກິດ (ຫຼື p &lt; α) ໃຫ້ປະຕິເສດ. ເຮົາບໍ່ເຄີຍ “ຍອມຮັບ” H₀, ຄືກັບສານເວົ້າວ່າ “ບໍ່ມີຄວາມຜິດ” ບໍ່ແມ່ນ “ບໍລິສຸດ”. ລົງໂທດຄົນບໍລິສຸດ = Type I error; ປ່ອຍຄົນຜິດ = Type II error.</div>
 <ol>
 <li>State H₀ and H₁ (one- or two-tailed?)</li>
 <li>Choose α (usually 0.05)</li>
@@ -181,18 +221,20 @@ Bayes: \(P(A|B)=\frac{P(B|A)P(A)}{P(B|A)P(A)+P(B|A^c)P(A^c)}\).</p>
 <details><summary>Solution</summary><p>SE = 8/4 = 2. t = 5/2 = 2.5. df = 15, critical t = 2.131. Since 2.5 &gt; 2.131, <strong>reject H₀</strong>: the mean differs significantly from 100.</p></details></div>
 <p>p-value = the probability of getting data at least this extreme <em>if H₀ were true</em>. Small p (&lt; α) means reject.</p>
 
-<h3><label><input type="checkbox" data-k="s6"> 3.6 Covariance &amp; correlation</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Covariance tells you whether two variables move together (positive) or in opposite directions (negative), but its size depends on units. Correlation fixes that by dividing by both standard deviations, giving a number from −1 to +1. A value near 0 means no <em>linear</em> relationship. Correlation is not causation: ice-cream sales and drowning are correlated because both rise in hot weather. Regression (lesson 4) is the next step, and its slope is closely linked to r.</div>
+<h3><label><input type="checkbox" data-k="s6"> <span data-lo="3.6 Covariance ແລະ correlation">3.6 Covariance &amp; correlation</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Covariance tells you whether two variables move together (positive) or in opposite directions (negative), but its size depends on units. Correlation fixes that by dividing by both standard deviations, giving a number from −1 to +1. A value near 0 means no <em>linear</em> relationship. Correlation is not causation: ice-cream sales and drowning are correlated because both rise in hot weather. Regression (lesson 4) is the next step, and its slope is closely linked to r.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>Covariance ບອກວ່າສອງຕົວແປປ່ຽນແປງໄປທາງດຽວກັນ (ບວກ) ຫຼື ກົງກັນຂ້າມ (ລົບ), ແຕ່ຂະໜາດຂອງມັນຂຶ້ນກັບຫົວໜ່ວຍ. ສໍາປະສິດສໍາພັນ (correlation) ແກ້ໄຂໂດຍຫານດ້ວຍ SD ທັງສອງ, ໄດ້ຕົວເລກ −1 ຫາ +1. ໃກ້ 0 ໝາຍເຖິງບໍ່ມີຄວາມສໍາພັນ<em>ແບບເສັ້ນຊື່</em>. ຄວາມສໍາພັນ ບໍ່ແມ່ນ ເຫດ ແລະ ຜົນ (correlation is not causation): ການຂາຍກະແລ້ມ ແລະ ການຈົມນໍ້າ ສໍາພັນກັນ ເພາະທັງສອງເພີ່ມຂຶ້ນໃນລະດູຮ້ອນ.</div>
 <p>\(r=\frac{\sum(x-\bar x)(y-\bar y)}{\sqrt{\sum(x-\bar x)^2\sum(y-\bar y)^2}}\), −1 ≤ r ≤ 1. Correlation ≠ causation (say this sentence in the interview if correlation comes up).</p>
 </section>
 
 <!-- ============================================================ -->
 <section id="metrics">
-<h2>4 · Econometrics</h2>
+<h2 data-lo="4 · ເສດຖະມິຕິ (Econometrics)">4 · Econometrics</h2>
 <p class="callout">This subject separates candidates. Most 2nd-years only half-know it. If you can do 4.1–4.4 cleanly, you are ahead of most of the room.</p>
 
-<h3><label><input type="checkbox" data-k="e1"> 4.1 Simple OLS by hand</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Regression draws the best straight line through a cloud of points. "Best" means the line that makes the sum of squared vertical errors (residuals) as small as possible, which is Ordinary Least Squares. The slope formula is just covariance of X and Y divided by variance of X: how much Y moves with X, relative to how much X moves. The line always passes through the point (X̄, Ȳ), which gives the intercept. R² tells you what share of Y's variation the line explains. The t-statistic tells you whether the slope could plausibly be zero.</div>
+<h3><label><input type="checkbox" data-k="e1"> <span data-lo="4.1 OLS ຄິດໄລ່ດ້ວຍມື">4.1 Simple OLS by hand</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Regression draws the best straight line through a cloud of points. "Best" means the line that makes the sum of squared vertical errors (residuals) as small as possible, which is Ordinary Least Squares. The slope formula is just covariance of X and Y divided by variance of X: how much Y moves with X, relative to how much X moves. The line always passes through the point (X̄, Ȳ), which gives the intercept. R² tells you what share of Y's variation the line explains. The t-statistic tells you whether the slope could plausibly be zero.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>Regression ແຕ້ມເສັ້ນຊື່ທີ່ດີທີ່ສຸດຜ່ານກຸ່ມຈຸດ. “ດີທີ່ສຸດ” ໝາຍເຖິງເສັ້ນທີ່ເຮັດໃຫ້ຜົນບວກຂອງຄວາມຜິດພາດຍົກກໍາລັງສອງ (residuals) ນ້ອຍທີ່ສຸດ: Ordinary Least Squares. ສູດຄວາມຊັນແມ່ນ covariance ຂອງ X ແລະ Y ຫານດ້ວຍ variance ຂອງ X. ເສັ້ນນີ້ຜ່ານຈຸດ (X̄, Ȳ) ສະເໝີ, ເຊິ່ງໃຫ້ຄ່າ intercept. R² ບອກວ່າເສັ້ນອະທິບາຍການປ່ຽນແປງຂອງ Y ໄດ້ຈັກສ່ວນ. ຄ່າ t ບອກວ່າຄວາມຊັນອາດເທົ່າກັບສູນໄດ້ບໍ່.</div>
 <p>Model \(Y_i=\beta_0+\beta_1X_i+u_i\). OLS minimises \(\sum \hat u_i^2\):</p>
 \[ \hat\beta_1=\frac{\sum(X_i-\bar X)(Y_i-\bar Y)}{\sum(X_i-\bar X)^2},\qquad \hat\beta_0=\bar Y-\hat\beta_1\bar X \]
 \[ R^2 = 1-\frac{SSR}{SST},\quad s^2=\frac{SSR}{n-2},\quad SE(\hat\beta_1)=\sqrt{\frac{s^2}{\sum(X_i-\bar X)^2}},\quad t=\frac{\hat\beta_1}{SE(\hat\beta_1)} \]
@@ -204,8 +246,9 @@ Fitted: 2.8, 3.4, 4.0, 4.6, 5.2. Residuals: −0.8, 0.6, 1.0, −0.6, −0.2. SS
 s² = 2.4/3 = 0.8. SE(β̂₁) = √(0.08) = 0.283. t = 2.12. df = 3, critical t = 3.182, so <strong>not significant</strong>.<br>
 Lesson: R² = 0.6 looks "good" but with n = 5 the slope is not statistically significant. Saying this shows real understanding.</p></details></div>
 
-<h3><label><input type="checkbox" data-k="e2"> 4.2 Interpreting coefficients (most-asked skill)</label></h3>
-<div class="learn"><span class="tag">Understand it</span>A coefficient is only useful if you can say what it means in words. The form of the variables decides the meaning. With plain levels, β is a change in units. When both sides are in logs, β is an <strong>elasticity</strong> (% for %), because a change in ln is approximately a % change. When only Y is in logs, β × 100 is the % change in Y from one more unit of X. Memorise the table and practise saying each sentence aloud. This is the single most-tested econometrics skill.</div>
+<h3><label><input type="checkbox" data-k="e2"> <span data-lo="4.2 ການຕີຄວາມໝາຍສໍາປະສິດ (ທັກສະທີ່ຖືກຖາມຫຼາຍທີ່ສຸດ)">4.2 Interpreting coefficients (most-asked skill)</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>A coefficient is only useful if you can say what it means in words. The form of the variables decides the meaning. With plain levels, β is a change in units. When both sides are in logs, β is an <strong>elasticity</strong> (% for %), because a change in ln is approximately a % change. When only Y is in logs, β × 100 is the % change in Y from one more unit of X. Memorise the table and practise saying each sentence aloud. This is the single most-tested econometrics skill.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ສໍາປະສິດ (coefficient) ມີປະໂຫຍດກໍຕໍ່ເມື່ອທ່ານອະທິບາຍເປັນຄໍາເວົ້າໄດ້. ຮູບແບບຂອງຕົວແປ ກໍານົດຄວາມໝາຍ. ຖ້າເປັນລະດັບທໍາມະດາ β ແມ່ນການປ່ຽນແປງເປັນຫົວໜ່ວຍ. ຖ້າທັງສອງຂ້າງເປັນ log, β ແມ່ນ<strong>ຄວາມຢືດຢຸ່ນ (elasticity)</strong> (% ຕໍ່ %). ຖ້າມີແຕ່ Y ເປັນ log, β × 100 ແມ່ນ % ການປ່ຽນແປງຂອງ Y ເມື່ອ X ເພີ່ມໜຶ່ງຫົວໜ່ວຍ. ຈື່ຕາຕະລາງ ແລະ ຝຶກເວົ້າແຕ່ລະປະໂຫຍກອອກສຽງເປັນພາສາອັງກິດ. ນີ້ແມ່ນທັກສະເສດຖະມິຕິທີ່ຖືກຖາມຫຼາຍທີ່ສຸດ.</div>
 <table>
 <tr><th>Model</th><th>Meaning of β₁</th><th>Example sentence</th></tr>
 <tr><td>Y = β₀ + β₁X</td><td>+1 unit X → +β₁ units Y</td><td>"One more year of schooling raises monthly wage by 150,000 kip, ceteris paribus."</td></tr>
@@ -216,8 +259,9 @@ Lesson: R² = 0.6 looks "good" but with n = 5 the slope is not statistically sig
 </table>
 <p>Always add <strong>"holding other variables constant (ceteris paribus)"</strong> in multiple regression. Examiners look for it.</p>
 
-<h3><label><input type="checkbox" data-k="e3"> 4.3 Reading a regression output table</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Every regression software prints the same kind of table. Read it column by column: the coefficient is the estimated effect; the standard error is how uncertain that estimate is; t = coef ÷ SE; the p-value is the chance of seeing a t this large if the true effect were zero. Then read the bottom: R² for fit, the F-test for whether the variables matter <em>together</em>. Practise by covering the interpretation below and writing your own first.</div>
+<h3><label><input type="checkbox" data-k="e3"> <span data-lo="4.3 ການອ່ານຕາຕະລາງຜົນ regression">4.3 Reading a regression output table</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Every regression software prints the same kind of table. Read it column by column: the coefficient is the estimated effect; the standard error is how uncertain that estimate is; t = coef ÷ SE; the p-value is the chance of seeing a t this large if the true effect were zero. Then read the bottom: R² for fit, the F-test for whether the variables matter <em>together</em>. Practise by covering the interpretation below and writing your own first.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ທຸກໂປຣແກຣມສະແດງຕາຕະລາງຜົນ regression ຄ້າຍກັນ. ອ່ານເທື່ອລະຖັນ: coefficient ແມ່ນຜົນກະທົບທີ່ປະມານໄດ້; standard error ແມ່ນຄວາມບໍ່ແນ່ນອນ; t = coef ÷ SE; p-value ແມ່ນໂອກາດທີ່ຈະເຫັນ t ໃຫຍ່ປານນີ້ ຖ້າຜົນກະທົບແທ້ເທົ່າກັບສູນ. ຈາກນັ້ນອ່ານລຸ່ມສຸດ: R² ສໍາລັບຄວາມເໝາະສົມ, F-test ສໍາລັບວ່າຕົວແປທັງໝົດມີຄວາມໝາຍ<em>ຮ່ວມກັນ</em>ບໍ່. ຝຶກໂດຍປິດຄໍາອະທິບາຍລຸ່ມນີ້ ແລ້ວຂຽນເອງກ່ອນ.</div>
 <pre>
 Dependent variable: ln(Consumption)     n = 120
               Coef.    Std.Err.    t       p
@@ -235,8 +279,9 @@ R² = 0.68     Adj. R² = 0.67     F = 124.3 (p = 0.000)
 <li>Rule of thumb: |t| &gt; 2 ≈ significant at 5% (large n).</li>
 </ul>
 
-<h3><label><input type="checkbox" data-k="e4"> 4.4 Classical assumptions (Gauss–Markov) &amp; BLUE</label></h3>
-<div class="learn"><span class="tag">Understand it</span>OLS gives good answers only when certain conditions hold. The most important is that the error term is unrelated to X: everything you left out must not be correlated with what you put in. If that holds, the estimates are unbiased (right on average). If the errors also have constant variance and are not correlated with each other, OLS is the <em>most precise</em> unbiased linear method: it is BLUE. Exams ask you to list the assumptions and say which one gives unbiasedness and which gives efficiency.</div>
+<h3><label><input type="checkbox" data-k="e4"> <span data-lo="4.4 ສົມມຸດຕິຖານຄລາສສິກ (Gauss–Markov) ແລະ BLUE">4.4 Classical assumptions (Gauss–Markov) &amp; BLUE</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>OLS gives good answers only when certain conditions hold. The most important is that the error term is unrelated to X: everything you left out must not be correlated with what you put in. If that holds, the estimates are unbiased (right on average). If the errors also have constant variance and are not correlated with each other, OLS is the <em>most precise</em> unbiased linear method: it is BLUE. Exams ask you to list the assumptions and say which one gives unbiasedness and which gives efficiency.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>OLS ໃຫ້ຄໍາຕອບທີ່ດີ ກໍຕໍ່ເມື່ອເງື່ອນໄຂບາງຢ່າງເປັນຈິງ. ສໍາຄັນທີ່ສຸດ: ຄວາມຜິດພາດ (error) ຕ້ອງບໍ່ກ່ຽວຂ້ອງກັບ X, ສິ່ງທີ່ທ່ານບໍ່ໄດ້ໃສ່ໃນແບບຈໍາລອງ ຕ້ອງບໍ່ສໍາພັນກັບສິ່ງທີ່ໃສ່. ຖ້າເປັນຈິງ ຄ່າປະມານບໍ່ມີອະຄະຕິ (unbiased). ຖ້າ error ມີ variance ຄົງທີ່ ແລະ ບໍ່ສໍາພັນກັນເອງອີກ, OLS ແມ່ນວິທີທີ່<em>ແມ່ນຍໍາທີ່ສຸດ</em>: BLUE. ຂໍ້ສອບມັກໃຫ້ລາຍການສົມມຸດຕິຖານ ແລະ ຖາມວ່າຂໍ້ໃດໃຫ້ unbiasedness, ຂໍ້ໃດໃຫ້ efficiency.</div>
 <ol>
 <li>Linear in parameters</li>
 <li>Random sample</li>
@@ -248,8 +293,9 @@ R² = 0.68     Adj. R² = 0.67     F = 124.3 (p = 0.000)
 </ol>
 <p><strong>Gauss–Markov theorem:</strong> under 1–6, OLS is <strong>BLUE</strong>: the Best (minimum variance) Linear Unbiased Estimator.</p>
 
-<h3><label><input type="checkbox" data-k="e5"> 4.5 When assumptions fail: the table to memorise</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Each broken assumption causes a specific kind of damage, and the exam asks you to match them. The key distinction is: does the problem make the <strong>coefficients</strong> wrong (bias), or only the <strong>standard errors</strong> wrong (bad t-tests)? Omitted variables and endogeneity bias the coefficients, which is serious. Heteroskedasticity and autocorrelation leave coefficients unbiased but make SEs wrong, which is fixable with robust SEs. Multicollinearity isn't a violation at all, just imprecision.</div>
+<h3><label><input type="checkbox" data-k="e5"> <span data-lo="4.5 ເມື່ອສົມມຸດຕິຖານຜິດ: ຕາຕະລາງທີ່ຕ້ອງຈື່">4.5 When assumptions fail: the table to memorise</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Each broken assumption causes a specific kind of damage, and the exam asks you to match them. The key distinction is: does the problem make the <strong>coefficients</strong> wrong (bias), or only the <strong>standard errors</strong> wrong (bad t-tests)? Omitted variables and endogeneity bias the coefficients, which is serious. Heteroskedasticity and autocorrelation leave coefficients unbiased but make SEs wrong, which is fixable with robust SEs. Multicollinearity isn't a violation at all, just imprecision.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ແຕ່ລະສົມມຸດຕິຖານທີ່ຖືກລະເມີດ ກໍ່ຄວາມເສຍຫາຍສະເພາະ. ຈຸດແຍກທີ່ສໍາຄັນ: ບັນຫາເຮັດໃຫ້<strong>ສໍາປະສິດ</strong>ຜິດ (bias), ຫຼື ເຮັດໃຫ້ພຽງແຕ່ <strong>standard error</strong> ຜິດ (t-test ໃຊ້ບໍ່ໄດ້)? ຕົວແປທີ່ຖືກລະເວັ້ນ ແລະ endogeneity ເຮັດໃຫ້ສໍາປະສິດມີອະຄະຕິ: ຮ້າຍແຮງ. Heteroskedasticity ແລະ autocorrelation ສໍາປະສິດຍັງບໍ່ມີອະຄະຕິ ແຕ່ SE ຜິດ: ແກ້ດ້ວຍ robust SE. Multicollinearity ບໍ່ແມ່ນການລະເມີດ, ພຽງແຕ່ຄວາມແມ່ນຍໍາຕໍ່າ.</div>
 <table>
 <tr><th>Problem</th><th>What it is</th><th>Consequence</th><th>Detect</th><th>Fix</th></tr>
 <tr><td>Multicollinearity</td><td>Regressors highly correlated</td><td>Still unbiased, but large SEs, so low t despite high R²</td><td>VIF &gt; 10, high pairwise r</td><td>Drop/combine variables, more data</td></tr>
@@ -262,17 +308,19 @@ R² = 0.68     Adj. R² = 0.67     F = 124.3 (p = 0.000)
 Example: wage on education, omitting ability. Ability raises wage (β₂ &gt; 0) and is positively correlated with education, so β̂₁ is <strong>biased upward</strong>.</p>
 <p><strong>Dummy variable trap</strong>: with an intercept, include k − 1 dummies for k categories (e.g. 4 regions → 3 dummies).</p>
 
-<h3><label><input type="checkbox" data-k="e6"> 4.6 Data types</label></h3>
-<div class="learn"><span class="tag">Understand it</span>The shape of your data decides which problems to worry about. Cross-section data (many households in one year) often show heteroskedasticity, because rich households vary more. Time-series data (Lao GDP 2000–2025) often show autocorrelation and trends. Two series that both trend upward will look strongly related even if they have nothing to do with each other: a spurious regression. Panel data combines both and lets you control for fixed differences between units.</div>
+<h3><label><input type="checkbox" data-k="e6"> <span data-lo="4.6 ປະເພດຂໍ້ມູນ">4.6 Data types</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>The shape of your data decides which problems to worry about. Cross-section data (many households in one year) often show heteroskedasticity, because rich households vary more. Time-series data (Lao GDP 2000–2025) often show autocorrelation and trends. Two series that both trend upward will look strongly related even if they have nothing to do with each other: a spurious regression. Panel data combines both and lets you control for fixed differences between units.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ຮູບແບບຂໍ້ມູນ ກໍານົດວ່າຕ້ອງລະວັງບັນຫາໃດ. ຂໍ້ມູນຕັດຂວາງ (cross-section: ຫຼາຍຄົວເຮືອນໃນປີດຽວ) ມັກມີ heteroskedasticity ເພາະຄົວເຮືອນລວຍແປປວນຫຼາຍກວ່າ. ຂໍ້ມູນອະນຸກົມເວລາ (time series: GDP ລາວ 2000–2025) ມັກມີ autocorrelation ແລະ ແນວໂນ້ມ. ສອງຊຸດທີ່ມີແນວໂນ້ມເພີ່ມຂຶ້ນທັງຄູ່ ຈະເບິ່ງຄືສໍາພັນກັນຫຼາຍ ເຖິງວ່າບໍ່ກ່ຽວຂ້ອງກັນເລີຍ: spurious regression. ຂໍ້ມູນ panel ລວມທັງສອງແບບ.</div>
 <p>Cross-section (many units, one time), time series (one unit, many periods), panel (many units × many periods). Time-series concerns: <strong>stationarity</strong> and <strong>spurious regression</strong> (two trending series give a high R² with no real relationship). Test with ADF (unit root).</p>
 </section>
 
 <!-- ============================================================ -->
 <section id="econ">
-<h2>5 · General Economics</h2>
+<h2 data-lo="5 · ເສດຖະສາດທົ່ວໄປ">5 · General Economics</h2>
 
-<h3><label><input type="checkbox" data-k="g1"> 5.1 Market equilibrium, elasticity, tax</label></h3>
-<div class="learn"><span class="tag">Understand it</span>A market price is where the quantity buyers want equals the quantity sellers offer. Set Qd = Qs and solve. Elasticity measures how <em>sensitive</em> quantity is to price in % terms, so it doesn't depend on units. It matters because it tells a firm whether raising prices raises revenue, and it tells the government who really pays a tax. Whoever is less able to change their behaviour (the more inelastic side) ends up paying more of the tax, no matter who legally hands it to the government.</div>
+<h3><label><input type="checkbox" data-k="g1"> <span data-lo="5.1 ດຸນຍະພາບຕະຫຼາດ, ຄວາມຢືດຢຸ່ນ, ພາສີ">5.1 Market equilibrium, elasticity, tax</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>A market price is where the quantity buyers want equals the quantity sellers offer. Set Qd = Qs and solve. Elasticity measures how <em>sensitive</em> quantity is to price in % terms, so it doesn't depend on units. It matters because it tells a firm whether raising prices raises revenue, and it tells the government who really pays a tax. Whoever is less able to change their behaviour (the more inelastic side) ends up paying more of the tax, no matter who legally hands it to the government.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ລາຄາຕະຫຼາດ ແມ່ນບ່ອນທີ່ປະລິມານທີ່ຜູ້ຊື້ຕ້ອງການ ເທົ່າກັບປະລິມານທີ່ຜູ້ຂາຍສະເໜີ. ໃຫ້ Qd = Qs ແລ້ວແກ້ສົມຜົນ. ຄວາມຢືດຢຸ່ນ (elasticity) ວັດແທກວ່າປະລິມານ<em>ອ່ອນໄຫວ</em>ຕໍ່ລາຄາຫຼາຍປານໃດເປັນ %, ຈຶ່ງບໍ່ຂຶ້ນກັບຫົວໜ່ວຍ. ມັນສໍາຄັນ ເພາະບອກບໍລິສັດວ່າການຂຶ້ນລາຄາຈະເພີ່ມລາຍຮັບບໍ່, ແລະ ບອກລັດຖະບານວ່າໃຜເປັນຜູ້ຈ່າຍພາສີແທ້. ຝ່າຍທີ່ປ່ຽນພຶດຕິກໍາໄດ້ຍາກກວ່າ (ຢືດຢຸ່ນໜ້ອຍກວ່າ) ຈະຈ່າຍພາສີຫຼາຍກວ່າ, ບໍ່ວ່າໃຜເປັນຜູ້ຍື່ນພາສີໃຫ້ລັດ.</div>
 <div class="ex"><p class="q">Qd = 100 − 2P, Qs = 20 + 2P. (a) Equilibrium. (b) Price elasticity of demand at equilibrium. (c) A tax of 4 per unit on sellers: new prices, tax burden, revenue, deadweight loss.</p>
 <details><summary>Solution</summary>
 <p>(a) 100 − 2P = 20 + 2P, so <strong>P = 20, Q = 60</strong>.<br>
@@ -288,8 +336,9 @@ Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div
 </table>
 <p>Price ceiling below equilibrium causes a shortage. Floor (e.g. minimum wage) above equilibrium causes a surplus (unemployment).</p>
 
-<h3><label><input type="checkbox" data-k="g2"> 5.2 Consumer &amp; producer theory</label></h3>
-<div class="learn"><span class="tag">Understand it</span>A consumer keeps rearranging spending until the last kip spent on each good gives the same extra satisfaction. That is the condition MU<sub>x</sub>/P<sub>x</sub> = MU<sub>y</sub>/P<sub>y</sub>. When a price falls, two things happen: the good is now relatively cheaper (substitution effect), and you feel richer (income effect). Firms solve the mirror-image problem: they choose the input mix where the extra output per kip is equal across inputs. In the short run some inputs are fixed, so adding more workers eventually gives smaller and smaller gains (diminishing returns).</div>
+<h3><label><input type="checkbox" data-k="g2"> <span data-lo="5.2 ທິດສະດີຜູ້ບໍລິໂພກ ແລະ ຜູ້ຜະລິດ">5.2 Consumer &amp; producer theory</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>A consumer keeps rearranging spending until the last kip spent on each good gives the same extra satisfaction. That is the condition MU<sub>x</sub>/P<sub>x</sub> = MU<sub>y</sub>/P<sub>y</sub>. When a price falls, two things happen: the good is now relatively cheaper (substitution effect), and you feel richer (income effect). Firms solve the mirror-image problem: they choose the input mix where the extra output per kip is equal across inputs. In the short run some inputs are fixed, so adding more workers eventually gives smaller and smaller gains (diminishing returns).</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ຜູ້ບໍລິໂພກຈັດການໃຊ້ຈ່າຍ ຈົນເງິນກີບສຸດທ້າຍໃນແຕ່ລະສິນຄ້າໃຫ້ຄວາມພໍໃຈເພີ່ມເທົ່າກັນ: MU<sub>x</sub>/P<sub>x</sub> = MU<sub>y</sub>/P<sub>y</sub>. ເມື່ອລາຄາຫຼຸດລົງ ມີສອງຜົນ: ສິນຄ້ານັ້ນຖືກກວ່າເມື່ອທຽບກັບອັນອື່ນ (substitution effect), ແລະ ທ່ານຮູ້ສຶກລວຍຂຶ້ນ (income effect). ບໍລິສັດແກ້ບັນຫາຄ້າຍກັນ: ເລືອກປະສົມປັດໃຈທີ່ຜົນຜະລິດເພີ່ມຕໍ່ກີບເທົ່າກັນ. ໃນໄລຍະສັ້ນ ບາງປັດໃຈຄົງທີ່, ສະນັ້ນການເພີ່ມແຮງງານໄປເລື້ອຍໆ ຈະໃຫ້ຜົນເພີ່ມນ້ອຍລົງ (diminishing returns).</div>
 <ul>
 <li>Consumer optimum: \(MRS = \frac{MU_x}{MU_y} = \frac{P_x}{P_y}\) (equal "bang per kip": MU<sub>x</sub>/P<sub>x</sub> = MU<sub>y</sub>/P<sub>y</sub>).</li>
 <li>Price change = <strong>substitution effect</strong> + <strong>income effect</strong>. Giffen good: income effect is inferior and outweighs substitution.</li>
@@ -298,8 +347,9 @@ Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div
 <li>Law of diminishing marginal returns (short run) vs returns to scale (long run): don't mix them up.</li>
 </ul>
 
-<h3><label><input type="checkbox" data-k="g3"> 5.3 Market structures</label></h3>
-<div class="learn"><span class="tag">Understand it</span>How much power a firm has over price depends on competition. With many identical sellers, no one can charge more than the market price, so firms produce where P = MC and profits are competed away in the long run. A monopolist faces the whole demand curve, so selling one more unit means lowering the price on all units. That is why MR &lt; P. It produces less and charges more than a competitive market would; the lost trades are the deadweight loss. Oligopolies are in between and depend on what rivals do, which is game theory.</div>
+<h3><label><input type="checkbox" data-k="g3"> <span data-lo="5.3 ໂຄງສ້າງຕະຫຼາດ">5.3 Market structures</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>How much power a firm has over price depends on competition. With many identical sellers, no one can charge more than the market price, so firms produce where P = MC and profits are competed away in the long run. A monopolist faces the whole demand curve, so selling one more unit means lowering the price on all units. That is why MR &lt; P. It produces less and charges more than a competitive market would; the lost trades are the deadweight loss. Oligopolies are in between and depend on what rivals do, which is game theory.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ອໍານາດຂອງບໍລິສັດໃນການກໍານົດລາຄາ ຂຶ້ນກັບການແຂ່ງຂັນ. ເມື່ອມີຜູ້ຂາຍຫຼາຍ ແລະ ສິນຄ້າຄືກັນ, ບໍ່ມີໃຜຂາຍແພງກວ່າລາຄາຕະຫຼາດໄດ້, ບໍລິສັດຜະລິດບ່ອນ P = MC ແລະ ກໍາໄລຫາຍໄປໃນໄລຍະຍາວ. ຜູ້ຜູກຂາດ (monopoly) ປະເຊີນກັບເສັ້ນອຸປະສົງທັງໝົດ: ຂາຍເພີ່ມໜຶ່ງໜ່ວຍຕ້ອງຫຼຸດລາຄາທຸກໜ່ວຍ, ຈຶ່ງ MR &lt; P. ມັນຜະລິດໜ້ອຍກວ່າ ແລະ ຂາຍແພງກວ່າຕະຫຼາດແຂ່ງຂັນ; ການຊື້ຂາຍທີ່ສູນເສຍແມ່ນ deadweight loss. Oligopoly ຢູ່ລະຫວ່າງກາງ ແລະ ຂຶ້ນກັບການກະທໍາຂອງຄູ່ແຂ່ງ (ທິດສະດີເກມ).</div>
 <table>
 <tr><th></th><th>Perfect competition</th><th>Monopolistic comp.</th><th>Oligopoly</th><th>Monopoly</th></tr>
 <tr><td>Firms</td><td>Many</td><td>Many</td><td>Few</td><td>One</td></tr>
@@ -312,8 +362,9 @@ Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div
 <details><summary>Solution</summary><p>MR = 100 − 4Q = 20, so Q = 20, P = 60. Competition: P = MC = 20, so Q = 40. DWL = ½(60 − 20)(40 − 20) = <strong>400</strong>. Lerner index (P − MC)/P = 40/60 = 0.67.</p></details></div>
 <p><strong>Prisoner's dilemma</strong>: each player's dominant strategy leads to an outcome worse for both. That is why cartels (OPEC) are unstable. Nash equilibrium = no player gains by changing strategy alone.</p>
 
-<h3><label><input type="checkbox" data-k="g4"> 5.4 Macro measurement</label></h3>
-<div class="learn"><span class="tag">Understand it</span>GDP is the market value of all final goods and services produced inside a country in a period. You can count it by spending (C + I + G + NX). Nominal GDP uses current prices, so it rises with inflation even if nothing more is produced; real GDP uses fixed base-year prices to measure actual output. Inflation is the % rise in the general price level. The real interest rate is what you truly earn after inflation. If inflation is higher than your deposit rate, your savings lose purchasing power.</div>
+<h3><label><input type="checkbox" data-k="g4"> <span data-lo="5.4 ການວັດແທກເສດຖະກິດມະຫາພາກ">5.4 Macro measurement</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>GDP is the market value of all final goods and services produced inside a country in a period. You can count it by spending (C + I + G + NX). Nominal GDP uses current prices, so it rises with inflation even if nothing more is produced; real GDP uses fixed base-year prices to measure actual output. Inflation is the % rise in the general price level. The real interest rate is what you truly earn after inflation. If inflation is higher than your deposit rate, your savings lose purchasing power.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>GDP ແມ່ນມູນຄ່າຕະຫຼາດຂອງສິນຄ້າ ແລະ ບໍລິການສຸດທ້າຍທັງໝົດ ທີ່ຜະລິດພາຍໃນປະເທດໃນໄລຍະໜຶ່ງ. ນັບໄດ້ຈາກການໃຊ້ຈ່າຍ (C + I + G + NX). GDP ຕາມລາຄາປັດຈຸບັນ (nominal) ເພີ່ມຂຶ້ນຕາມເງິນເຟີ້ ເຖິງວ່າບໍ່ໄດ້ຜະລິດຫຼາຍຂຶ້ນ; GDP ແທ້ (real) ໃຊ້ລາຄາປີຖານ ເພື່ອວັດແທກຜົນຜະລິດແທ້. ເງິນເຟີ້ແມ່ນ % ການເພີ່ມຂຶ້ນຂອງລະດັບລາຄາທົ່ວໄປ. ອັດຕາດອກເບ້ຍແທ້ ແມ່ນສິ່ງທີ່ທ່ານໄດ້ແທ້ຫຼັງຫັກເງິນເຟີ້. ຖ້າເງິນເຟີ້ສູງກວ່າດອກເບ້ຍເງິນຝາກ, ເງິນທ້ອນຂອງທ່ານສູນເສຍອໍານາດຊື້.</div>
 <ul>
 <li>GDP (expenditure) = <strong>C + I + G + (X − M)</strong>. GNI = GDP + net factor income from abroad (remittances from Lao workers in Thailand matter here).</li>
 <li>GDP deflator = nominal/real × 100. Example: nominal 1,200, real 1,000 gives deflator 120.</li>
@@ -322,8 +373,9 @@ Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div
 <li>Unemployment rate = unemployed / labour force. Types: frictional, structural, cyclical. Natural rate = frictional + structural.</li>
 </ul>
 
-<h3><label><input type="checkbox" data-k="g5"> 5.5 Keynesian multipliers &amp; AD–AS</label></h3>
-<div class="learn"><span class="tag">Understand it</span>When the government spends 100, that money becomes someone's income. They spend part of it (the MPC), which becomes another person's income, and so on. Adding up all these rounds gives the multiplier 1/(1 − MPC). A tax cut has a smaller effect because people save part of it before any spending happens. The AD–AS model then shows the result: demand shocks move prices and output in the same direction; supply shocks (like a fuel price rise) push prices up and output down. That is stagflation.</div>
+<h3><label><input type="checkbox" data-k="g5"> <span data-lo="5.5 ຕົວຄູນ Keynes ແລະ AD–AS">5.5 Keynesian multipliers &amp; AD–AS</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>When the government spends 100, that money becomes someone's income. They spend part of it (the MPC), which becomes another person's income, and so on. Adding up all these rounds gives the multiplier 1/(1 − MPC). A tax cut has a smaller effect because people save part of it before any spending happens. The AD–AS model then shows the result: demand shocks move prices and output in the same direction; supply shocks (like a fuel price rise) push prices up and output down. That is stagflation.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ເມື່ອລັດຖະບານໃຊ້ຈ່າຍ 100, ເງິນນັ້ນກາຍເປັນລາຍຮັບຂອງຄົນອື່ນ. ເຂົາໃຊ້ຈ່າຍສ່ວນໜຶ່ງ (MPC), ເຊິ່ງກາຍເປັນລາຍຮັບຂອງອີກຄົນ, ແລະ ຕໍ່ໆໄປ. ບວກທຸກຮອບເຂົ້າກັນ ໄດ້ຕົວຄູນ (multiplier) 1/(1 − MPC). ການຫຼຸດພາສີມີຜົນໜ້ອຍກວ່າ ເພາະຄົນເກັບອອມສ່ວນໜຶ່ງກ່ອນໃຊ້ຈ່າຍ. ແບບຈໍາລອງ AD–AS ສະແດງຜົນ: ການຊ໊ອກດ້ານອຸປະສົງ ເຮັດໃຫ້ລາຄາ ແລະ ຜົນຜະລິດປ່ຽນໄປທາງດຽວກັນ; ການຊ໊ອກດ້ານອຸປະທານ (ເຊັ່ນ ລາຄານໍ້າມັນຂຶ້ນ) ເຮັດໃຫ້ລາຄາຂຶ້ນ ແຕ່ຜົນຜະລິດຫຼຸດ: stagflation.</div>
 <p>Spending multiplier \(=\frac{1}{1-MPC}\) (open economy: \(\frac{1}{1-MPC+MPM}\)). Tax multiplier \(=\frac{-MPC}{1-MPC}\). Balanced-budget multiplier = 1.</p>
 <div class="ex"><p class="q">MPC = 0.8. Government raises spending by 100. Change in GDP? What if instead taxes are cut by 100?</p>
 <details><summary>Solution</summary><p>Multiplier = 5, so ΔY = <strong>+500</strong>. Tax multiplier = −0.8/0.2 = −4, so a tax cut of 100 gives ΔY = <strong>+400</strong>. Spending is more powerful because part of a tax cut is saved.</p></details></div>
@@ -333,8 +385,9 @@ Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div
 <li>Phillips curve: short-run trade-off between inflation and unemployment; vertical in the long run.</li>
 </ul>
 
-<h3><label><input type="checkbox" data-k="g6"> 5.6 Money, policy, open economy</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Money is the link between the real economy and prices. If the money supply grows faster than real output, more money chases the same goods and prices rise (MV = PY). Central banks lean against this with interest rates and reserve requirements. In an open economy the exchange rate matters too: a weaker currency helps exporters but makes imports, debt and fuel more expensive in local currency. For a small, import-dependent economy like Laos, this channel is one of the strongest drivers of inflation.</div>
+<h3><label><input type="checkbox" data-k="g6"> <span data-lo="5.6 ເງິນ, ນະໂຍບາຍ, ເສດຖະກິດເປີດ">5.6 Money, policy, open economy</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Money is the link between the real economy and prices. If the money supply grows faster than real output, more money chases the same goods and prices rise (MV = PY). Central banks lean against this with interest rates and reserve requirements. In an open economy the exchange rate matters too: a weaker currency helps exporters but makes imports, debt and fuel more expensive in local currency. For a small, import-dependent economy like Laos, this channel is one of the strongest drivers of inflation.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ເງິນເຊື່ອມເສດຖະກິດແທ້ກັບລາຄາ. ຖ້າປະລິມານເງິນເພີ່ມໄວກວ່າຜົນຜະລິດແທ້, ເງິນຫຼາຍຂຶ້ນໄລ່ຕາມສິນຄ້າເທົ່າເດີມ ແລະ ລາຄາຂຶ້ນ (MV = PY). ທະນາຄານກາງຕ້ານດ້ວຍອັດຕາດອກເບ້ຍ ແລະ ອັດຕາເງິນສໍາຮອງ. ໃນເສດຖະກິດເປີດ ອັດຕາແລກປ່ຽນກໍສໍາຄັນ: ເງິນອ່ອນຄ່າ ຊ່ວຍຜູ້ສົ່ງອອກ ແຕ່ເຮັດໃຫ້ສິນຄ້ານໍາເຂົ້າ, ໜີ້ສິນ ແລະ ນໍ້າມັນແພງຂຶ້ນເປັນເງິນກີບ. ສໍາລັບເສດຖະກິດນ້ອຍທີ່ເພິ່ງພາການນໍາເຂົ້າ ຄືລາວ, ຊ່ອງທາງນີ້ແມ່ນສາເຫດສໍາຄັນທີ່ສຸດອັນໜຶ່ງຂອງເງິນເຟີ້.</div>
 <ul>
 <li>Quantity theory: <strong>MV = PY</strong>. Money growth faster than real output growth leads to inflation.</li>
 <li>Money multiplier = 1 / reserve requirement ratio.</li>
@@ -346,8 +399,9 @@ Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div
 <li>Impossible trinity: you cannot have a fixed exchange rate + free capital flow + independent monetary policy all at once.</li>
 </ul>
 
-<h3><label><input type="checkbox" data-k="g7"> 5.7 Lao economy: have a view (interview gold)</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Examiners like candidates who can connect textbook tools to their own country. Don't memorise numbers you're unsure of. Memorise the <strong>chain of cause and effect</strong> and the concept name for each link. If you can explain "kip depreciates → imports cost more → cost-push inflation → negative real interest rates → people hold USD/THB (dollarisation)", you show you understand §5.4–5.6, not just that you read the news.</div>
+<h3><label><input type="checkbox" data-k="g7"> <span data-lo="5.7 ເສດຖະກິດລາວ: ມີທັດສະນະຂອງຕົນເອງ (ສໍາຄັນສໍາລັບການສໍາພາດ)">5.7 Lao economy: have a view (interview gold)</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Examiners like candidates who can connect textbook tools to their own country. Don't memorise numbers you're unsure of. Memorise the <strong>chain of cause and effect</strong> and the concept name for each link. If you can explain "kip depreciates → imports cost more → cost-push inflation → negative real interest rates → people hold USD/THB (dollarisation)", you show you understand §5.4–5.6, not just that you read the news.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ກໍາມະການມັກຜູ້ສະໝັກທີ່ເຊື່ອມໂຍງທິດສະດີໃນປຶ້ມ ກັບປະເທດຂອງຕົນເອງໄດ້. ຢ່າທ່ອງຕົວເລກທີ່ບໍ່ແນ່ໃຈ. ໃຫ້ຈື່<strong>ຕ່ອງໂສ້ເຫດ ແລະ ຜົນ</strong> ແລະ ຊື່ແນວຄິດຂອງແຕ່ລະຂໍ້. ຖ້າທ່ານອະທິບາຍໄດ້ວ່າ “ເງິນກີບອ່ອນຄ່າ → ສິນຄ້ານໍາເຂົ້າແພງຂຶ້ນ → ເງິນເຟີ້ຈາກຕົ້ນທຶນ (cost-push) → ດອກເບ້ຍແທ້ຕິດລົບ → ຄົນຫັນໄປຖືໂດລາ/ບາດ (dollarisation)”, ທ່ານສະແດງໃຫ້ເຫັນວ່າເຂົ້າໃຈບົດ 5.4–5.6 ແທ້ ບໍ່ແມ່ນພຽງແຕ່ອ່ານຂ່າວ. ໃນການສໍາພາດ ໃຫ້ອະທິບາຍເປັນພາສາອັງກິດ.</div>
 <p>An interviewer from an economics faculty will very likely ask about your own country. Know this storyline and explain it with the tools above:</p>
 <ul>
 <li><strong>Kip depreciation → inflation (2022–2023):</strong> the kip lost a large share of its value against USD and THB. Laos imports fuel and many consumer goods, so this became cost-push, imported inflation. Inflation peaked above 40% (year-on-year) in early 2023, then slowed through 2024–2025. Tools: §5.6 depreciation, §5.5 SRAS shift, §5.4 Fisher (negative real deposit rates push people into USD/THB, which is <em>dollarisation</em>).</li>
@@ -361,15 +415,17 @@ Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div
 
 <!-- ============================================================ -->
 <section id="english">
-<h2>6 · English &amp; interview</h2>
+<h2 data-lo="6 · ພາສາອັງກິດ ແລະ ການສໍາພາດ">6 · English &amp; interview</h2>
 <p>TAEP teaches every course in English. They want proof that you can <em>follow a lecture and write an answer in English</em>. Practise answers <strong>out loud</strong>, 45–90 seconds each. Structure: <strong>point → reason → example → link back</strong>.</p>
 
-<h3><label><input type="checkbox" data-k="i1"> 6.1 Self-introduction (fill in and memorise)</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Your first minute decides how the panel listens to the rest. A self-introduction should be specific: name, department, a real interest with a real reason, and what you want from the exchange. Generic phrases ("I am hard-working and friendly") are forgettable. Write it, cut it to under 60 seconds, then say it aloud until it sounds natural, not memorised.</div>
+<h3><label><input type="checkbox" data-k="i1"> <span data-lo="6.1 ການແນະນໍາຕົວ (ຕື່ມ ແລະ ທ່ອງຈໍາ)">6.1 Self-introduction (fill in and memorise)</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Your first minute decides how the panel listens to the rest. A self-introduction should be specific: name, department, a real interest with a real reason, and what you want from the exchange. Generic phrases ("I am hard-working and friendly") are forgettable. Write it, cut it to under 60 seconds, then say it aloud until it sounds natural, not memorised.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ນາທີທໍາອິດ ຕັດສິນວ່າກໍາມະການຈະຟັງທ່ານແນວໃດ. ການແນະນໍາຕົວຕ້ອງເຈາະຈົງ: ຊື່, ພາກວິຊາ, ຄວາມສົນໃຈແທ້ພ້ອມເຫດຜົນແທ້, ແລະ ສິ່ງທີ່ຢາກໄດ້ຈາກໂຄງການແລກປ່ຽນ. ຄໍາເວົ້າທົ່ວໄປ (“ຂ້ອຍຂະຫຍັນ ແລະ ເປັນມິດ”) ບໍ່ມີໃຜຈື່. ຂຽນມັນ, ຕັດໃຫ້ສັ້ນກວ່າ 60 ວິນາທີ, ແລ້ວເວົ້າອອກສຽງເປັນພາສາອັງກິດ ຈົນຟັງເປັນທໍາມະຊາດ ບໍ່ແມ່ນທ່ອງຈໍາ.</div>
 <blockquote>Good morning. My name is ___, and I am a second-year student in the Department of ___ at the Faculty of Economics and Business Management, National University of Laos. My GPA is ___. I am especially interested in ___ (e.g. applied econometrics / international trade / monetary policy) because ___ (one concrete Lao reason, e.g. "I saw how the kip depreciation raised prices for my family's business"). I want to join the Teikyo exchange program to study ___ in English and to learn how Japan ___. After I return, I hope to ___.</blockquote>
 
-<h3><label><input type="checkbox" data-k="i2"> 6.2 Likely questions and strong answer skeletons</label></h3>
-<div class="learn"><span class="tag">Understand it</span>Interview questions test two things: your reasoning and your English under pressure. Use the same structure every time: <strong>Point</strong> (answer in one sentence), <strong>Reason</strong>, <strong>Example</strong> (ideally from Laos), then <strong>Link back</strong> to the question. Open each question below only after you have said your own answer aloud.</div>
+<h3><label><input type="checkbox" data-k="i2"> <span data-lo="6.2 ຄໍາຖາມທີ່ອາດຖືກຖາມ ແລະ ໂຄງຮ່າງຄໍາຕອບ">6.2 Likely questions and strong answer skeletons</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>Interview questions test two things: your reasoning and your English under pressure. Use the same structure every time: <strong>Point</strong> (answer in one sentence), <strong>Reason</strong>, <strong>Example</strong> (ideally from Laos), then <strong>Link back</strong> to the question. Open each question below only after you have said your own answer aloud.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ຄໍາຖາມສໍາພາດ ທົດສອບສອງຢ່າງ: ການໃຊ້ເຫດຜົນ ແລະ ພາສາອັງກິດພາຍໃຕ້ຄວາມກົດດັນ. ໃຊ້ໂຄງສ້າງດຽວກັນທຸກເທື່ອ: <strong>Point</strong> (ຕອບໃນປະໂຫຍກດຽວ), <strong>Reason</strong> (ເຫດຜົນ), <strong>Example</strong> (ຕົວຢ່າງ, ດີທີ່ສຸດຈາກລາວ), <strong>Link back</strong> (ກັບຄືນຫາຄໍາຖາມ). ເປີດແຕ່ລະຄໍາຖາມລຸ່ມນີ້ ຫຼັງຈາກເວົ້າຄໍາຕອບຂອງຕົນເອງອອກສຽງແລ້ວເທົ່ານັ້ນ. ຄໍາຕອບຕົວຢ່າງເປັນພາສາອັງກິດ ເພາະການສໍາພາດເປັນພາສາອັງກິດ.</div>
 <details><summary>Why do you want to study at Teikyo / in Japan?</summary><p>Name TAEP specifically: all courses in English, partners across 7 ASEAN countries, so you study with classmates from the region. Japan is a model of post-war development and a top development partner of Laos. Be specific about one subject you want to take (e.g. international economics, Asian economic history).</p></details>
 <details><summary>Why should we choose you over other students?</summary><p>Three short proofs: academic (GPA, best subject), English (how you practise), and character (a time you worked hard or led something). End with a contribution: "I will share what I learn with my faculty when I return."</p></details>
 <details><summary>Explain inflation in Laos in simple English.</summary><p>"Inflation means the general price level rises, so money buys less. In Laos, the main cause in 2022–2023 was the kip losing value. Because we import fuel and many goods, a weaker kip made imports more expensive, and those costs passed to consumers. This is called cost-push or imported inflation. The Bank of Lao PDR responded by tightening monetary policy and trying to stabilise the exchange rate."</p></details>
@@ -379,18 +435,20 @@ Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div
 <details><summary>How will you handle life in Japan (culture, cost, loneliness)?</summary><p>Show maturity: budgeting, learning basic Japanese (greetings, はじめまして), respecting rules (punctuality, rubbish separation), joining clubs and the international community.</p></details>
 <details><summary>Explain one economic concept to me as if I were not an economist.</summary><p>Pick <em>opportunity cost</em> or <em>supply and demand</em> and use a Lao example (sticky rice price after a bad harvest: supply falls, price rises). Short, clear, with an example: this is what lecturers test.</p></details>
 
-<h3><label><input type="checkbox" data-k="i3"> 6.3 Vocabulary you must be able to say and write</label></h3>
-<div class="learn"><span class="tag">Understand it</span>In an English-taught program you will hear these words in every lecture. You need to be able to <em>say</em> them clearly and <em>write</em> them with correct spelling. Read the list aloud. For any word you can't explain in one English sentence, go back to its lesson.</div>
+<h3><label><input type="checkbox" data-k="i3"> <span data-lo="6.3 ຄໍາສັບທີ່ຕ້ອງເວົ້າ ແລະ ຂຽນໄດ້">6.3 Vocabulary you must be able to say and write</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>In an English-taught program you will hear these words in every lecture. You need to be able to <em>say</em> them clearly and <em>write</em> them with correct spelling. Read the list aloud. For any word you can't explain in one English sentence, go back to its lesson.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ໃນໂຄງການທີ່ສອນເປັນພາສາອັງກິດ ທ່ານຈະໄດ້ຍິນຄໍາສັບເຫຼົ່ານີ້ທຸກຊົ່ວໂມງຮຽນ. ທ່ານຕ້ອງ<em>ເວົ້າ</em>ໄດ້ຊັດເຈນ ແລະ <em>ຂຽນ</em>ສະກົດຖືກ. ອ່ານລາຍການອອກສຽງ. ຄໍາໃດທີ່ອະທິບາຍເປັນພາສາອັງກິດໃນປະໂຫຍກດຽວບໍ່ໄດ້, ໃຫ້ກັບໄປອ່ານບົດຮຽນຂອງມັນ.</div>
 <p class="vocab">ceteris paribus · equilibrium · surplus / shortage · elasticity (elastic / inelastic) · marginal cost · opportunity cost · comparative advantage · externality · public good · deadweight loss · aggregate demand / supply · fiscal / monetary policy · exchange-rate depreciation / appreciation · inflation / deflation / stagflation · GDP per capita · current account deficit · foreign reserves · public debt · remittances · estimate / estimator · coefficient · statistically significant · null hypothesis · standard error · confidence interval · regression · residual · bias · heteroskedasticity · multicollinearity · sample / population · correlation does not imply causation</p>
 
-<h3><label><input type="checkbox" data-k="i4"> 6.4 Writing an English answer (if there is an essay)</label></h3>
-<div class="learn"><span class="tag">Understand it</span>If the exam has a written part, the marker wants a clear, organised answer, not long sentences. One idea per sentence. Name the concept, explain the mechanism step by step, give one example, and finish. A diagram described in words ("demand shifts right, so price and quantity both rise") shows understanding even without drawing.</div>
+<h3><label><input type="checkbox" data-k="i4"> <span data-lo="6.4 ການຂຽນຄໍາຕອບເປັນພາສາອັງກິດ">6.4 Writing an English answer (if there is an essay)</span></label></h3>
+<div class="learn en"><span class="tag">Understand it</span>If the exam has a written part, the marker wants a clear, organised answer, not long sentences. One idea per sentence. Name the concept, explain the mechanism step by step, give one example, and finish. A diagram described in words ("demand shifts right, so price and quantity both rise") shows understanding even without drawing.</div>
+<div class="learn lo"><span class="tag">ເຂົ້າໃຈມັນ</span>ຖ້າມີພາກຂຽນ, ຜູ້ກວດຢາກໄດ້ຄໍາຕອບທີ່ຊັດເຈນ ແລະ ເປັນລະບົບ ບໍ່ແມ່ນປະໂຫຍກຍາວ. ໜຶ່ງແນວຄິດຕໍ່ໜຶ່ງປະໂຫຍກ. ບອກຊື່ແນວຄິດ, ອະທິບາຍກົນໄກເທື່ອລະຂັ້ນ, ໃຫ້ຕົວຢ່າງໜຶ່ງ, ແລ້ວຈົບ. ການອະທິບາຍແຜນວາດເປັນຄໍາເວົ້າ (“demand shifts right, so price and quantity both rise”) ສະແດງຄວາມເຂົ້າໃຈ ເຖິງວ່າບໍ່ໄດ້ແຕ້ມ.</div>
 <p>Template, about 150–200 words: <strong>(1)</strong> one-sentence answer → <strong>(2)</strong> define the key term → <strong>(3)</strong> mechanism with a diagram described in words ("the supply curve shifts left, so…") → <strong>(4)</strong> a Lao or real-world example → <strong>(5)</strong> one-line conclusion / limitation. Short sentences beat long broken ones.</p>
 </section>
 
 <!-- ============================================================ -->
 <section id="mock">
-<h2>7 · Mock exam (2 hours, closed book)</h2>
+<h2 data-lo="7 · ບົດສອບເສັງທົດລອງ (2 ຊົ່ວໂມງ, ປິດປຶ້ມ)">7 · Mock exam (2 hours, closed book)</h2>
 <p>Do this on Sunday morning with a timer. Score 2 points per question. Target: <strong>≥ 32/40</strong>.</p>
 <ol class="mock">
 <li>Find dy/dx: (a) \(y=(3x^2+1)^4\) &nbsp;(b) \(y=x^2e^{x}\) &nbsp;(c) \(y=\ln(5x^3)\)
@@ -438,7 +496,7 @@ Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div
 
 <!-- ============================================================ -->
 <section id="sheet">
-<h2>8 · One-page formula sheet</h2>
+<h2 data-lo="8 · ສູດລວມ 1 ໜ້າ">8 · One-page formula sheet</h2>
 <div class="grid">
 <div><h4>Math</h4>
 \(x^n\to nx^{n-1}\) · max: f' = 0, f'' &lt; 0<br>
@@ -468,7 +526,8 @@ MV = PY · r = i − π</div>
 
 <!-- ============================================================ -->
 <section id="tactics">
-<h2>9 · Exam-day tactics</h2>
+<h2 data-lo="9 · ເຕັກນິກມື້ສອບເສັງ">9 · Exam-day tactics</h2>
+<div class="en">
 <ul>
 <li>Bring: student ID, 2 pens, pencil, eraser, <strong>calculator</strong> (ask the faculty if it's allowed), watch.</li>
 <li>First 3 minutes: read every question and mark the easy ones. Do those first to bank points.</li>
@@ -479,13 +538,27 @@ MV = PY · r = i − π</div>
 <li>Last 10 minutes: check arithmetic signs (+/−) and that you answered what was asked (Q <em>and</em> P, not just Q).</li>
 </ul>
 <p class="callout">After the exam: the faculty sends nominations by 17 Dec 2026. Prepare scans of your transcript and ID now, and check your passport validity (it must cover Sept 2027 → mid-2028) so you are ready if Teikyo asks for documents fast.</p>
+</div>
+<div class="lo">
+<ul>
+<li>ເອົາໄປ: ບັດນັກສຶກສາ, ບິກ 2 ກ້ານ, ສໍດໍາ, ຢາງລົບ, <strong>ເຄື່ອງຄິດເລກ</strong> (ຖາມຄະນະວ່າອະນຸຍາດບໍ່), ໂມງ.</li>
+<li>3 ນາທີທໍາອິດ: ອ່ານທຸກຂໍ້ ແລະ ໝາຍຂໍ້ງ່າຍ. ເຮັດຂໍ້ງ່າຍກ່ອນ ເພື່ອເກັບຄະແນນ.</li>
+<li>ຂຽນທຸກຂັ້ນຕອນ. ຄໍາຕອບສຸດທ້າຍຜິດ ແຕ່ວິທີຖືກ ກໍຍັງໄດ້ຄະແນນບາງສ່ວນ. ຂຽນຫົວໜ່ວຍ ແລະ ການຕີຄວາມໝາຍສັ້ນໆ (“so demand is inelastic”).</li>
+<li>ເມື່ອໃຫ້ຄໍານິຍາມ ໃຫ້ເພີ່ມຕົວຢ່າງ: ຈາກ 1 ຄະແນນ ກາຍເປັນ 2 ຄະແນນ.</li>
+<li>ຂຽນພາສາອັງກິດ: ປະໂຫຍກສັ້ນ, ສະກົດຄໍາສັບສໍາຄັນໃຫ້ຖືກ (ເບິ່ງ §6.3).</li>
+<li>ຖ້າມີສໍາພາດ: ນັ່ງຊື່, ຍິ້ມ, ຕອບ 45–90 ວິນາທີ, ແລະ ເວົ້າວ່າ “Could you repeat the question, please?” ຖ້າຈໍາເປັນ, ດີກວ່າເດົາ.</li>
+<li>10 ນາທີສຸດທ້າຍ: ກວດເຄື່ອງໝາຍ +/− ແລະ ກວດວ່າຕອບສິ່ງທີ່ຖາມຄົບ (Q <em>ແລະ</em> P, ບໍ່ແມ່ນແຕ່ Q).</li>
+</ul>
+<p class="callout">ຫຼັງສອບເສັງ: ຄະນະສົ່ງລາຍຊື່ພາຍໃນ 17 ທັນວາ 2026. ກຽມສະແກນໃບຄະແນນ ແລະ ບັດປະຈໍາຕົວໄວ້ ແລະ ກວດອາຍຸໜັງສືຜ່ານແດນ (ຕ້ອງໃຊ້ໄດ້ຕັ້ງແຕ່ ກັນຍາ 2027 ຫາ ກາງປີ 2028), ເພື່ອພ້ອມຖ້າ Teikyo ຂໍເອກະສານດ່ວນ.</p>
+</div>
 </section>
 
 <footer>
 <p>Sources: NUOL letter No. 1562 (30 Nov 2026); <a href="https://www.teikyo-u.ac.jp/en/topics/2026/0105">Teikyo — visit to NUOL &amp; MOU renewal</a>; <a href="https://www.teikyo-u.ac.jp/en/faculties/economy_d/special_education">Teikyo Faculty of Economics — TAEP</a>; <a href="https://www.teikyo-u.ac.jp/en/topics/2026/0226">Teikyo — TAEP since 2014, courses entirely in English</a>; <a href="https://www.teikyo-u.ac.jp/en/faculties/economy_d/i_economy">Department of International Economy (Hachioji)</a>.</p>
-<p>Progress: <span id="progress">0</span> lessons learned. <button id="reset">Reset progress</button></p>
+<p><span data-lo="ຄວາມຄືບໜ້າ:">Progress:</span> <span id="progress">0</span> <span data-lo="ບົດຮຽນ.">lessons learned.</span> <button id="reset" data-lo="ລຶບຄວາມຄືບໜ້າ">Reset progress</button></p>
 </footer>
 </main>
+<script src="lang.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

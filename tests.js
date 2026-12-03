@@ -8,6 +8,8 @@ function pick(a){return a[Math.floor(Math.random()*a.length)]}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 var $=function(id){return document.getElementById(id)};
 var B=window.BANK, keys=Object.keys(B);
+var SETLO={math:'ຊຸດ 1 · ຄະນິດສາດ',stats:'ຊຸດ 2 · ສະຖິຕິ',metrics:'ຊຸດ 3 · ເສດຖະມິຕິ',micro:'ຊຸດ 4 · ເສດຖະສາດຈຸລະພາກ',macro:'ຊຸດ 5 · ເສດຖະສາດມະຫາພາກ',english:'ຊຸດ 6 · ພາສາອັງກິດສໍາລັບເສດຖະສາດ'};
+function setName(k){return k==='mixed'?T('Mixed mock test','ບົດສອບເສັງທົດລອງແບບປະສົມ'):T(B[k].name,SETLO[k])}
 
 /* ---------- progress + set cards ---------- */
 function renderHome(){
@@ -16,19 +18,19 @@ function renderHome(){
   if(store.mixed&&store.mixed.best>=80)passed++;
   var pct=Math.round(passed/total*100);
   $('pbar-fill').style.width=pct+'%';
-  $('pbar-text').textContent=passed+' / '+total+' tests passed (≥ 80%)';
+  $('pbar-text').textContent=passed+' / '+total+T(' tests passed (≥ 80%)',' ບົດທົດສອບທີ່ຜ່ານ (≥ 80%)');
   var drills=store.drill||{right:0,tries:0};
   var html='';
-  keys.forEach(function(k){html+=card(k,B[k].name,B[k].q.length+' questions',store[k])});
-  html+=card('mixed','Mixed mock test','20 random questions from all sets. New test every time.',store.mixed);
-  html+='<div class="card" data-go="drill"><h3>Number drill</h3><p>Unlimited calculation problems with fresh numbers every time.</p><p class="score">'+drills.right+' correct of '+drills.tries+' tried</p><button>Start drill</button></div>';
+  keys.forEach(function(k){html+=card(k,setName(k),B[k].q.length+T(' questions',' ຂໍ້'),store[k])});
+  html+=card('mixed',setName('mixed'),T('20 random questions from all sets. New test every time.','ສຸ່ມ 20 ຂໍ້ຈາກທຸກຊຸດ. ບົດໃໝ່ທຸກເທື່ອ.'),store.mixed);
+  html+='<div class="card" data-go="drill"><h3>'+T('Number drill','ແບບຝຶກຄິດໄລ່')+'</h3><p>'+T('Unlimited calculation problems with fresh numbers every time.','ໂຈດຄິດໄລ່ບໍ່ມີວັນໝົດ, ຕົວເລກໃໝ່ທຸກເທື່ອ.')+'</p><p class="score">'+T(drills.right+' correct of '+drills.tries+' tried','ຖືກ '+drills.right+' ຈາກ '+drills.tries+' ຂໍ້')+'</p><button>'+T('Start drill','ເລີ່ມຝຶກ')+'</button></div>';
   $('cards').innerHTML=html;
   [].forEach.call(document.querySelectorAll('.card'),function(c){c.querySelector('button').onclick=function(){c.dataset.go==='drill'?startDrill():startTest(c.dataset.go)}});
 }
 function card(k,name,sub,s){
   var best=s?s.best:null;
-  var badge=best==null?'Not taken':(best>=80?'Passed · best '+best+'%':'Best '+best+'% (aim for 80%)');
-  return '<div class="card'+(best>=80?' done':'')+'" data-go="'+k+'"><h3>'+esc(name)+'</h3><p>'+esc(sub)+'</p><p class="score">'+badge+(s?' · '+s.attempts+' attempt'+(s.attempts>1?'s':''):'')+'</p><button>'+(best==null?'Start':'Retake')+'</button></div>';
+  var badge=best==null?T('Not taken','ຍັງບໍ່ໄດ້ເຮັດ'):(best>=80?T('Passed · best ','ຜ່ານ · ດີສຸດ ')+best+'%':T('Best ','ດີສຸດ ')+best+T('% (aim for 80%)','% (ເປົ້າໝາຍ 80%)'));
+  return '<div class="card'+(best>=80?' done':'')+'" data-go="'+k+'"><h3>'+esc(name)+'</h3><p>'+esc(sub)+'</p><p class="score">'+badge+(s?' · '+T(s.attempts+' attempt'+(s.attempts>1?'s':''),'ເຮັດ '+s.attempts+' ເທື່ອ'):'')+'</p><button>'+(best==null?T('Start','ເລີ່ມ'):T('Retake','ເຮັດຄືນ'))+'</button></div>';
 }
 
 /* ---------- MCQ test ---------- */
@@ -38,13 +40,13 @@ function startTest(k){
   if(k==='mixed'){qs=[];keys.forEach(function(x){B[x].q.forEach(function(q){qs.push(q)})});qs=shuffle(qs).slice(0,20)}
   else qs=shuffle(B[k].q);
   cur={k:k,qs:qs.map(function(q){return {q:q[0],correct:q[1][0],opts:shuffle(q[1]),why:q[2]}})};
-  var h='<h2>'+(k==='mixed'?'Mixed mock test':esc(B[k].name))+'</h2><p class="muted">Answer every question, then press <strong>Mark my test</strong>. Options are shuffled each attempt.</p><ol class="quiz">';
+  var h='<h2>'+esc(setName(k))+'</h2><p class="muted">'+T('Answer every question, then press <strong>Mark my test</strong>. Options are shuffled each attempt.','ຕອບທຸກຂໍ້ ແລ້ວກົດ <strong>ກວດຄະແນນ</strong>. ຕົວເລືອກຖືກສັບປ່ຽນທຸກເທື່ອ.')+'</p><ol class="quiz">';
   cur.qs.forEach(function(q,i){
     h+='<li id="q'+i+'"><p class="qq">'+esc(q.q)+'</p>';
     q.opts.forEach(function(o,j){h+='<label class="opt"><input type="radio" name="r'+i+'" value="'+j+'"> '+esc(o)+'</label>'});
     h+='<div class="why" hidden></div></li>';
   });
-  h+='</ol><div class="bar"><button id="mark" class="primary">Mark my test</button> <button id="back">Back to all tests</button></div><div id="result"></div>';
+  h+='</ol><div class="bar"><button id="mark" class="primary">'+T('Mark my test','ກວດຄະແນນ')+'</button> <button id="back">'+T('Back to all tests','ກັບໄປໜ້າບົດທົດສອບ')+'</button></div><div id="result"></div>';
   show(h);$('mark').onclick=mark;$('back').onclick=home;
 }
 function mark(){
@@ -55,13 +57,13 @@ function mark(){
     if(ok)right++;
     li.className=ok?'right':'wrong';
     why.hidden=false;
-    why.innerHTML=(ok?'<strong>Correct.</strong> ':'<strong>Answer: '+esc(q.correct)+'.</strong> ')+esc(q.why);
+    why.innerHTML=(ok?'<strong>'+T('Correct.','ຖືກຕ້ອງ.')+'</strong> ':'<strong>'+T('Answer: ','ຄໍາຕອບ: ')+esc(q.correct)+'.</strong> ')+esc(q.why);
     [].forEach.call(li.querySelectorAll('input'),function(x){x.disabled=true});
   });
   var pct=Math.round(right/cur.qs.length*100), s=store[cur.k]||{best:0,attempts:0};
   s.attempts++; s.best=Math.max(s.best,pct); store[cur.k]=s; save();
-  var msg=pct>=90?'Excellent: exam-ready on this set.':pct>=80?'Passed. Review the red ones once more.':pct>=60?'Getting there. Re-read the lessons for the red questions, then retake.':'Go back to the lessons for this topic first, then retake.';
-  $('result').innerHTML='<div class="callout"><strong>Score: '+right+' / '+cur.qs.length+' ('+pct+'%)</strong>'+(unanswered?' · '+unanswered+' unanswered':'')+'<br>'+msg+'</div><button id="retake" class="primary">Retake (new order)</button> <button id="back2">Back to all tests</button>';
+  var msg=pct>=90?T('Excellent: exam-ready on this set.','ດີເລີດ: ພ້ອມສອບເສັງໃນຫົວຂໍ້ນີ້.'):pct>=80?T('Passed. Review the red ones once more.','ຜ່ານ. ທົບທວນຂໍ້ສີແດງອີກເທື່ອໜຶ່ງ.'):pct>=60?T('Getting there. Re-read the lessons for the red questions, then retake.','ໃກ້ແລ້ວ. ອ່ານບົດຮຽນຂອງຂໍ້ສີແດງຄືນ ແລ້ວເຮັດໃໝ່.'):T('Go back to the lessons for this topic first, then retake.','ກັບໄປອ່ານບົດຮຽນຫົວຂໍ້ນີ້ກ່ອນ ແລ້ວເຮັດໃໝ່.');
+  $('result').innerHTML='<div class="callout"><strong>'+T('Score: ','ຄະແນນ: ')+right+' / '+cur.qs.length+' ('+pct+'%)</strong>'+(unanswered?' · '+unanswered+T(' unanswered',' ຂໍ້ບໍ່ໄດ້ຕອບ'):'')+'<br>'+msg+'</div><button id="retake" class="primary">'+T('Retake (new order)','ເຮັດຄືນ (ລໍາດັບໃໝ່)')+'</button> <button id="back2">'+T('Back to all tests','ກັບໄປໜ້າບົດທົດສອບ')+'</button>';
   $('mark').disabled=true;$('retake').onclick=function(){startTest(cur.k)};$('back2').onclick=home;
   $('result').scrollIntoView({behavior:'smooth'});
 }
@@ -103,24 +105,24 @@ function(){var p=pick([0.2,0.3,0.4,0.5,0.6]),n=ri(3,6),k=ri(0,n),comb=1;for(var 
 ];
 var d=null;
 function startDrill(){
-  show('<h2>Number drill</h2><p class="muted">Type a number (use − for negatives, a dot for decimals). Answers within rounding are accepted. Every problem is new.</p><div id="drillbox"></div><div class="bar"><button id="back">Back to all tests</button></div>');
+  show('<h2>'+T('Number drill','ແບບຝຶກຄິດໄລ່')+'</h2><p class="muted">'+T('Type a number (use − for negatives, a dot for decimals). Answers within rounding are accepted. Every problem is new.','ພິມຕົວເລກ (ໃຊ້ − ສໍາລັບຄ່າລົບ, ຈຸດ ສໍາລັບທົດສະນິຍົມ). ຍອມຮັບຄໍາຕອບທີ່ປັດເສດໃກ້ຄຽງ. ທຸກໂຈດແມ່ນໃໝ່.')+'</p><div id="drillbox"></div><div class="bar"><button id="back">'+T('Back to all tests','ກັບໄປໜ້າບົດທົດສອບ')+'</button></div>');
   $('back').onclick=home; nextDrill();
 }
 function nextDrill(){
   d=pick(GEN)();
   var s=store.drill||{right:0,tries:0,streak:0};
-  $('drillbox').innerHTML='<div class="drill"><span class="tag">'+esc(d.t)+'</span><p class="qq">'+esc(d.q)+'</p><input id="ans" inputmode="decimal" autocomplete="off" placeholder="Your answer"> <button id="chk" class="primary">Check</button><div id="fb"></div><p class="muted">Score: '+s.right+' / '+s.tries+' · streak '+(s.streak||0)+'</p></div>';
+  $('drillbox').innerHTML='<div class="drill"><span class="tag">'+esc(d.t)+'</span><p class="qq">'+esc(d.q)+'</p><input id="ans" inputmode="decimal" autocomplete="off" placeholder="'+T('Your answer','ຄໍາຕອບຂອງທ່ານ')+'"> <button id="chk" class="primary">'+T('Check','ກວດ')+'</button><div id="fb"></div><p class="muted">'+T('Score: ','ຄະແນນ: ')+s.right+' / '+s.tries+T(' · streak ',' · ຖືກຕິດຕໍ່ກັນ ')+(s.streak||0)+'</p></div>';
   $('ans').focus();
   $('ans').onkeydown=function(e){if(e.key==='Enter')$('chk').click()};
   $('chk').onclick=check;
 }
 function check(){
   var v=parseFloat($('ans').value.replace('−','-').replace(',','.'));
-  if(isNaN(v)){$('fb').innerHTML='<p class="wrongt">Enter a number.</p>';return}
+  if(isNaN(v)){$('fb').innerHTML='<p class="wrongt">'+T('Enter a number.','ກະລຸນາພິມຕົວເລກ.')+'</p>';return}
   var ok=Math.abs(v-d.a)<=Math.max(0.011,Math.abs(d.a)*0.005);
   var s=store.drill||{right:0,tries:0,streak:0};
   s.tries++; if(ok){s.right++;s.streak=(s.streak||0)+1}else s.streak=0; store.drill=s; save();
-  $('fb').innerHTML='<p class="'+(ok?'rightt':'wrongt')+'"><strong>'+(ok?'Correct!':'Not quite. Answer: '+d.a)+'</strong><br>'+esc(d.s)+'</p><button id="nx" class="primary">Next problem →</button>';
+  $('fb').innerHTML='<p class="'+(ok?'rightt':'wrongt')+'"><strong>'+(ok?T('Correct!','ຖືກຕ້ອງ!'):T('Not quite. Answer: ','ຍັງບໍ່ຖືກ. ຄໍາຕອບ: ')+d.a)+'</strong><br>'+esc(d.s)+'</p><button id="nx" class="primary">'+T('Next problem →','ໂຈດຕໍ່ໄປ →')+'</button>';
   $('chk').disabled=true; $('nx').onclick=nextDrill; $('nx').focus();
 }
 
@@ -128,5 +130,6 @@ function check(){
 function show(h){$('home').hidden=true;$('stage').hidden=false;$('stage').innerHTML=h;window.scrollTo(0,0)}
 function home(){$('stage').hidden=true;$('home').hidden=false;renderHome();window.scrollTo(0,0)}
 $('resetT').onclick=function(){store={};localStorage.removeItem(KEY);renderHome()};
+document.addEventListener('langchange',function(){if(!$('home').hidden)renderHome()});
 renderHome();
 })();
