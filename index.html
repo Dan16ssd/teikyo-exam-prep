@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teikyo Exchange Selection Exam — Study Guide (7 Dec 2026)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}]})"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="toc">
+  <div class="brand">Teikyo Prep</div>
+  <div id="countdown"></div>
+  <a href="#exam">0 · The exam</a>
+  <a href="#plan">1 · 4-day plan</a>
+  <a href="#math">2 · Mathematics</a>
+  <a href="#stats">3 · Statistics</a>
+  <a href="#metrics">4 · Econometrics</a>
+  <a href="#econ">5 · General Economics</a>
+  <a href="#english">6 · English &amp; interview</a>
+  <a href="#mock">7 · Mock exam</a>
+  <a href="#sheet">8 · Formula sheet</a>
+  <a href="#tactics">9 · Exam-day tactics</a>
+</nav>
+
+<main>
+<header>
+  <p class="kicker">NUOL · Faculty of Economics &amp; Business Management → Teikyo University (Japan)</p>
+  <h1>Selection exam study guide</h1>
+  <p class="lede">Exam: <strong>Monday 7 December 2026</strong>. Exchange: 2 semesters from <strong>September 2027</strong>, Hachioji Campus, all lectures in English.
+  This page covers exactly what the faculty letter says you will be judged on: <em>General Economics, Econometrics, Mathematics, Statistics</em>, plus English. Every worked example has been checked by hand. Tick the boxes as you master each topic. Your progress is saved in this browser.</p>
+</header>
+
+<!-- ============================================================ -->
+<section id="exam">
+<h2>0 · What this exam actually is</h2>
+<p>Source: NUOL Office of International Relations, letter No. 1562 dated 30 Nov 2026, based on the MOU between NUOL and Teikyo University (renewed 11 Nov 2025).</p>
+<table>
+<tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Program</td><td>TAEP (Teikyo University Asia Exchange Program) is run by Teikyo's Faculty of Economics at Hachioji Campus, Tokyo. It has existed since 2014, has partners in 7 SE Asian countries, and every course is taught in English.</td></tr>
+<tr><td>Places</td><td>The faculty nominates <strong>10–15 students</strong>. You are competing for a ranking, so you need to score above the others, not just pass.</td></tr>
+<tr><td>Eligibility</td><td>(1) 2nd-year student, GPA ≥ 3.00 &nbsp;(2) good spoken &amp; written English &nbsp;(3) knowledge of General Economics, Econometrics, Mathematics, Statistics &nbsp;(4) good health</td></tr>
+<tr><td>After the exam</td><td>The faculty sends the list (PDF + Word) and transcripts to the International Relations Office (room 107) <strong>by 17 Dec 2026</strong>. Teikyo makes the final selection and the result comes back through NUOL.</td></tr>
+</table>
+<div class="callout warn"><strong>About past papers:</strong> no past papers for this selection exam are published anywhere online. It is written by your own faculty. Faculty-written selection tests almost always pull from the core courses you already took in years 1–2: Principles of Micro/Macro, Math for Economists, Statistics I, and Intro Econometrics. So this guide trains <em>those</em> problem types. Two things are worth doing today: ask a senior who went on TAEP before (NUOL students have gone since 2014) what format they got, and ask the faculty office whether the test is written-only or also has an interview.</div>
+<div class="callout"><strong>The scoring reality:</strong> most students can define terms. What gets you ranked in the top 15 is (a) <em>calculating</em> correctly and fast (equilibrium, elasticity, optimisation, regression coefficients, test statistics) and (b) <em>explaining in English</em>. This guide puts most of its weight on those two.</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="plan">
+<h2>1 · The 4-day plan (3–6 Dec)</h2>
+<table class="plan">
+<tr><th>Day</th><th>Morning (3h)</th><th>Afternoon (3h)</th><th>Evening (1.5h)</th></tr>
+<tr><td><strong>Thu 3</strong></td><td>§2 Math: derivatives, optimisation, Lagrange</td><td>§5 Micro: equilibrium, elasticity, tax, monopoly</td><td>§6 Write your 60-second self-introduction and say it aloud 5×</td></tr>
+<tr><td><strong>Fri 4</strong></td><td>§3 Statistics: descriptive, probability, distributions</td><td>§3 Inference: CI, hypothesis tests (do every example)</td><td>§5 Macro: GDP, multipliers, policy</td></tr>
+<tr><td><strong>Sat 5</strong></td><td>§4 Econometrics: OLS by hand, interpretation</td><td>§4 Assumptions &amp; violations; §2 matrices</td><td>§6 Practise 8 interview answers out loud</td></tr>
+<tr><td><strong>Sun 6</strong></td><td>§7 Mock exam, timed, closed book (2h)</td><td>Mark it. Re-do every wrong question from its section.</td><td>Read §8 formula sheet twice. Sleep by 22:00.</td></tr>
+</table>
+<p class="muted">Rule: never "read" a worked example. Cover the solution, solve it yourself, then compare.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="math">
+<h2>2 · Mathematics for economics</h2>
+
+<h3><label><input type="checkbox" data-k="m1"> 2.1 Derivative rules you must do without thinking</label></h3>
+<table>
+<tr><th>Rule</th><th>Formula</th></tr>
+<tr><td>Power</td><td>\( \frac{d}{dx}x^n = nx^{n-1} \)</td></tr>
+<tr><td>Product</td><td>\( (uv)' = u'v + uv' \)</td></tr>
+<tr><td>Quotient</td><td>\( (u/v)' = \frac{u'v - uv'}{v^2} \)</td></tr>
+<tr><td>Chain</td><td>\( \frac{d}{dx}f(g(x)) = f'(g(x))\,g'(x) \)</td></tr>
+<tr><td>Exp / log</td><td>\( (e^{x})' = e^{x},\quad (\ln x)' = 1/x,\quad (e^{kx})'=ke^{kx} \)</td></tr>
+</table>
+<p>The economics meaning: <strong>marginal = derivative</strong>. MC = dTC/dQ, MR = dTR/dQ, MPL = ∂Q/∂L, MU = ∂U/∂x.</p>
+
+<h3><label><input type="checkbox" data-k="m2"> 2.2 Optimisation (one variable)</label></h3>
+<p>Step 1: set \(f'(x)=0\). Step 2: check \(f''(x)\): positive means minimum, negative means maximum.</p>
+<div class="ex"><p class="q">Find and classify the stationary point of \( f(x) = 3x^2 - 12x + 5 \).</p>
+<details><summary>Solution</summary><p>\(f'(x)=6x-12=0 \Rightarrow x=2\). \(f''(x)=6>0\), so it is a <strong>minimum</strong>. \(f(2)=12-24+5=-7\).</p></details></div>
+
+<div class="ex"><p class="q">A firm has TR = 100Q − 2Q² and TC = 10 + 20Q. Find profit-maximising Q, P and profit.</p>
+<details><summary>Solution</summary><p>\(\pi = 100Q-2Q^2-10-20Q\). \(\pi' = 80-4Q=0 \Rightarrow Q=20\). \(\pi''=-4<0\) so it is a max. Price comes from TR = PQ, so P = 100 − 2Q = <strong>60</strong>. Profit = 1200 − 410 = <strong>790</strong>. (Same as MR = MC: 100 − 4Q = 20.)</p></details></div>
+
+<h3><label><input type="checkbox" data-k="m3"> 2.3 Partial derivatives &amp; production functions</label></h3>
+<p>Cobb–Douglas \(Q = AK^{\alpha}L^{\beta}\): \(MP_L = \beta AK^{\alpha}L^{\beta-1}\), \(MP_K=\alpha AK^{\alpha-1}L^{\beta}\).<br>
+Returns to scale: \(\alpha+\beta>1\) increasing, \(=1\) constant, \(<1\) decreasing. Exponents are output elasticities: a 1% rise in L raises Q by β%.</p>
+<div class="ex"><p class="q">\(Q = 4K^{0.5}L^{0.5}\). Find MPL at K = 16, L = 4. What returns to scale?</p>
+<details><summary>Solution</summary><p>\(MP_L = 2K^{0.5}L^{-0.5} = 2(4)/2 = \mathbf{4}\). 0.5 + 0.5 = 1, so <strong>constant returns to scale</strong>.</p></details></div>
+
+<h3><label><input type="checkbox" data-k="m4"> 2.4 Constrained optimisation (Lagrange)</label></h3>
+<p>Max \(f(x,y)\) subject to \(g(x,y)=c\): build \(\mathcal{L}=f+\lambda(c-g)\), set all three partials to 0. λ = how much the objective rises if the constraint (budget) increases by 1, i.e. the <em>marginal utility of income</em>.</p>
+<div class="ex"><p class="q">Max U = xy subject to 2x + 4y = 80.</p>
+<details><summary>Solution</summary><p>\(\mathcal{L}=xy+\lambda(80-2x-4y)\)<br>
+\(\partial_x: y-2\lambda=0\), \(\partial_y: x-4\lambda=0\), \(\partial_\lambda: 80-2x-4y=0\).<br>
+Divide the first two: y/x = 2/4, so x = 2y. Then 4y + 4y = 80, giving <strong>y = 10, x = 20</strong>, U = 200, λ = y/2 = <strong>5</strong>.<br>
+Shortcut for Cobb–Douglas \(U=x^a y^b\): spend share a/(a+b) of income on x. Here half of 80 is 40, and 40/2 = 20 ✓.</p></details></div>
+
+<h3><label><input type="checkbox" data-k="m5"> 2.5 Matrices (2×2 and Cramer's rule)</label></h3>
+<p>\(A=\begin{pmatrix}a&b\\c&d\end{pmatrix}\): \(|A|=ad-bc\), \(A^{-1}=\frac{1}{|A|}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}\). The inverse exists only if |A| ≠ 0.<br>
+Cramer: \(x = |A_x|/|A|\), where \(A_x\) replaces column 1 with the constants.</p>
+<div class="ex"><p class="q">Solve 2x + y = 7, 5x + 3y = 18 using Cramer's rule.</p>
+<details><summary>Solution</summary><p>|A| = 2·3 − 1·5 = 1. |A<sub>x</sub>| = 7·3 − 1·18 = 3, so x = 3. |A<sub>y</sub>| = 2·18 − 7·5 = 1, so y = 1. Check: 6 + 1 = 7 ✓, 15 + 3 = 18 ✓.</p></details></div>
+<p class="muted">3×3 determinant: expand along row 1: \(a(ei-fh)-b(di-fg)+c(dh-eg)\). Practise one before the exam.</p>
+
+<h3><label><input type="checkbox" data-k="m6"> 2.6 Integration &amp; surplus</label></h3>
+<p>\(\int x^n dx = \frac{x^{n+1}}{n+1}+C\). Consumer surplus = \(\int_0^{Q^*}D(Q)\,dQ - P^*Q^*\). Producer surplus = \(P^*Q^*-\int_0^{Q^*}S(Q)\,dQ\).</p>
+<div class="ex"><p class="q">Demand P = 50 − Q, market price 20. Find consumer surplus.</p>
+<details><summary>Solution</summary><p>Q* = 30. \(\int_0^{30}(50-Q)dQ = 1500-450=1050\). CS = 1050 − 600 = <strong>450</strong> (same as the triangle ½·30·30).</p></details></div>
+
+<h3><label><input type="checkbox" data-k="m7"> 2.7 Finance maths &amp; logs</label></h3>
+<p>FV = \(PV(1+r)^n\) &nbsp;·&nbsp; PV = \(FV/(1+r)^n\) &nbsp;·&nbsp; continuous: \(Pe^{rt}\) &nbsp;·&nbsp; Rule of 70: doubling time ≈ 70 / growth %.<br>
+Logs: \(\ln(ab)=\ln a+\ln b\), \(\ln(a^n)=n\ln a\), \(\Delta \ln x \approx\) % change / 100.</p>
+<div class="ex"><p class="q">(a) 5,000 at 8% for 2 years? (b) PV of 1,000 received in 3 years at 10%? (c) GDP grows 7%/yr. How long to double?</p>
+<details><summary>Solution</summary><p>(a) 5000 × 1.1664 = <strong>5,832</strong>. (b) 1000 / 1.331 = <strong>751.31</strong>. (c) 70 / 7 ≈ <strong>10 years</strong>.</p></details></div>
+</section>
+
+<!-- ============================================================ -->
+<section id="stats">
+<h2>3 · Statistics</h2>
+
+<h3><label><input type="checkbox" data-k="s1"> 3.1 Descriptive statistics</label></h3>
+<p>Mean \(\bar x=\frac{\sum x}{n}\). Sample variance \(s^2=\frac{\sum(x-\bar x)^2}{n-1}\) (divide by <strong>n − 1</strong>, a classic trap). Population variance divides by N. Coefficient of variation = s / x̄.</p>
+<div class="ex"><p class="q">Data: 4, 8, 6, 5, 7. Find mean, median, sample variance, SD.</p>
+<details><summary>Solution</summary><p>Mean 6. Sorted 4,5,6,7,8, so median 6. Squared deviations 4,4,0,1,1, sum 10. s² = 10/4 = <strong>2.5</strong>, s = <strong>1.58</strong>.</p></details></div>
+<p>Skew: mean &gt; median means right-skewed (income data usually is).</p>
+
+<h3><label><input type="checkbox" data-k="s2"> 3.2 Probability</label></h3>
+<p>\(P(A\cup B)=P(A)+P(B)-P(A\cap B)\) · \(P(A|B)=\frac{P(A\cap B)}{P(B)}\) · Independent ⇔ \(P(A\cap B)=P(A)P(B)\).<br>
+Bayes: \(P(A|B)=\frac{P(B|A)P(A)}{P(B|A)P(A)+P(B|A^c)P(A^c)}\).</p>
+<div class="ex"><p class="q">P(A) = 0.3, P(B) = 0.5, P(A∩B) = 0.1. Find P(A∪B), P(A|B). Are A, B independent?</p>
+<details><summary>Solution</summary><p>P(A∪B) = 0.7. P(A|B) = 0.1/0.5 = 0.2. 0.3 × 0.5 = 0.15 ≠ 0.1, so <strong>not independent</strong>.</p></details></div>
+<div class="ex"><p class="q">1% of firms are fraudulent. An audit flags 95% of frauds and wrongly flags 5% of honest firms. A firm is flagged. P(fraud)?</p>
+<details><summary>Solution</summary><p>\(\frac{0.95(0.01)}{0.95(0.01)+0.05(0.99)}=\frac{0.0095}{0.059}=\mathbf{0.161}\). Only 16%! This "base rate" lesson is a favourite exam question.</p></details></div>
+
+<h3><label><input type="checkbox" data-k="s3"> 3.3 Distributions</label></h3>
+<p><strong>Binomial</strong>: \(P(X=k)=\binom{n}{k}p^k(1-p)^{n-k}\), mean np, variance np(1−p).<br>
+<strong>Normal</strong>: standardise \(Z=\frac{X-\mu}{\sigma}\). Memorise: P(|Z| &lt; 1.645) = 0.90, P(|Z| &lt; 1.96) = 0.95, P(|Z| &lt; 2.576) = 0.99. The 68–95–99.7 rule covers ±1, ±2, ±3 SD.<br>
+<strong>CLT</strong>: for large n (≥ 30), \(\bar X \sim N(\mu, \sigma^2/n)\) whatever the population shape. Standard error = σ/√n.</p>
+<div class="ex"><p class="q">(a) n = 5, p = 0.4: P(X = 2)? (b) Scores ~ N(70, 10²): P(score &gt; 85)?</p>
+<details><summary>Solution</summary><p>(a) 10 × 0.16 × 0.216 = <strong>0.3456</strong>. (b) Z = 1.5, so P = 1 − 0.9332 = <strong>0.0668</strong>.</p></details></div>
+
+<h3><label><input type="checkbox" data-k="s4"> 3.4 Confidence intervals</label></h3>
+<p>σ known or n large: \(\bar x \pm z_{\alpha/2}\frac{\sigma}{\sqrt n}\). σ unknown and n small: \(\bar x \pm t_{\alpha/2,\,n-1}\frac{s}{\sqrt n}\). Proportion: \(\hat p\pm z\sqrt{\hat p(1-\hat p)/n}\).</p>
+<div class="ex"><p class="q">n = 36, x̄ = 50, σ = 12. Build a 95% CI.</p>
+<details><summary>Solution</summary><p>SE = 12/6 = 2. 50 ± 1.96(2) = <strong>(46.08, 53.92)</strong>. Interpretation in English: "If we repeated the sampling many times, 95% of intervals built this way would contain the true mean." Do NOT say "95% probability μ is in this interval".</p></details></div>
+
+<h3><label><input type="checkbox" data-k="s5"> 3.5 Hypothesis testing: the 5-step recipe</label></h3>
+<ol>
+<li>State H₀ and H₁ (one- or two-tailed?)</li>
+<li>Choose α (usually 0.05)</li>
+<li>Compute the test statistic: \(z \text{ or } t = \frac{\bar x-\mu_0}{SE}\)</li>
+<li>Compare with the critical value (or p-value with α)</li>
+<li>Conclude <em>in words</em>: "reject H₀" or "fail to reject H₀" (never "accept H₀")</li>
+</ol>
+<table>
+<tr><th></th><th>H₀ true</th><th>H₀ false</th></tr>
+<tr><td>Reject H₀</td><td>Type I error (prob α)</td><td>Correct (power = 1 − β)</td></tr>
+<tr><td>Don't reject</td><td>Correct</td><td>Type II error (prob β)</td></tr>
+</table>
+<div class="ex"><p class="q">n = 16, x̄ = 105, s = 8. Test H₀: μ = 100 vs H₁: μ ≠ 100 at 5%.</p>
+<details><summary>Solution</summary><p>SE = 8/4 = 2. t = 5/2 = 2.5. df = 15, critical t = 2.131. Since 2.5 &gt; 2.131, <strong>reject H₀</strong>: the mean differs significantly from 100.</p></details></div>
+<p>p-value = the probability of getting data at least this extreme <em>if H₀ were true</em>. Small p (&lt; α) means reject.</p>
+
+<h3><label><input type="checkbox" data-k="s6"> 3.6 Covariance &amp; correlation</label></h3>
+<p>\(r=\frac{\sum(x-\bar x)(y-\bar y)}{\sqrt{\sum(x-\bar x)^2\sum(y-\bar y)^2}}\), −1 ≤ r ≤ 1. Correlation ≠ causation (say this sentence in the interview if correlation comes up).</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="metrics">
+<h2>4 · Econometrics</h2>
+<p class="callout">This subject separates candidates. Most 2nd-years only half-know it. If you can do 4.1–4.4 cleanly, you are ahead of most of the room.</p>
+
+<h3><label><input type="checkbox" data-k="e1"> 4.1 Simple OLS by hand</label></h3>
+<p>Model \(Y_i=\beta_0+\beta_1X_i+u_i\). OLS minimises \(\sum \hat u_i^2\):</p>
+\[ \hat\beta_1=\frac{\sum(X_i-\bar X)(Y_i-\bar Y)}{\sum(X_i-\bar X)^2},\qquad \hat\beta_0=\bar Y-\hat\beta_1\bar X \]
+\[ R^2 = 1-\frac{SSR}{SST},\quad s^2=\frac{SSR}{n-2},\quad SE(\hat\beta_1)=\sqrt{\frac{s^2}{\sum(X_i-\bar X)^2}},\quad t=\frac{\hat\beta_1}{SE(\hat\beta_1)} \]
+<div class="ex"><p class="q">X: 1, 2, 3, 4, 5 &nbsp; Y: 2, 4, 5, 4, 5. Estimate the regression, R², and test whether β₁ = 0 at 5%.</p>
+<details><summary>Solution</summary>
+<p>X̄ = 3, Ȳ = 4. x-deviations: −2, −1, 0, 1, 2. y-deviations: −2, 0, 1, 0, 1.<br>
+Σxy = 4 + 0 + 0 + 0 + 2 = 6. Σx² = 10. <strong>β̂₁ = 0.6</strong>, <strong>β̂₀ = 4 − 1.8 = 2.2</strong>.<br>
+Fitted: 2.8, 3.4, 4.0, 4.6, 5.2. Residuals: −0.8, 0.6, 1.0, −0.6, −0.2. SSR = 2.4. SST = Σy² = 6. <strong>R² = 0.6</strong>.<br>
+s² = 2.4/3 = 0.8. SE(β̂₁) = √(0.08) = 0.283. t = 2.12. df = 3, critical t = 3.182, so <strong>not significant</strong>.<br>
+Lesson: R² = 0.6 looks "good" but with n = 5 the slope is not statistically significant. Saying this shows real understanding.</p></details></div>
+
+<h3><label><input type="checkbox" data-k="e2"> 4.2 Interpreting coefficients (most-asked skill)</label></h3>
+<table>
+<tr><th>Model</th><th>Meaning of β₁</th><th>Example sentence</th></tr>
+<tr><td>Y = β₀ + β₁X</td><td>+1 unit X → +β₁ units Y</td><td>"One more year of schooling raises monthly wage by 150,000 kip, ceteris paribus."</td></tr>
+<tr><td>ln Y = β₀ + β₁ ln X</td><td>Elasticity: +1% X → +β₁% Y</td><td>ln Q = 5 − 1.2 ln P: "a 1% price rise cuts quantity by 1.2%: elastic demand."</td></tr>
+<tr><td>ln Y = β₀ + β₁X</td><td>+1 unit X → ≈ 100·β₁ % change in Y</td><td>ln(wage) = 1.5 + 0.08·educ: "each year of education raises wage about 8%."</td></tr>
+<tr><td>Y = β₀ + β₁ ln X</td><td>+1% X → +β₁/100 units Y</td><td>Y = 10 + 5 ln X: "a 1% rise in X raises Y by 0.05 units."</td></tr>
+<tr><td>Dummy D (0/1)</td><td>Difference in mean Y between groups, holding others fixed</td><td>Wage = 200 + 50·Urban: "urban workers earn 50 more on average."</td></tr>
+</table>
+<p>Always add <strong>"holding other variables constant (ceteris paribus)"</strong> in multiple regression. Examiners look for it.</p>
+
+<h3><label><input type="checkbox" data-k="e3"> 4.3 Reading a regression output table</label></h3>
+<pre>
+Dependent variable: ln(Consumption)     n = 120
+              Coef.    Std.Err.    t       p
+Constant      1.20     0.40       3.00    0.003
+ln(Income)    0.75     0.05      15.00    0.000
+Urban         0.10     0.08       1.25    0.214
+R² = 0.68     Adj. R² = 0.67     F = 124.3 (p = 0.000)
+</pre>
+<ul>
+<li><strong>ln(Income)</strong>: income elasticity of consumption = 0.75. A 1% income rise increases consumption 0.75%. t = 0.75/0.05 = 15, highly significant.</li>
+<li><strong>Urban</strong>: urban households consume ≈ 10% more, but p = 0.214 &gt; 0.05, so it is <em>not statistically significant</em>.</li>
+<li><strong>R² = 0.68</strong>: 68% of the variation in ln(consumption) is explained by the model.</li>
+<li><strong>F-test</strong>: H₀: all slopes = 0. p ≈ 0 means the regressors are jointly significant.</li>
+<li><strong>Adjusted R²</strong> penalises extra variables: \(\bar R^2 = 1-(1-R^2)\frac{n-1}{n-k-1}\). Use it to compare models with different numbers of regressors.</li>
+<li>Rule of thumb: |t| &gt; 2 ≈ significant at 5% (large n).</li>
+</ul>
+
+<h3><label><input type="checkbox" data-k="e4"> 4.4 Classical assumptions (Gauss–Markov) &amp; BLUE</label></h3>
+<ol>
+<li>Linear in parameters</li>
+<li>Random sample</li>
+<li>No perfect multicollinearity</li>
+<li>Zero conditional mean: E(u|X) = 0 (exogeneity: the key one for unbiasedness)</li>
+<li>Homoskedasticity: Var(u|X) = σ²</li>
+<li>No autocorrelation: Cov(u<sub>i</sub>, u<sub>j</sub>) = 0</li>
+<li>(For exact t/F tests) u ~ Normal</li>
+</ol>
+<p><strong>Gauss–Markov theorem:</strong> under 1–6, OLS is <strong>BLUE</strong>: the Best (minimum variance) Linear Unbiased Estimator.</p>
+
+<h3><label><input type="checkbox" data-k="e5"> 4.5 When assumptions fail: the table to memorise</label></h3>
+<table>
+<tr><th>Problem</th><th>What it is</th><th>Consequence</th><th>Detect</th><th>Fix</th></tr>
+<tr><td>Multicollinearity</td><td>Regressors highly correlated</td><td>Still unbiased, but large SEs, so low t despite high R²</td><td>VIF &gt; 10, high pairwise r</td><td>Drop/combine variables, more data</td></tr>
+<tr><td>Heteroskedasticity</td><td>Var(u) changes with X (common in cross-section, e.g. income)</td><td>Unbiased, but SEs wrong, so t-tests invalid; not BLUE</td><td>Breusch–Pagan, White test, residual plot "fan"</td><td>Robust (White) SEs, WLS, log transform</td></tr>
+<tr><td>Autocorrelation</td><td>Errors correlated over time (time series)</td><td>Unbiased, SEs wrong (usually too small)</td><td>Durbin–Watson: ≈ 2 none, → 0 positive, → 4 negative; Breusch–Godfrey</td><td>Newey–West SEs, Cochrane–Orcutt, add lags</td></tr>
+<tr><td>Omitted variable</td><td>Relevant Z left out and correlated with X</td><td><strong>Biased and inconsistent</strong></td><td>Theory, RESET test</td><td>Include Z, proxy, IV</td></tr>
+<tr><td>Endogeneity</td><td>Cov(X, u) ≠ 0 (OVB, simultaneity, measurement error)</td><td>Biased</td><td>Hausman test</td><td>Instrumental variables / 2SLS</td></tr>
+</table>
+<p><strong>Omitted variable bias sign</strong>: bias in β̂₁ = β₂ × (correlation between X₁ and omitted X₂).<br>
+Example: wage on education, omitting ability. Ability raises wage (β₂ &gt; 0) and is positively correlated with education, so β̂₁ is <strong>biased upward</strong>.</p>
+<p><strong>Dummy variable trap</strong>: with an intercept, include k − 1 dummies for k categories (e.g. 4 regions → 3 dummies).</p>
+
+<h3><label><input type="checkbox" data-k="e6"> 4.6 Data types</label></h3>
+<p>Cross-section (many units, one time), time series (one unit, many periods), panel (many units × many periods). Time-series concerns: <strong>stationarity</strong> and <strong>spurious regression</strong> (two trending series give a high R² with no real relationship). Test with ADF (unit root).</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="econ">
+<h2>5 · General Economics</h2>
+
+<h3><label><input type="checkbox" data-k="g1"> 5.1 Market equilibrium, elasticity, tax</label></h3>
+<div class="ex"><p class="q">Qd = 100 − 2P, Qs = 20 + 2P. (a) Equilibrium. (b) Price elasticity of demand at equilibrium. (c) A tax of 4 per unit on sellers: new prices, tax burden, revenue, deadweight loss.</p>
+<details><summary>Solution</summary>
+<p>(a) 100 − 2P = 20 + 2P, so <strong>P = 20, Q = 60</strong>.<br>
+(b) \(E_d = \frac{dQ}{dP}\cdot\frac{P}{Q} = -2\cdot\frac{20}{60} = \mathbf{-0.67}\), so demand is inelastic (|E| &lt; 1).<br>
+(c) Sellers get P − 4: Qs = 20 + 2(P − 4) = 12 + 2P. 100 − 2P = 12 + 2P gives <strong>P<sub>buyers</sub> = 22, Q = 56</strong>, P<sub>sellers</sub> = 18. Burden split 2/2 (equal slopes, so equal sharing). Revenue = 4 × 56 = <strong>224</strong>. DWL = ½ × 4 × 4 = <strong>8</strong>.<br>
+Rule: the <em>more inelastic side bears more of the tax</em>.</p></details></div>
+<table>
+<tr><th>Elasticity</th><th>Formula</th><th>Key facts</th></tr>
+<tr><td>Price (demand)</td><td>%ΔQ / %ΔP</td><td>|E| &gt; 1 elastic: lowering P raises TR. |E| &lt; 1: raising P raises TR. TR max at |E| = 1.</td></tr>
+<tr><td>Arc (midpoint)</td><td>\(\frac{\Delta Q/\bar Q}{\Delta P/\bar P}\)</td><td>Use when given two points.</td></tr>
+<tr><td>Income</td><td>%ΔQ / %ΔY</td><td>&gt; 0 normal (&gt; 1 luxury), &lt; 0 inferior</td></tr>
+<tr><td>Cross-price</td><td>%ΔQ<sub>x</sub> / %ΔP<sub>y</sub></td><td>&gt; 0 substitutes, &lt; 0 complements</td></tr>
+</table>
+<p>Price ceiling below equilibrium causes a shortage. Floor (e.g. minimum wage) above equilibrium causes a surplus (unemployment).</p>
+
+<h3><label><input type="checkbox" data-k="g2"> 5.2 Consumer &amp; producer theory</label></h3>
+<ul>
+<li>Consumer optimum: \(MRS = \frac{MU_x}{MU_y} = \frac{P_x}{P_y}\) (equal "bang per kip": MU<sub>x</sub>/P<sub>x</sub> = MU<sub>y</sub>/P<sub>y</sub>).</li>
+<li>Price change = <strong>substitution effect</strong> + <strong>income effect</strong>. Giffen good: income effect is inferior and outweighs substitution.</li>
+<li>Cost-minimising inputs: \(MP_L/MP_K = w/r\).</li>
+<li>Short-run costs: TC = FC + VC; AC = TC/Q; MC cuts AVC and AC at their minimums.</li>
+<li>Law of diminishing marginal returns (short run) vs returns to scale (long run): don't mix them up.</li>
+</ul>
+
+<h3><label><input type="checkbox" data-k="g3"> 5.3 Market structures</label></h3>
+<table>
+<tr><th></th><th>Perfect competition</th><th>Monopolistic comp.</th><th>Oligopoly</th><th>Monopoly</th></tr>
+<tr><td>Firms</td><td>Many</td><td>Many</td><td>Few</td><td>One</td></tr>
+<tr><td>Product</td><td>Identical</td><td>Differentiated</td><td>Either</td><td>Unique</td></tr>
+<tr><td>Entry</td><td>Free</td><td>Free</td><td>Barriers</td><td>Blocked</td></tr>
+<tr><td>Rule</td><td>P = MR = MC</td><td>MR = MC, P &gt; MC</td><td>Strategic (game theory)</td><td>MR = MC, P &gt; MC</td></tr>
+<tr><td>Long-run profit</td><td>Zero</td><td>Zero</td><td>Can be positive</td><td>Positive</td></tr>
+</table>
+<div class="ex"><p class="q">Monopoly: P = 100 − 2Q, MC = 20. Compare with perfect competition and find the DWL.</p>
+<details><summary>Solution</summary><p>MR = 100 − 4Q = 20, so Q = 20, P = 60. Competition: P = MC = 20, so Q = 40. DWL = ½(60 − 20)(40 − 20) = <strong>400</strong>. Lerner index (P − MC)/P = 40/60 = 0.67.</p></details></div>
+<p><strong>Prisoner's dilemma</strong>: each player's dominant strategy leads to an outcome worse for both. That is why cartels (OPEC) are unstable. Nash equilibrium = no player gains by changing strategy alone.</p>
+
+<h3><label><input type="checkbox" data-k="g4"> 5.4 Macro measurement</label></h3>
+<ul>
+<li>GDP (expenditure) = <strong>C + I + G + (X − M)</strong>. GNI = GDP + net factor income from abroad (remittances from Lao workers in Thailand matter here).</li>
+<li>GDP deflator = nominal/real × 100. Example: nominal 1,200, real 1,000 gives deflator 120.</li>
+<li>Inflation = (CPI<sub>t</sub> − CPI<sub>t−1</sub>)/CPI<sub>t−1</sub>. CPI 150 → 165 = 10%.</li>
+<li>Real interest rate ≈ nominal − inflation (Fisher). Deposit at 8% with 20% inflation gives a real rate of −12%.</li>
+<li>Unemployment rate = unemployed / labour force. Types: frictional, structural, cyclical. Natural rate = frictional + structural.</li>
+</ul>
+
+<h3><label><input type="checkbox" data-k="g5"> 5.5 Keynesian multipliers &amp; AD–AS</label></h3>
+<p>Spending multiplier \(=\frac{1}{1-MPC}\) (open economy: \(\frac{1}{1-MPC+MPM}\)). Tax multiplier \(=\frac{-MPC}{1-MPC}\). Balanced-budget multiplier = 1.</p>
+<div class="ex"><p class="q">MPC = 0.8. Government raises spending by 100. Change in GDP? What if instead taxes are cut by 100?</p>
+<details><summary>Solution</summary><p>Multiplier = 5, so ΔY = <strong>+500</strong>. Tax multiplier = −0.8/0.2 = −4, so a tax cut of 100 gives ΔY = <strong>+400</strong>. Spending is more powerful because part of a tax cut is saved.</p></details></div>
+<ul>
+<li>AD shifts: C, I, G, NX, money supply. SRAS shifts: input costs (oil, wages), productivity, exchange rate for importers.</li>
+<li>Demand-pull vs <strong>cost-push</strong> inflation. Stagflation = SRAS shifts left (higher prices <em>and</em> lower output).</li>
+<li>Phillips curve: short-run trade-off between inflation and unemployment; vertical in the long run.</li>
+</ul>
+
+<h3><label><input type="checkbox" data-k="g6"> 5.6 Money, policy, open economy</label></h3>
+<ul>
+<li>Quantity theory: <strong>MV = PY</strong>. Money growth faster than real output growth leads to inflation.</li>
+<li>Money multiplier = 1 / reserve requirement ratio.</li>
+<li>Monetary policy tools: policy rate, reserve requirement, open market operations, FX intervention. Contractionary = raise rates to fight inflation.</li>
+<li>Fiscal: G and T. Crowding out: government borrowing raises interest rates and lowers private investment.</li>
+<li>Depreciation of the domestic currency makes exports cheaper and imports dearer. For an import-dependent economy (fuel, machinery) it causes <strong>imported (cost-push) inflation</strong>.</li>
+<li>Marshall–Lerner: depreciation improves the trade balance if |E<sub>X</sub>| + |E<sub>M</sub>| &gt; 1. J-curve: it gets worse first.</li>
+<li>Comparative advantage: specialise where your <em>opportunity cost</em> is lower, even if the other country is better at everything.</li>
+<li>Impossible trinity: you cannot have a fixed exchange rate + free capital flow + independent monetary policy all at once.</li>
+</ul>
+
+<h3><label><input type="checkbox" data-k="g7"> 5.7 Lao economy: have a view (interview gold)</label></h3>
+<p>An interviewer from an economics faculty will very likely ask about your own country. Know this storyline and explain it with the tools above:</p>
+<ul>
+<li><strong>Kip depreciation → inflation (2022–2023):</strong> the kip lost a large share of its value against USD and THB. Laos imports fuel and many consumer goods, so this became cost-push, imported inflation. Inflation peaked above 40% (year-on-year) in early 2023, then slowed through 2024–2025. Tools: §5.6 depreciation, §5.5 SRAS shift, §5.4 Fisher (negative real deposit rates push people into USD/THB, which is <em>dollarisation</em>).</li>
+<li><strong>Public and publicly guaranteed debt:</strong> high relative to GDP, largely external and tied to energy (hydropower) and infrastructure. External debt service drains foreign reserves and pressures the kip. Concepts: debt sustainability, crowding out, the currency mismatch of debt in foreign currency.</li>
+<li><strong>Laos–China Railway (opened Dec 2021):</strong> lowers transport costs and links a land-locked country to regional trade ("land-locked to land-linked"). Its benefits depend on logistics and the export base.</li>
+<li><strong>Structure:</strong> hydropower exports ("battery of Southeast Asia"), mining, agriculture, tourism; remittances from workers in Thailand; ASEAN member (chaired ASEAN in 2024); LDC graduation process underway.</li>
+<li><strong>Why Japan is relevant:</strong> Japan is a major development partner (JICA). You can learn Japanese experience in industrial policy, monetary policy, and managing an ageing, export-led economy.</li>
+</ul>
+<p class="muted">Check the latest inflation and exchange-rate number from the Bank of the Lao PDR or Lao Statistics Bureau before the exam, so you can quote one current figure confidently.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="english">
+<h2>6 · English &amp; interview</h2>
+<p>TAEP teaches every course in English. They want proof that you can <em>follow a lecture and write an answer in English</em>. Practise answers <strong>out loud</strong>, 45–90 seconds each. Structure: <strong>point → reason → example → link back</strong>.</p>
+
+<h3><label><input type="checkbox" data-k="i1"> 6.1 Self-introduction (fill in and memorise)</label></h3>
+<blockquote>Good morning. My name is ___, and I am a second-year student in the Department of ___ at the Faculty of Economics and Business Management, National University of Laos. My GPA is ___. I am especially interested in ___ (e.g. applied econometrics / international trade / monetary policy) because ___ (one concrete Lao reason, e.g. "I saw how the kip depreciation raised prices for my family's business"). I want to join the Teikyo exchange program to study ___ in English and to learn how Japan ___. After I return, I hope to ___.</blockquote>
+
+<h3><label><input type="checkbox" data-k="i2"> 6.2 Likely questions and strong answer skeletons</label></h3>
+<details><summary>Why do you want to study at Teikyo / in Japan?</summary><p>Name TAEP specifically: all courses in English, partners across 7 ASEAN countries, so you study with classmates from the region. Japan is a model of post-war development and a top development partner of Laos. Be specific about one subject you want to take (e.g. international economics, Asian economic history).</p></details>
+<details><summary>Why should we choose you over other students?</summary><p>Three short proofs: academic (GPA, best subject), English (how you practise), and character (a time you worked hard or led something). End with a contribution: "I will share what I learn with my faculty when I return."</p></details>
+<details><summary>Explain inflation in Laos in simple English.</summary><p>"Inflation means the general price level rises, so money buys less. In Laos, the main cause in 2022–2023 was the kip losing value. Because we import fuel and many goods, a weaker kip made imports more expensive, and those costs passed to consumers. This is called cost-push or imported inflation. The Bank of Lao PDR responded by tightening monetary policy and trying to stabilise the exchange rate."</p></details>
+<details><summary>What is econometrics and why is it useful?</summary><p>"Econometrics uses statistics to test economic theory with real data. For example, we can estimate how much household consumption rises when income rises by 1%, the income elasticity. It helps policymakers base decisions on evidence instead of guesses."</p></details>
+<details><summary>What will you do after the exchange?</summary><p>Concrete plan: finish your degree, apply skills (data analysis, English) in a ministry / Bank of Lao PDR / private sector / graduate study. Mention bringing back knowledge to classmates.</p></details>
+<details><summary>What is your weakness?</summary><p>A real but fixable one, with the action you are taking: "Speaking English fast in discussions. I practise by recording myself explaining economics topics and joining English discussion groups."</p></details>
+<details><summary>How will you handle life in Japan (culture, cost, loneliness)?</summary><p>Show maturity: budgeting, learning basic Japanese (greetings, はじめまして), respecting rules (punctuality, rubbish separation), joining clubs and the international community.</p></details>
+<details><summary>Explain one economic concept to me as if I were not an economist.</summary><p>Pick <em>opportunity cost</em> or <em>supply and demand</em> and use a Lao example (sticky rice price after a bad harvest: supply falls, price rises). Short, clear, with an example: this is what lecturers test.</p></details>
+
+<h3><label><input type="checkbox" data-k="i3"> 6.3 Vocabulary you must be able to say and write</label></h3>
+<p class="vocab">ceteris paribus · equilibrium · surplus / shortage · elasticity (elastic / inelastic) · marginal cost · opportunity cost · comparative advantage · externality · public good · deadweight loss · aggregate demand / supply · fiscal / monetary policy · exchange-rate depreciation / appreciation · inflation / deflation / stagflation · GDP per capita · current account deficit · foreign reserves · public debt · remittances · estimate / estimator · coefficient · statistically significant · null hypothesis · standard error · confidence interval · regression · residual · bias · heteroskedasticity · multicollinearity · sample / population · correlation does not imply causation</p>
+
+<h3><label><input type="checkbox" data-k="i4"> 6.4 Writing an English answer (if there is an essay)</label></h3>
+<p>Template, about 150–200 words: <strong>(1)</strong> one-sentence answer → <strong>(2)</strong> define the key term → <strong>(3)</strong> mechanism with a diagram described in words ("the supply curve shifts left, so…") → <strong>(4)</strong> a Lao or real-world example → <strong>(5)</strong> one-line conclusion / limitation. Short sentences beat long broken ones.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="mock">
+<h2>7 · Mock exam (2 hours, closed book)</h2>
+<p>Do this on Sunday morning with a timer. Score 2 points per question. Target: <strong>≥ 32/40</strong>.</p>
+<ol class="mock">
+<li>Find dy/dx: (a) \(y=(3x^2+1)^4\) &nbsp;(b) \(y=x^2e^{x}\) &nbsp;(c) \(y=\ln(5x^3)\)
+<details><summary>Answer</summary>(a) 24x(3x²+1)³ (b) e<sup>x</sup>(2x + x²) (c) 3/x</details></li>
+<li>TC = Q³ − 6Q² + 15Q + 10. Find the output where MC is minimised.
+<details><summary>Answer</summary>MC = 3Q² − 12Q + 15; MC' = 6Q − 12 = 0, so Q = 2 (MC'' = 6 &gt; 0). MC = 3.</details></li>
+<li>Maximise U = x<sup>0.5</sup>y<sup>0.5</sup> subject to 4x + y = 64.
+<details><summary>Answer</summary>Equal shares: 4x = 32 → x = 8; y = 32. U = 16.</details></li>
+<li>Q = 10K<sup>0.3</sup>L<sup>0.6</sup>. Returns to scale? If L rises 10%, Q rises by?
+<details><summary>Answer</summary>0.9 &lt; 1, decreasing RTS. Q rises ≈ 6%.</details></li>
+<li>Solve 3x + 2y = 12, x − y = −1.
+<details><summary>Answer</summary>|A| = −3 − 2 = −5. x = (12(−1) − 2(−1))/−5 = (−10)/−5 = 2; y = 3. Check 6 + 6 = 12 ✓.</details></li>
+<li>Invest 2,000,000 kip at 12% per year for 2 years, compounded annually. Final value?
+<details><summary>Answer</summary>2,000,000 × 1.2544 = 2,508,800 kip.</details></li>
+<li>Data: 10, 12, 15, 11, 12. Mean, median, mode, sample variance.
+<details><summary>Answer</summary>Mean 12; median 12; mode 12; deviations −2,0,3,−1,0, squared sum 14, s² = 14/4 = 3.5.</details></li>
+<li>A bag: 3 red, 2 blue. Draw 2 without replacement. P(both red)?
+<details><summary>Answer</summary>3/5 × 2/4 = 0.3.</details></li>
+<li>Monthly income ~ N(3,000,000; 500,000²). Proportion earning less than 2,000,000?
+<details><summary>Answer</summary>Z = −2, so P = 0.0228 (≈ 2.3%).</details></li>
+<li>Sample n = 100, p̂ = 0.4. 95% CI for the proportion.
+<details><summary>Answer</summary>SE = √(0.24/100) = 0.049; 0.4 ± 0.096, giving (0.304, 0.496).</details></li>
+<li>Claim: average daily spending = 50,000 kip. Sample n = 64, x̄ = 53,000, σ = 8,000. Test at 5% (two-tailed).
+<details><summary>Answer</summary>SE = 1,000; z = 3 &gt; 1.96, so reject H₀.</details></li>
+<li>Define Type I and Type II error. Which one does lowering α increase?
+<details><summary>Answer</summary>Type I: rejecting a true H₀. Type II: failing to reject a false H₀. Lowering α increases the risk of Type II.</details></li>
+<li>Given Σ(X−X̄)(Y−Ȳ) = 40, Σ(X−X̄)² = 20, X̄ = 5, Ȳ = 30. Find β̂₀, β̂₁.
+<details><summary>Answer</summary>β̂₁ = 2; β̂₀ = 30 − 10 = 20.</details></li>
+<li>Interpret: ln(Exports) = 2.1 + 1.4 ln(GDP<sub>partner</sub>) − 0.9 ln(Distance).
+<details><summary>Answer</summary>Gravity model. A 1% rise in partner GDP raises exports 1.4%; a 1% increase in distance lowers exports 0.9%, ceteris paribus.</details></li>
+<li>Coefficient 0.45, SE 0.30, n = 200. Significant at 5%?
+<details><summary>Answer</summary>t = 1.5 &lt; 1.96, so not significant.</details></li>
+<li>R² is high but no coefficient is individually significant. What problem? One remedy.
+<details><summary>Answer</summary>Multicollinearity. Drop/combine correlated variables or collect more data.</details></li>
+<li>Durbin–Watson = 0.6 in a time-series regression. Meaning and consequence?
+<details><summary>Answer</summary>Positive autocorrelation. OLS stays unbiased but SEs are wrong (too small), so t-tests are unreliable; use Newey–West or model the dynamics.</details></li>
+<li>Qd = 120 − 3P, Qs = 2P − 30. Equilibrium; elasticity of demand at equilibrium.
+<details><summary>Answer</summary>120 − 3P = 2P − 30, so P = 30, Q = 30. E = −3 × 30/30 = −3 (elastic).</details></li>
+<li>MPC = 0.75, MPM = 0.05. Open-economy multiplier; effect of +200 investment.
+<details><summary>Answer</summary>1/(1 − 0.75 + 0.05) = 1/0.3 ≈ 3.33, so ΔY ≈ 667.</details></li>
+<li>In 120–200 words in English: explain how depreciation of the kip affects inflation and the trade balance in Laos.
+<details><summary>Model points</summary>Define depreciation → imports (fuel, goods) cost more in kip → cost-push / imported inflation, SRAS shifts left → exports (electricity, minerals, agriculture) become cheaper abroad → trade balance may improve if Marshall–Lerner holds, but J-curve in the short run → foreign-currency debt becomes heavier → policy response (tighten money, stabilise FX).</details></li>
+</ol>
+</section>
+
+<!-- ============================================================ -->
+<section id="sheet">
+<h2>8 · One-page formula sheet</h2>
+<div class="grid">
+<div><h4>Math</h4>
+\(x^n\to nx^{n-1}\) · max: f' = 0, f'' &lt; 0<br>
+Lagrange: \(\mathcal L=f+\lambda(c-g)\)<br>
+\(|A|=ad-bc\) · Cramer \(x=|A_x|/|A|\)<br>
+\(FV=PV(1+r)^n\) · Rule of 70</div>
+<div><h4>Statistics</h4>
+\(s^2=\sum(x-\bar x)^2/(n-1)\)<br>
+\(Z=(X-\mu)/\sigma\) · SE \(=\sigma/\sqrt n\)<br>
+z: 1.645 / 1.96 / 2.576<br>
+CI: \(\bar x\pm z\,SE\) · test: \((\bar x-\mu_0)/SE\)<br>
+Bayes · Binomial \(\binom nk p^k q^{n-k}\)</div>
+<div><h4>Econometrics</h4>
+\(\hat\beta_1=S_{xy}/S_{xx}\), \(\hat\beta_0=\bar y-\hat\beta_1\bar x\)<br>
+\(R^2=1-SSR/SST\) · \(t=\hat\beta/SE\)<br>
+log-log = elasticity · log-lin = 100β %<br>
+DW ≈ 2 OK · VIF &gt; 10 · BLUE<br>
+OVB sign = β₂ × corr(X₁, X₂)</div>
+<div><h4>Economics</h4>
+\(E_d=\frac{dQ}{dP}\frac PQ\) · MR = MC<br>
+PC: P = MC · DWL = ½ × base × height<br>
+Y = C + I + G + NX · deflator = nom/real × 100<br>
+k = 1/(1 − MPC) · tax k = −MPC/(1 − MPC)<br>
+MV = PY · r = i − π</div>
+</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="tactics">
+<h2>9 · Exam-day tactics</h2>
+<ul>
+<li>Bring: student ID, 2 pens, pencil, eraser, <strong>calculator</strong> (ask the faculty if it's allowed), watch.</li>
+<li>First 3 minutes: read every question and mark the easy ones. Do those first to bank points.</li>
+<li>Show every step. A wrong final number with a correct method still gets partial marks. Write units and a one-line interpretation ("so demand is inelastic").</li>
+<li>For a definition, add an example. That turns a 1-point answer into a 2-point one.</li>
+<li>Written English: short sentences, key terms correctly spelled (see §6.3).</li>
+<li>If there's an interview: sit straight, smile, answer in 45–90 s, and say "Could you repeat the question, please?" if needed. That is fine and better than guessing.</li>
+<li>Last 10 minutes: check arithmetic signs (+/−) and that you answered what was asked (Q <em>and</em> P, not just Q).</li>
+</ul>
+<p class="callout">After the exam: the faculty sends nominations by 17 Dec 2026. Prepare scans of your transcript and ID now, and check your passport validity (it must cover Sept 2027 → mid-2028) so you are ready if Teikyo asks for documents fast.</p>
+</section>
+
+<footer>
+<p>Sources: NUOL letter No. 1562 (30 Nov 2026); <a href="https://www.teikyo-u.ac.jp/en/topics/2026/0105">Teikyo — visit to NUOL &amp; MOU renewal</a>; <a href="https://www.teikyo-u.ac.jp/en/faculties/economy_d/special_education">Teikyo Faculty of Economics — TAEP</a>; <a href="https://www.teikyo-u.ac.jp/en/topics/2026/0226">Teikyo — TAEP since 2014, courses entirely in English</a>; <a href="https://www.teikyo-u.ac.jp/en/faculties/economy_d/i_economy">Department of International Economy (Hachioji)</a>.</p>
+<p>Progress: <span id="progress">0</span> topics ticked. <button id="reset">Reset</button></p>
+</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
