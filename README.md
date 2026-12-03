@@ -1,9 +1,9 @@
-# Teikyo University exchange: NUOL selection exam study guide
+# Teikyo University exchange: NUOL selection exam learning materials
 
 Study guide for the NUOL Faculty of Economics & Business Management selection exam (7 Dec 2026) for the Teikyo University Asia Exchange Program (TAEP), academic year 2027–2028.
 
 **Live site:** see the GitHub Pages link in the repo's About section.
 
-Covers the four subjects named in the faculty letter (General Economics, Econometrics, Mathematics, Statistics) plus English and interview prep, a 4-day plan, a timed mock exam with answers, and a one-page formula sheet. Progress checkboxes are saved in your browser.
+Lessons covering the four subjects named in the faculty letter (General Economics, Econometrics, Mathematics, Statistics) plus English and interview prep, a 4-day plan, a timed mock exam with answers, and a one-page formula sheet. Each lesson explains the idea before the worked examples; a progress bar tracks lessons learned (saved in your browser).
 
 Files: `index.html` (content), `style.css`, `app.js`.

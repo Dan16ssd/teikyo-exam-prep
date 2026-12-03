@@ -1,10 +1,18 @@
 (function(){
   var KEY='teikyo-prep-v1', saved={};
   try{saved=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-  var boxes=document.querySelectorAll('input[data-k]');
+  var boxes=[].slice.call(document.querySelectorAll('input[data-k]'));
   function update(){
-    var n=0;boxes.forEach(function(b){if(b.checked)n++});
-    document.getElementById('progress').textContent=n+' / '+boxes.length;
+    var done=boxes.filter(function(b){return b.checked}).length, pct=Math.round(done/boxes.length*100);
+    document.getElementById('pbar-fill').style.width=pct+'%';
+    document.getElementById('pbar-text').textContent=pct+'% · '+done+' / '+boxes.length+' lessons';
+    document.getElementById('progress').textContent=done+' / '+boxes.length;
+    document.querySelectorAll('#toc a[data-u]').forEach(function(a){
+      var u=boxes.filter(function(b){return b.dataset.k[0]===a.dataset.u});
+      var d=u.filter(function(b){return b.checked}).length;
+      a.querySelector('.mini b').style.width=(u.length?d/u.length*100:0)+'%';
+      a.title=d+' / '+u.length+' lessons learned';
+    });
   }
   boxes.forEach(function(b){
     b.checked=!!saved[b.dataset.k];

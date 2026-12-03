@@ -36,3 +36,13 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-si
 button{font:inherit;padding:2px 10px;cursor:pointer}
 @media(max-width:860px){#toc{position:static;width:auto;height:auto;border-right:0;border-bottom:1px solid var(--line)}#toc a{display:inline-block}main{margin-left:0;padding:20px}.grid{grid-template-columns:1fr}}
 @media print{#toc,footer button{display:none}main{margin:0}details{display:block}details>*{display:block}}
+/* lessons + progress */
+.learn{background:#fff8e7;border:1px solid #f0dfb0;border-radius:8px;padding:12px 16px;margin:10px 0 14px}
+.learn .tag{display:block;font:700 11px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9a6a00;margin-bottom:4px}
+#pbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;background:var(--bg);padding:10px 0;margin:-10px 0 10px;border-bottom:1px solid var(--line);font:600 14px system-ui,sans-serif}
+.pbar-track{flex:1;height:12px;background:var(--line);border-radius:99px;overflow:hidden}
+#pbar-fill{height:100%;width:0;background:linear-gradient(90deg,#b4232c,#e0782f);border-radius:99px;transition:width .4s}
+#pbar-text{min-width:150px;text-align:right}
+.mini{display:block;height:4px;background:var(--line);border-radius:99px;margin-top:4px;overflow:hidden}
+.mini b{display:block;height:100%;width:0;background:var(--accent);transition:width .4s}
+h3:has(input:checked) label{color:#2e7d32}
