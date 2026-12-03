@@ -17,6 +17,12 @@ math: { name: "Set 1 · Mathematics", q: [
 ["1,000,000 kip at 10% per year compounded for 3 years becomes:", ["1,331,000","1,300,000","1,330,000","1,210,000"], "1,000,000 × 1.1³ = 1,331,000."],
 ["If ln Y rises by 0.05, Y has risen by approximately:", ["5%","0.05%","50%","0.5%"], "A change in ln is approximately the proportional change: 0.05 ≈ 5%."],
 ["At a stationary point f'(x) = 0 and f''(x) < 0. The point is a:", ["Maximum","Minimum","Point of inflection","Cannot tell"], "A negative second derivative means the slope is falling, so it is a hill top."],
+["Gaussian elimination: which is NOT an allowed row operation?", ["Multiply a row by 0","Swap two rows","Multiply a row by 5","Add 2 × Row 1 to Row 3"], "Multiplying by 0 destroys an equation. Only non-zero multiples are allowed."],
+["After elimination the last row is [0 0 0 | 4]. The system has:", ["No solution","Infinitely many solutions","Exactly one solution","z = 4"], "The row says 0 = 4, which is impossible, so the system is inconsistent."],
+["After elimination the last row is [0 0 0 | 0] and the other rows have pivots. The system has:", ["Infinitely many solutions","No solution","Exactly one solution","Only the zero solution"], "One equation was a combination of the others, so one variable is free."],
+["Row 1 = [2 1 | 5], Row 2 = [6 4 | 19]. To make a zero below the pivot 2, use:", ["R₂ → R₂ − 3R₁","R₂ → R₂ + 3R₁","R₂ → R₂ − 2R₁","R₂ → R₂ − 6R₁"], "k = (number to remove) ÷ (pivot) = 6 ÷ 2 = 3, so subtract 3 × Row 1."],
+["Echelon form: Row 2 = [0 1 −1 | 1], Row 3 = [0 0 2 | 8]. Then y = ?", ["5","3","4","9"], "Row 3: 2z = 8 → z = 4. Row 2: y − 4 = 1 → y = 5."],
+["Gauss–Jordan finds A⁻¹ by row-reducing:", ["[A | I] until it becomes [I | A⁻¹]","[I | A] until it becomes [A | I]","A until all entries are 1","A into a diagonal of zeros"], "The same row operations that turn A into I turn I into A⁻¹."],
 ["The Lagrange multiplier λ in a utility problem measures:", ["Marginal utility of income","Total utility","The price ratio","Marginal rate of substitution"], "λ = how much the maximum utility rises if the budget rises by one unit."],
 ]},
 stats: { name: "Set 2 · Statistics", q: [

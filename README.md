@@ -8,4 +8,4 @@ Lessons covering the four subjects named in the faculty letter (General Economic
 
 Language: EN / ພາສາລາວ toggle in the top bar (Lao explanations; formulas, numbers and test questions stay in English, as the exam is in English).
 
-Pages: `index.html` (lessons with progress bar), `formulas.html` (visual formula explainer with interactive diagrams), `tests.html` (practice tests, mixed mock, unlimited number drill). Supporting files: `style.css`, `app.js`, `formulas.js`, `bank.js`, `tests.js`.
+Pages: `index.html` (lessons with progress bar), `formulas.html` (visual formula explainer with interactive diagrams), `tests.html` (practice tests, mixed mock, unlimited number drill). Supporting files: `style.css`, `app.js`, `lang.js`, `formulas.js`, `ge-core.js` (exact-fraction Gaussian elimination), `ge.js`, `bank.js`, `tests.js`. Every worked solution is shown as numbered visual steps.

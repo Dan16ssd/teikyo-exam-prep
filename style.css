@@ -109,3 +109,27 @@ body.lo{font-family:"Noto Sans Lao","Phetsarath OT","Saysettha OT","Leelawadee U
 body.lo .en{display:none!important}
 body:not(.lo) .lo{display:none!important}
 .langbtn{margin-left:14px;background:#e0782f;color:#fff;border:0;border-radius:6px;padding:6px 14px;font:700 14px "Noto Sans Lao",system-ui,sans-serif;cursor:pointer}
+/* step-by-step solutions */
+.ex details>summary{display:inline-block;background:var(--ink);color:#fff;border-radius:6px;padding:5px 12px;margin-top:4px;list-style:none}
+.ex details>summary::-webkit-details-marker{display:none}
+.ex details[open]>summary{background:var(--accent)}
+.sol{margin-top:10px}
+ol.steps{list-style:none;counter-reset:st;margin:0;padding:0}
+ol.steps>li{counter-increment:st;position:relative;padding:0 0 14px 44px;margin:0}
+ol.steps>li::before{content:counter(st);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font:700 14px/28px system-ui,sans-serif;text-align:center}
+ol.steps>li:not(:last-child)::after{content:"";position:absolute;left:13px;top:30px;bottom:2px;width:2px;background:var(--line)}
+.st{font:600 14px system-ui,sans-serif;color:var(--ink);padding-top:4px}
+body.lo .st{font-family:"Noto Sans Lao",system-ui,sans-serif}
+.sb{background:#fafbfd;border:1px solid var(--line);border-radius:8px;padding:6px 12px;margin-top:6px;overflow-x:auto;font-size:.97rem}
+.sb .katex-display{margin:.4em 0}
+.final{background:#eaf6ec;border:2px solid #2e7d32;border-radius:8px;padding:10px 14px;margin-left:44px;font-weight:600}
+.final .fl{display:inline-block;background:#2e7d32;color:#fff;border-radius:4px;padding:1px 8px;margin-right:8px;font:700 12px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+body.lo .final .fl{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:none}
+.ops td,.ops th{vertical-align:middle}
+.mock details>summary{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:3px 10px;margin-top:6px;color:var(--accent);list-style:none}
+.mock .sol{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 12px 4px}
+/* GE stepper */
+.ge-box .bar button{margin-right:6px}
+.ge-sys{font-size:1.05rem}
+.ge-steps li .sb{background:#fff}
+.drill ol.steps{margin-top:10px}
