@@ -2,7 +2,17 @@
   var KEY='teikyo-prep-v1', saved={};
   try{saved=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
   var boxes=[].slice.call(document.querySelectorAll('input[data-k]'));
+  // sidebar: list every lesson under its section
+  [].forEach.call(document.querySelectorAll('#toc a[data-u]'),function(link){
+    var sub=document.createElement('div');sub.className='sub';
+    [].forEach.call(document.querySelectorAll('input[data-k^="'+link.dataset.u+'"]'),function(b){
+      var h=b.closest('h3'),sp=h.querySelector('span[data-lo]'),x=document.createElement('a');
+      x.href='#'+h.id;x.dataset.k=b.dataset.k;
+      x.innerHTML='<span data-lo="'+sp.getAttribute('data-lo').replace(/"/g,'&quot;')+'">'+(sp.dataset.en||sp.innerHTML)+'</span>';
+      sub.appendChild(x)});
+    link.parentNode.insertBefore(sub,link.nextSibling)});
   function update(){
+    boxes.forEach(function(b){var x=document.querySelector('#toc .sub a[data-k="'+b.dataset.k+'"]');if(x)x.classList.toggle('ok',b.checked)});
     var done=boxes.filter(function(b){return b.checked}).length, pct=Math.round(done/boxes.length*100);
     document.getElementById('pbar-fill').style.width=pct+'%';
     document.getElementById('pbar-text').textContent=pct+'% · '+done+' / '+boxes.length+(window.T?T(' lessons',' ບົດຮຽນ'):' lessons');

@@ -133,3 +133,13 @@ body.lo .final .fl{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transfo
 .ge-sys{font-size:1.05rem}
 .ge-steps li .sb{background:#fff}
 .drill ol.steps{margin-top:10px}
+/* lesson sub-menu + links */
+#toc .sub{margin:0 0 6px 10px;border-left:2px solid var(--line);padding-left:6px}
+#toc .sub a{font-size:12.5px;padding:3px 6px;color:var(--muted)}
+#toc .sub a.ok{color:#2e7d32}
+#toc .sub a.ok::before{content:"✓ ";font-weight:700}
+.plan a,.pagenote a{color:#1f5fbf;font-weight:600}
+.pagenote{background:#eef4fd;border:1px solid #c9dcf5;border-radius:8px;padding:8px 12px;font:14px system-ui,sans-serif}
+body.lo .pagenote{font-family:"Noto Sans Lao",system-ui,sans-serif}
+h3[id^="L-"]{scroll-margin-top:110px}
+@media(max-width:860px){#toc .sub{display:none}}
