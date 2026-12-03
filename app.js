@@ -21,7 +21,7 @@
   document.getElementById('reset').onclick=function(){saved={};localStorage.removeItem(KEY);boxes.forEach(function(b){b.checked=false});update()};
   update();
   document.addEventListener('langchange',function(){update();cd()});
-  function cd(){var exam=new Date('2026-12-07T08:00:00+07:00'), d=Math.ceil((exam-new Date())/864e5), lo=window.LANG&&LANG()==='lo';
+  function cd(){var now=new Date(Date.now()+7*36e5), today=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()), d=Math.round((Date.UTC(2026,11,7)-today)/864e5), lo=window.LANG&&LANG()==='lo';
   document.getElementById('countdown').textContent=d>0?(lo?'ອີກ '+d+' ມື້ ຮອດມື້ສອບເສັງ':d+' day'+(d>1?'s':'')+' to the exam'):(d===0?(lo?'ມື້ສອບເສັງ. ໂຊກດີ!':'Exam day. Good luck!'):(lo?'ສອບເສັງແລ້ວ':'Exam done'));}
   cd();
 })();
