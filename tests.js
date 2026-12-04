@@ -9,18 +9,24 @@ function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 var $=function(id){return document.getElementById(id)};
 var B=window.BANK, keys=Object.keys(B);
 var SETLO={math:'ຊຸດ 1 · ຄະນິດສາດ',stats:'ຊຸດ 2 · ສະຖິຕິ',metrics:'ຊຸດ 3 · ເສດຖະມິຕິ',micro:'ຊຸດ 4 · ເສດຖະສາດຈຸລະພາກ',macro:'ຊຸດ 5 · ເສດຖະສາດມະຫາພາກ',english:'ຊຸດ 6 · ພາສາອັງກິດສໍາລັບເສດຖະສາດ'};
-function setName(k){return k==='mixed'?T('Mixed mock test','ບົດສອບເສັງທົດລອງແບບປະສົມ'):T(B[k].name,SETLO[k])}
+var PAPERS=['p1','p2','p3','p4','p5'];
+function paperQs(k){var n=+k.slice(1)-1,qs=[];keys.forEach(function(x){B[x].q.forEach(function(q,i){if(i%5===n)qs.push(q)})});return qs}
+function setName(k){if(/^p\d$/.test(k))return T('Exam paper '+k.slice(1),'ຊຸດສອບເສັງ '+k.slice(1));return k==='mixed'?T('Mixed mock test','ບົດສອບເສັງທົດລອງແບບປະສົມ'):T(B[k].name,SETLO[k])}
 
 /* ---------- progress + set cards ---------- */
 function renderHome(){
   var passed=keys.filter(function(k){return store[k]&&store[k].best>=80}).length;
-  var total=keys.length+1; // + mixed test
+  var total=keys.length+1+PAPERS.length; // + mixed test + fixed papers
   if(store.mixed&&store.mixed.best>=80)passed++;
+  PAPERS.forEach(function(k){if(store[k]&&store[k].best>=80)passed++});
   var pct=Math.round(passed/total*100);
   $('pbar-fill').style.width=pct+'%';
   $('pbar-text').textContent=passed+' / '+total+T(' tests passed (≥ 80%)',' ບົດທົດສອບທີ່ຜ່ານ (≥ 80%)');
   var drills=store.drill||{right:0,tries:0};
   var html='';
+  html+='<h3 class="cardgrp">'+T('Full exam papers: all subjects mixed, fixed questions (no overlap between papers)','ຊຸດສອບເສັງເຕັມ: ທຸກວິຊາປະສົມ, ຄໍາຖາມຄົງທີ່ (ບໍ່ຊໍ້າກັນລະຫວ່າງຊຸດ)')+'</h3>';
+  PAPERS.forEach(function(k){html+=card(k,setName(k),paperQs(k).length+T(' questions · about 30 min',' ຂໍ້ · ປະມານ 30 ນາທີ'),store[k])});
+  html+='<h3 class="cardgrp">'+T('Practice by subject','ຝຶກຕາມວິຊາ')+'</h3>';
   keys.forEach(function(k){html+=card(k,setName(k),B[k].q.length+T(' questions',' ຂໍ້'),store[k])});
   html+=card('mixed',setName('mixed'),T('20 random questions from all sets. New test every time.','ສຸ່ມ 20 ຂໍ້ຈາກທຸກຊຸດ. ບົດໃໝ່ທຸກເທື່ອ.'),store.mixed);
   html+='<div class="card" data-go="drill"><h3>'+T('Number drill','ແບບຝຶກຄິດໄລ່')+'</h3><p>'+T('Unlimited calculation problems with fresh numbers every time.','ໂຈດຄິດໄລ່ບໍ່ມີວັນໝົດ, ຕົວເລກໃໝ່ທຸກເທື່ອ.')+'</p><p class="score">'+T(drills.right+' correct of '+drills.tries+' tried','ຖືກ '+drills.right+' ຈາກ '+drills.tries+' ຂໍ້')+'</p><button>'+T('Start drill','ເລີ່ມຝຶກ')+'</button></div>';
@@ -38,6 +44,7 @@ var cur=null;
 function startTest(k){
   var qs;
   if(k==='mixed'){qs=[];keys.forEach(function(x){B[x].q.forEach(function(q){qs.push(q)})});qs=shuffle(qs).slice(0,20)}
+  else if(/^p\d$/.test(k))qs=shuffle(paperQs(k));
   else qs=shuffle(B[k].q);
   cur={k:k,qs:qs.map(function(q){return {q:q[0],correct:q[1][0],opts:shuffle(q[1]),why:q[2]}})};
   var h='<h2>'+esc(setName(k))+'</h2><p class="muted">'+T('Answer every question, then press <strong>Mark my test</strong>. Options are shuffled each attempt.','ຕອບທຸກຂໍ້ ແລ້ວກົດ <strong>ກວດຄະແນນ</strong>. ຕົວເລືອກຖືກສັບປ່ຽນທຸກເທື່ອ.')+'</p><ol class="quiz">';

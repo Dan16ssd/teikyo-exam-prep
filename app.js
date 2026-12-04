@@ -35,3 +35,13 @@
   document.getElementById('countdown').textContent=d>0?(lo?'ອີກ '+d+' ມື້ ຮອດມື້ສອບເສັງ':d+' day'+(d>1?'s':'')+' to the exam'):(d===0?(lo?'ມື້ສອບເສັງ. ໂຊກດີ!':'Exam day. Good luck!'):(lo?'ສອບເສັງແລ້ວ':'Exam done'));}
   cd();
 })();
+
+// mock exam tabs (A / B / C)
+(function(){
+  var tabs=document.getElementById('mtabs'); if(!tabs) return;
+  tabs.addEventListener('click',function(ev){
+    var b=ev.target.closest('button[data-set]'); if(!b) return;
+    tabs.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+    document.querySelectorAll('ol.mock[data-set]').forEach(function(o){o.hidden=o.dataset.set!==b.dataset.set});
+  });
+})();
