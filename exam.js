@@ -30,12 +30,27 @@ function renderHome(){
   }).join('');
   $('pbar-fill').style.width=Math.round(done/E.length*100)+'%';
   $('pbar-text').textContent=done+' / '+E.length+T(' papers completed',' ຊຸດທີ່ເຮັດສໍາເລັດ');
+  renderMap();
+}
+function renderMap(){
+  var M=window.EXAM_MAP||[]; if(!M.length)return;
+  var h='';
+  [['math',T('Mathematics','ຄະນິດສາດ')],['stats',T('Statistics','ສະຖິຕິ')]].forEach(function(g){
+    h+='<tr><th colspan="2">'+g[1]+'</th></tr>';
+    M.filter(function(m){return m.sec===g[0]}).forEach(function(m){
+      h+='<tr><td>'+esc(T(m.en,m.lo))+'</td><td>'+m.hits.map(function(x){
+        var p=E[x[0]], s=store[p.id], d=s&&s.done&&s.done[m.sec];
+        return '<button class="xjump'+(d?' xdone':'')+'" data-i="'+x[0]+'" data-sec="'+m.sec+'" data-q="'+x[1]+'" title="'+esc(p[m.sec][x[1]].title)+'">'+T('Paper ','ຊຸດ ')+(x[0]+1)+' · '+T('Q','ຂໍ້ ')+(x[1]+1)+(d?' ✓':'')+'</button>'}).join(' ')+'</td></tr>';
+    });
+  });
+  $('xmap').innerHTML='<table class="fmtt xmapt">'+h+'</table>';
 }
 $('cards').addEventListener('click',function(ev){var b=ev.target.closest('button[data-i]');if(b)openPaper(+b.dataset.i)});
+$('xmap').addEventListener('click',function(ev){var b=ev.target.closest('button[data-i]');if(b)openPaper(+b.dataset.i,b.dataset.sec,+b.dataset.q)});
 $('resetX').addEventListener('click',function(){store={};save();renderHome()});
 
 /* ---------- paper ---------- */
-function openPaper(i){cur=E[i];sec='math';$('home').hidden=true;$('stage').hidden=false;startTimer();renderPaper();window.scrollTo(0,0)}
+function openPaper(i,sc,qi){cur=E[i];sec=sc||'math';$('home').hidden=true;$('stage').hidden=false;startTimer();renderPaper();var el=qi!=null&&document.getElementById('xq'+qi);if(el)el.scrollIntoView();else window.scrollTo(0,0)}
 function startTimer(){stopTimer();timer=setInterval(function(){var s=st();s.t=(s.t||0)+1;if(s.t%10===0)save();var c=$('xclock');if(c)c.textContent=fmt(s.t)},1000)}
 function stopTimer(){if(timer)clearInterval(timer);timer=null;save()}
 function fmt(t){var h=Math.floor(t/3600),m=Math.floor(t/60)%60,s=t%60;return (h?h+':':'')+(m<10&&h?'0':'')+m+':'+(s<10?'0':'')+s}
@@ -74,7 +89,7 @@ $('stage').addEventListener('change',function(ev){
 function renderProblems(){
   var s=st(), done=s.done[sec], qs=cur[sec], h='';
   qs.forEach(function(q,qi){
-    h+='<div class="xq"><div class="xqh"><span class="exn">'+T('Problem ','ໂຈດ ')+(qi+1)+'</span> <strong>'+esc(q.title)+'</strong> <span class="course">'+esc(q.topic)+'</span></div><p class="xstory">'+esc(q.story)+'</p><ol class="xparts">';
+    h+='<div class="xq" id="xq'+qi+'"><div class="xqh"><span class="exn">'+T('Problem ','ໂຈດ ')+(qi+1)+'</span> <strong>'+esc(q.title)+'</strong> <span class="course">'+esc(q.topic)+'</span></div><p class="xstory">'+esc(q.story)+'</p><ol class="xparts">';
     q.parts.forEach(function(p,pi){
       var k=sec+qi+'-'+pi, v=s.ans[k]||'', mark='';
       if(done){var good=ok(num(v),p);mark='<span class="'+(good?'xok':'xbad')+'">'+(good?'✓':'✗ '+T('answer: ','ຄໍາຕອບ: ')+p.ans.toLocaleString('en-US'))+'</span>'}
