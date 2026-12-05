@@ -186,3 +186,8 @@ body.wide main.rd-main{max-width:1280px}
 .model.letter{background:#fff;border:1px solid var(--line);border-left:4px solid #1f8a4c;padding:16px 22px}
 .model.letter p{line-height:1.7}
 .sptable{font-size:.92rem;margin:8px 0}
+.model.essay{background:#fff;border:1px solid var(--line);border-left:4px solid #1f8a4c;padding:14px 20px}
+.model.essay p{line-height:1.75;margin:.6em 0}
+.pk{display:block;font:700 10.5px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1f6e3e;margin-bottom:2px}
+body.lo .pk{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:none;font-size:12px}
+.etype{display:inline-block;font:600 11px system-ui,sans-serif;background:#e8eef8;color:#1f5fbf;border-radius:4px;padding:1px 7px;margin-right:4px;vertical-align:1px}
