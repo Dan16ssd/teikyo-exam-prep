@@ -74,11 +74,13 @@ function distract(c,pool,key){
   same.slice(0,2).concat(rest).forEach(function(x){if(out.length<3&&!seen[x[key]]){seen[x[key]]=1;out.push(x)}});
   return out;
 }
+function leaks(c){var u=c.u.toLowerCase();return c.n.toLowerCase().replace(/[^a-z\s]/g,' ').split(/\s+/).some(function(w){return w.length>3&&['test','rule','form','line','curve','value','rate','formula','with','from','each','mean','means'].indexOf(w)<0&&u.indexOf(w.slice(0,5))>=0})}
 function makeQuiz(n,ids){
   var pool=inDeck(deck), deckPool=pool;
   var src=ids?C.filter(function(c){return ids.indexOf(c.id)>=0}):shuffle(pool).slice(0,n);
   var qs=src.map(function(c){
     var dp=inDeck(c.d), type=['nf','fn','uf','un'][Math.floor(Math.random()*4)];
+    if(type[0]==='u'&&leaks(c))type=type==='uf'?'nf':'fn';
     var key=(type==='nf'||type==='uf')?'f':'n';
     var opts=shuffle([c].concat(distract(c,dp,key)));
     return {c:c.id,type:type,opts:opts.map(function(o){return o.id}),pick:null};
