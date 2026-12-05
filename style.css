@@ -212,3 +212,19 @@ body.lo .exh{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:non
 .keybox p{margin:.35rem 0}.keybox table{border-collapse:collapse;margin:.4rem 0}.keybox th,.keybox td{border:1px solid #d9e1ef;padding:.25rem .6rem;text-align:left}
 .course{display:inline-block;font-size:.68rem;font-weight:600;background:#e8f1e4;color:#2f6b2a;border-radius:99px;padding:.1rem .5rem;vertical-align:middle;margin-left:.3rem}
 .coursebanner{margin-top:1.6rem}
+/* exam papers (real format) */
+.xhead{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:.4rem 0 .8rem}.xhead strong{font-size:1.15rem}.xhead .clock{margin-left:auto}
+.xtabs small{opacity:.75;font-weight:600}
+.xq{border:1px solid #e3e0d8;border-radius:10px;padding:.9rem 1.1rem;margin:1rem 0;background:#fff}
+.xqh{margin-bottom:.4rem}.xstory{font-size:1.02rem;line-height:1.6;background:#faf8f3;border-left:4px solid #c9a227;padding:.6rem .9rem;border-radius:6px}
+.xparts{padding-left:1.2rem}.xparts li{margin:.55rem 0;list-style:none}.xpl{font-weight:700;margin-right:.3rem}
+.xin{margin-top:.3rem}.xin input{width:11rem;padding:5px 8px;border:1px solid #bbb;border-radius:6px;font:inherit}
+.xok{color:#2f6b2a;font-weight:600;margin:.3rem 0}.xbad{color:#b4232c;font-weight:600;margin:.3rem 0}
+#xessay{width:100%;box-sizing:border-box;font:inherit;line-height:1.6;padding:.7rem;border:1px solid #bbb;border-radius:8px}
+.xwc{font-weight:700;padding:2px 10px;border-radius:99px}.xwc.low{background:#fdecea;color:#b4232c}.xwc.good{background:#e8f1e4;color:#2f6b2a}.xwc.high{background:#fff4d6;color:#8a6100}
+.xrub{list-style:none;padding:0}.xrub li{margin:.3rem 0}
+.xread{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+.xpass{max-height:80vh;overflow:auto;border:1px solid #e3e0d8;border-radius:10px;padding:.8rem 1rem;background:#fff;position:sticky;top:10px;line-height:1.65}
+.xpass .rd-n{display:inline-block;font-weight:700;color:#2d5aa0;margin-right:.3rem}
+.xrq ol li{margin:.7rem 0}.xmc label{display:block;margin:.2rem 0}
+@media(max-width:820px){.xread{grid-template-columns:1fr}.xpass{position:static;max-height:none}}
