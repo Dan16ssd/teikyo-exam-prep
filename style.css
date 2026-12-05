@@ -198,3 +198,12 @@ body.lo .pk{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:none
 .wpt{background:#fafaf7;border-left:3px solid #c9b98f;padding:8px 12px;line-height:1.7;margin:6px 0}
 .wpq{margin:6px 0 6px 22px}
 .wdict td{font-size:.93rem}
+/* worked examples */
+.exs{border:1px solid #d5deec;border-radius:10px;background:#f7f9fc;padding:10px 14px;margin:14px 0 22px}
+.exh{font:700 12px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1f5fbf;margin-bottom:4px}
+body.lo .exh{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:none;letter-spacing:0;font-size:13px}
+.ex{border-top:1px solid #e3e8f1;padding:8px 0}
+.ex:first-of-type{border-top:0}
+.exq{margin:0 0 4px;line-height:1.6}
+.exn{display:inline-block;background:#1f5fbf;color:#fff;border-radius:4px;padding:0 7px;font:700 11px system-ui,sans-serif;margin-right:4px;vertical-align:1px}
+.vocex li{margin:4px 0;line-height:1.55}
