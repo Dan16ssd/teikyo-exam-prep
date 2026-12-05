@@ -233,3 +233,30 @@ body.lo .exh{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:non
 .xmapt th{text-align:left;background:var(--soft,#f3f1ea)}
 .xjump{font-size:.82rem;padding:.2rem .5rem;margin:.1rem 0}
 .xjump.xdone{opacity:.7}
+/* flashcards */
+#decks button small,#modes button small{opacity:.65}
+.fc-opts{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;font-size:.9rem;margin:10px 0}
+.fc-meta{margin:8px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.fc{min-height:240px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.06);padding:26px 22px 14px;cursor:pointer;display:flex;flex-direction:column;justify-content:center;text-align:center;transition:background .2s}
+.fc.flip{background:#fffdf6;border-color:#e8d9a8;text-align:left}
+.fc:focus{outline:2px solid var(--accent)}
+.fc-n{font-size:1.45rem;font-weight:700;font-family:system-ui,sans-serif}
+.fc-sub{color:var(--muted);font-size:.95rem;margin-top:2px}
+.fc-f{font-size:1.15rem;overflow-x:auto;margin:8px 0}
+.fc-q{color:var(--muted);font-style:italic;margin:10px 0 0}
+.fc-s{margin:6px 0;font-size:.95rem}
+.fc-hint{color:var(--muted);font-size:.8rem;margin-top:10px;text-align:center}
+.fc-btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.fc-btns .good,.qz-exp.good{background:#e8f6ec;border-color:#7cc18e}
+.fc-btns .bad,.qz-exp.bad{background:#fdecec;border-color:#e09a9a}
+.qz{border:1px solid var(--line);border-radius:14px;background:#fff;padding:18px}
+.qz-q{font-size:1.1rem;margin-bottom:12px}
+.qz-opts{display:grid;gap:8px}
+.qz-o{display:flex;align-items:center;gap:10px;text-align:left;width:100%;padding:8px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow-x:auto;color:var(--ink)}
+.qz-o:hover:not([disabled]){background:var(--soft)}
+.qz-o.ok{background:#e8f6ec;border-color:#38a15a}
+.qz-o.no{background:#fdecec;border-color:#c94a4a}
+.qz-k{flex:none;width:1.6em;height:1.6em;border-radius:50%;background:var(--soft);display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+.qz-exp{border:1px solid;border-radius:10px;padding:10px 14px;margin-top:12px;overflow-x:auto}
+.qz-rev{display:grid;gap:8px}
+.qz-ri{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;overflow-x:auto}
