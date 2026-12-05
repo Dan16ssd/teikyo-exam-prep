@@ -162,3 +162,11 @@ body.lo .lgh{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:non
 .mtabs .mtlink{align-self:center;margin-left:6px;font-size:.9rem}
 ol.mock[hidden]{display:none}
 .cardgrp{grid-column:1/-1;margin:14px 0 0;font-size:1rem;color:var(--ink)}
+/* model answers */
+.model{border-left:4px solid #1f8a4c;background:#f1f8f3;border-radius:0 8px 8px 0;padding:10px 14px;margin:10px 0}
+.model .mh{font:700 11px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1f6e3e;margin-bottom:6px}
+body.lo .model .mh{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:none;letter-spacing:0;font-size:13px}
+.model .mw{color:var(--muted);text-transform:none;letter-spacing:0;font-weight:500}
+.model p{margin:.45em 0;line-height:1.6}
+.model .pn{display:inline-block;min-width:26px;font-weight:700;color:#1f6e3e}
+.tipline{color:var(--muted);font-size:.93rem}
