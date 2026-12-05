@@ -7,7 +7,7 @@ function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(M
 var $=function(id){return document.getElementById(id)};
 var E=window.EXAM, R={}; (window.READ||[]).forEach(function(r){R[r.id]=r});
 var LET='ABCDEFGH', cur=null, sec='math', timer=null;
-var SECS=[['math','1 · Mathematics','1 · ຄະນິດສາດ',45],['stats','2 · Statistics','2 · ສະຖິຕິ',45],['essay','3 · English essay','3 · ບົດຂຽນພາສາອັງກິດ',40],['read','4 · Reading','4 · ການອ່ານ',30]];
+var SECS=[['math','1 · Mathematics','1 · ຄະນິດສາດ',50],['stats','2 · Statistics','2 · ສະຖິຕິ',45],['essay','3 · English essay','3 · ບົດຂຽນພາສາອັງກິດ',40],['read','4 · Reading','4 · ການອ່ານ',30]];
 var RUBRIC=[['Clear introduction with a thesis (your opinion) in the first paragraph','ບົດນໍາຊັດເຈນ ມີຄວາມຄິດເຫັນຂອງຕົນໃນວັກທໍາອິດ'],
  ['Each body paragraph has one main idea and a topic sentence','ແຕ່ລະວັກມີແນວຄິດຫຼັກດຽວ ແລະ ປະໂຫຍກຫົວຂໍ້'],
  ['At least one concrete example (Laos, a number, a real case)','ມີຕົວຢ່າງທີ່ຈະແຈ້ງຢ່າງໜ້ອຍໜຶ່ງ (ລາວ, ຕົວເລກ, ກໍລະນີຈິງ)'],
@@ -26,7 +26,7 @@ function renderHome(){
   $('cards').innerHTML=E.map(function(p,i){
     var s=store[p.id], sc=s&&s.score||{}, n=Object.keys(sc).length; if(n===4)done++;
     var line=SECS.map(function(x){var v=sc[x[0]];return T(x[1].slice(4),x[2].slice(4))+': '+(v?v[0]+'/'+v[1]:'–')}).join(' · ');
-    return '<div class="card'+(n===4?' done':'')+'"><h3>'+T(p.name,'ຊຸດສອບເສັງ '+(i+1))+'</h3><p>'+T('4 sections · 3 maths problems · 3 statistics problems · 1 essay · 1 reading passage','4 ພາກ · ຄະນິດ 3 ຂໍ້ · ສະຖິຕິ 3 ຂໍ້ · ບົດຂຽນ 1 · ການອ່ານ 1 ບົດ')+'</p><p class="score">'+line+'</p><button data-i="'+i+'">'+(s?T('Continue','ເຮັດຕໍ່'):T('Start paper','ເລີ່ມ'))+'</button></div>';
+    return '<div class="card'+(n===4?' done':'')+'"><h3>'+T(p.name,'ຊຸດສອບເສັງ '+(i+1))+'</h3><p>'+T('4 sections · 4 maths problems · 3 statistics problems · 1 essay · 1 reading passage','4 ພາກ · ຄະນິດ 4 ຂໍ້ · ສະຖິຕິ 3 ຂໍ້ · ບົດຂຽນ 1 · ການອ່ານ 1 ບົດ')+'</p><p class="score">'+line+'</p><button data-i="'+i+'">'+(s?T('Continue','ເຮັດຕໍ່'):T('Start paper','ເລີ່ມ'))+'</button></div>';
   }).join('');
   $('pbar-fill').style.width=Math.round(done/E.length*100)+'%';
   $('pbar-text').textContent=done+' / '+E.length+T(' papers completed',' ຊຸດທີ່ເຮັດສໍາເລັດ');
