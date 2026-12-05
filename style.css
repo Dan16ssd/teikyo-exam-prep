@@ -183,3 +183,6 @@ body.wide main.rd-main{max-width:1280px}
 .tfo{display:inline-block;margin-right:12px}
 @media (max-width:900px){.rd-wrap{grid-template-columns:1fr}.rd-text{position:static;max-height:none}}
 .callout.fmt{border-left-color:#1f8a4c;background:#f1f8f3}.fmtt{margin:8px 0;font-size:.93rem}.fmtt td:first-child{white-space:nowrap;font-weight:600}
+.model.letter{background:#fff;border:1px solid var(--line);border-left:4px solid #1f8a4c;padding:16px 22px}
+.model.letter p{line-height:1.7}
+.sptable{font-size:.92rem;margin:8px 0}
