@@ -271,3 +271,4 @@ body.lo .exh{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:non
 .lpmore{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px}.lpmore summary{cursor:pointer;font-weight:600}
 .lpmark{border-top:1px solid #cfe3d5;padding-top:8px;margin-top:12px}.lpmark input{width:64px;padding:3px 6px}
 .lpol{margin:.3em 0 .6em}.clock.late{color:#c62828}
+.stg{max-width:400px}

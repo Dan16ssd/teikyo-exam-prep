@@ -1,5 +1,6 @@
 (function(){
-var KEY='teikyo-lp-v1', store={};
+var C=window.PCFG||{key:'teikyo-lp-v1',course:['Mathematics for Business II — Final examination','ຄະນິດສາດທຸລະກິດ II — ສອບເສັງພາກຮຽນ'],chap:['Chapters 2–3: Linear Programming · The Simplex Method','ບົດທີ 2–3: ການວາງແຜນເສັ້ນຊື່ · ວິທີ Simplex'],instr:['Answer ALL SIX questions (three from each chapter). Total: 100 marks. Show all working: marks are awarded for method as well as the final answer. Time allowed: 90 minutes.','ຕອບທັງ 6 ຂໍ້ (ບົດລະ 3 ຂໍ້). ລວມ 100 ຄະແນນ. ສະແດງວິທີເຮັດທັງໝົດ: ໃຫ້ຄະແນນທັງວິທີ ແລະ ຄໍາຕອບສຸດທ້າຍ. ເວລາ 90 ນາທີ.'],secs:{A:['Section A — Chapter 2: Linear Programming (An Introduction)','ພາກ A — ບົດທີ 2: ການວາງແຜນເສັ້ນຊື່ (ບົດນໍາ)'],B:['Section B — Chapter 3: The Simplex Method','ພາກ B — ບົດທີ 3: ວິທີ Simplex']},cardline:['6 questions · 100 marks · 90 min','6 ຂໍ້ · 100 ຄະແນນ · 90 ນາທີ']};
+var KEY=C.key, store={};
 try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 function save(){localStorage.setItem(KEY,JSON.stringify(store))}
 var $=function(id){return document.getElementById(id)};
@@ -13,8 +14,8 @@ function renderHome(){
   stopTimer(); cur=null; $('stage').hidden=true; $('home').hidden=false;
   var done=0;
   $('cards').innerHTML=L.map(function(p,i){
-    var t=total(p), full=t&&t[1]===6; if(full)done++;
-    return '<div class="card'+(full?' done':'')+'"><h3>'+T(p.name,p.lo)+'</h3><p>'+T(p.sub,i?'ໂຄງສ້າງ ແລະ ຄວາມຍາກດຽວກັນ, ຕົວເລກໃໝ່':'ຂໍ້ສອບຈິງ ພ້ອມວິທີແກ້ທຸກຂັ້ນຕອນ')+'</p><p class="score">'+(t?T('Self-marked: ','ຄະແນນຕົນເອງ: ')+t[0]+' / 100 ('+t[1]+'/6 '+T('questions','ຂໍ້')+')':T('6 questions · 100 marks · 90 min','6 ຂໍ້ · 100 ຄະແນນ · 90 ນາທີ'))+'</p><button data-i="'+i+'">'+(store[p.id]?T('Continue','ເຮັດຕໍ່'):T('Open paper','ເປີດ'))+'</button></div>';
+    var t=total(p), full=t&&t[1]===p.qs.length; if(full)done++;
+    return '<div class="card'+(full?' done':'')+'"><h3>'+T(p.name,p.lo)+'</h3><p>'+T(p.sub,p.losub||(p.id==='past'?'ຂໍ້ສອບຈິງ ພ້ອມວິທີແກ້ທຸກຂັ້ນຕອນ':'ໂຄງສ້າງ ແລະ ຄວາມຍາກດຽວກັນ, ຕົວເລກໃໝ່'))+'</p><p class="score">'+(t?T('Self-marked: ','ຄະແນນຕົນເອງ: ')+t[0]+' / 100 ('+t[1]+'/'+p.qs.length+' '+T('questions','ຂໍ້')+')':T(C.cardline[0],C.cardline[1]))+'</p><button data-i="'+i+'">'+(store[p.id]?T('Continue','ເຮັດຕໍ່'):T('Open paper','ເປີດ'))+'</button></div>';
   }).join('');
   $('pbar-fill').style.width=Math.round(done/L.length*100)+'%';
   $('pbar-text').textContent=done+' / '+L.length+T(' papers self-marked',' ຊຸດທີ່ໃຫ້ຄະແນນແລ້ວ');
@@ -25,11 +26,11 @@ function stopTimer(){if(timer)clearInterval(timer);timer=null;save()}
 function renderPaper(){
   var p=cur, s=st(p), t=total(p);
   var h='<div class="xhead"><button id="lback">← '+T('All papers','ທຸກຊຸດ')+'</button><strong>'+T(p.name,p.lo)+'</strong><span class="clock">⏱ <span id="lclock">'+fmt(Math.max(0,5400-(s.t||0)))+'</span> <button id="ltime">'+(timer?T('Pause','ຢຸດ'):T('Start 90-min timer','ເລີ່ມຈັບເວລາ 90 ນາທີ'))+'</button></span></div>';
-  h+='<div class="lphead"><p><b>'+T('Mathematics for Business II — Final examination','ຄະນິດສາດທຸລະກິດ II — ສອບເສັງພາກຮຽນ')+'</b> · '+T('Chapters 2–3: Linear Programming · The Simplex Method','ບົດທີ 2–3: ການວາງແຜນເສັ້ນຊື່ · ວິທີ Simplex')+'</p><p>'+T('Answer ALL SIX questions (three from each chapter). Total: 100 marks. Show all working: marks are awarded for method as well as the final answer. Time allowed: 90 minutes.','ຕອບທັງ 6 ຂໍ້ (ບົດລະ 3 ຂໍ້). ລວມ 100 ຄະແນນ. ສະແດງວິທີເຮັດທັງໝົດ: ໃຫ້ຄະແນນທັງວິທີ ແລະ ຄໍາຕອບສຸດທ້າຍ. ເວລາ 90 ນາທີ.')+'</p>'
+  h+='<div class="lphead"><p><b>'+T(C.course[0],C.course[1])+'</b> · '+T(C.chap[0],C.chap[1])+'</p><p>'+T(C.instr[0],C.instr[1])+'</p>'+(p.tables?'<details class="lpmore" open><summary>'+T('Table values you may need','ຄ່າຈາກຕາຕະລາງທີ່ອາດຕ້ອງໃຊ້')+'</summary>'+p.tables+'</details>':'')
    +'<p><button id="lall">'+T('Show all model answers','ເບິ່ງຄໍາຕອບທັງໝົດ')+'</button> <button id="lnone">'+T('Hide all','ເຊື່ອງທັງໝົດ')+'</button> <span class="score" id="ltot">'+(t?T('Your marks: ','ຄະແນນຂອງທ່ານ: ')+t[0]+' / 100':'')+'</span></p></div>';
   var lastSec='';
   p.qs.forEach(function(q){
-    if(q.sec!==lastSec){lastSec=q.sec;h+='<h2>'+(q.sec==='A'?T('Section A — Chapter 2: Linear Programming (An Introduction)','ພາກ A — ບົດທີ 2: ການວາງແຜນເສັ້ນຊື່ (ບົດນໍາ)'):T('Section B — Chapter 3: The Simplex Method','ພາກ B — ບົດທີ 3: ວິທີ Simplex'))+'</h2>'}
+    if(q.sec!==lastSec){lastSec=q.sec;h+='<h2>'+T(C.secs[q.sec][0],C.secs[q.sec][1])+'</h2>'}
     var open=!!s.open[q.n], mk=s.m[q.n];
     h+='<div class="xq lpq" id="lq'+q.n+'"><div class="xqh"><b>'+T('Question ','ຂໍ້ ')+q.n+'. '+q.title+'</b> <span class="muted">['+q.marks+' '+T('marks','ຄະແນນ')+']</span></div>'+q.q
      +'<p><button class="lshow primary" data-q="'+q.n+'">'+(open?T('Hide model answer','ເຊື່ອງຄໍາຕອບ'):T('Show model answer','ເບິ່ງຄໍາຕອບຕົວແບບ'))+'</button></p>'
