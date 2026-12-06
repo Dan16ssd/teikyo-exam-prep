@@ -15,7 +15,7 @@ function renderHome(){
   var done=0;
   $('cards').innerHTML=L.map(function(p,i){
     var t=total(p), full=t&&t[1]===p.qs.length; if(full)done++;
-    return '<div class="card'+(full?' done':'')+'"><h3>'+T(p.name,p.lo)+'</h3><p>'+T(p.sub,p.losub||(p.id==='past'?'ຂໍ້ສອບຈິງ ພ້ອມວິທີແກ້ທຸກຂັ້ນຕອນ':'ໂຄງສ້າງ ແລະ ຄວາມຍາກດຽວກັນ, ຕົວເລກໃໝ່'))+'</p><p class="score">'+(t?T('Self-marked: ','ຄະແນນຕົນເອງ: ')+t[0]+' / 100 ('+t[1]+'/'+p.qs.length+' '+T('questions','ຂໍ້')+')':T((p.cardline||C.cardline)[0],(p.cardline||C.cardline)[1]))+'</p><button data-i="'+i+'">'+(store[p.id]?T('Continue','ເຮັດຕໍ່'):T('Open paper','ເປີດ'))+'</button></div>';
+    return '<div class="card'+(full?' done':'')+(p.real?' real':'')+'"><h3>'+T(p.name,p.lo)+'</h3><p>'+T(p.sub,p.losub||(p.id==='past'?'ຂໍ້ສອບຈິງ ພ້ອມວິທີແກ້ທຸກຂັ້ນຕອນ':'ໂຄງສ້າງ ແລະ ຄວາມຍາກດຽວກັນ, ຕົວເລກໃໝ່'))+'</p><p class="score">'+(t?T('Self-marked: ','ຄະແນນຕົນເອງ: ')+t[0]+' / 100 ('+t[1]+'/'+p.qs.length+' '+T('questions','ຂໍ້')+')':T((p.cardline||C.cardline)[0],(p.cardline||C.cardline)[1]))+'</p><button data-i="'+i+'">'+(store[p.id]?T('Continue','ເຮັດຕໍ່'):T('Open paper','ເປີດ'))+'</button></div>';
   }).join('');
   $('pbar-fill').style.width=Math.round(done/L.length*100)+'%';
   $('pbar-text').textContent=done+' / '+L.length+T(' papers self-marked',' ຊຸດທີ່ໃຫ້ຄະແນນແລ້ວ');
@@ -67,4 +67,5 @@ document.addEventListener('input',function(e){
 document.addEventListener('langchange',function(){if(cur){var y=window.scrollY;renderPaper();window.scrollTo(0,y)}else renderHome()});
 var h=location.hash.slice(1), k=L.map(function(p){return p.id}).indexOf(h);
 if(k>=0)open(k);else renderHome();
+window.addEventListener('hashchange',function(){var j=L.map(function(p){return p.id}).indexOf(location.hash.slice(1));if(j>=0)open(j)});
 })();
