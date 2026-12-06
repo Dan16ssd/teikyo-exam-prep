@@ -18,5 +18,6 @@
     var nav=document.querySelector('.topnav');
     if(nav){var b=document.createElement('button');b.id='langBtn';b.className='langbtn';b.onclick=function(){localStorage.setItem(KEY,LANG()==='lo'?'en':'lo');apply()};nav.appendChild(b)}
     apply();
+    if(nav){var on=nav.querySelector('a.on');if(on&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=Math.max(0,on.offsetLeft-(nav.clientWidth-on.offsetWidth)/2)}
   });
 })();
