@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LP &amp; Simplex Exam (past paper + 3 practice papers) — Teikyo Exchange Exam</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=1796559927">
+</head>
+<body class="wide">
+<div class="topnav"><a href="index.html" data-lo="ບົດຮຽນ">Lessons</a><a href="exam.html" data-lo="ຊຸດສອບເສັງ (ຮູບແບບຈິງ)">Exam papers</a><a href="lp.html" class="on" data-lo="LP ແລະ Simplex">LP &amp; Simplex</a><a href="flash.html" data-lo="ບັດສູດ">Flashcards</a><a href="formulas.html" data-lo="ອະທິບາຍສູດ">Formula explainer</a><a href="tests.html" data-lo="ແບບທົດສອບສັ້ນ">Quick quizzes</a><a href="reading.html" data-lo="ການອ່ານ">Reading</a></div>
+<main class="solo">
+<div id="pbar"><div class="pbar-track"><div id="pbar-fill"></div></div><span id="pbar-text"></span></div>
+<div id="home">
+<p class="kicker" data-lo="ຄະນິດສາດທຸລະກິດ II · ບົດທີ 2–3">Mathematics for Business II · Chapters 2–3</p>
+<h1 data-lo="ການວາງແຜນເສັ້ນຊື່ ແລະ ວິທີ Simplex">Linear Programming &amp; the Simplex Method</h1>
+<p class="lede" data-lo="ຂໍ້ສອບຈິງຂອງປີກ່ອນ ພ້ອມວິທີແກ້ເຕັມທຸກຂັ້ນຕອນ, ແລະ 3 ຊຸດຝຶກທີ່ມີໂຄງສ້າງດຽວກັນ (6 ຂໍ້, 100 ຄະແນນ, 90 ນາທີ). ຂຽນຄໍາຕອບໃສ່ເຈ້ຍກ່ອນ, ແລ້ວກົດ &lt;strong&gt;ເບິ່ງຄໍາຕອບຕົວແບບ&lt;/strong&gt; ເພື່ອກວດ ແລະ ໃຫ້ຄະແນນຕົນເອງ.">The previous year's real final examination with a complete step-by-step solution, plus 3 practice papers with exactly the same structure (6 questions, 100 marks, 90 minutes). Write your answers on paper first, then press <strong>Show model answer</strong> to check and give yourself marks.</p>
+<table class="fmtt"><tr><th data-lo="ຂໍ້">Question</th><th data-lo="ຫົວຂໍ້">Topic</th><th data-lo="ຄະແນນ">Marks</th></tr>
+<tr><td>A · Q1</td><td data-lo="ນິຍາມ ແລະ ອົງປະກອບຂອງແບບຈໍາລອງ LP">Definitions and parts of an LP model</td><td>10</td></tr>
+<tr><td>A · Q2</td><td data-lo="ສ້າງແບບຈໍາລອງ LP ຈາກໂຈດບັນຫາ">Formulate an LP from a word problem</td><td>15</td></tr>
+<tr><td>A · Q3</td><td data-lo="ວິທີກາຟ / ຈຸດມຸມ">Graphical (corner-point) method</td><td>25</td></tr>
+<tr><td>B · Q4</td><td data-lo="ຮູບແບບມາດຕະຖານ: slack, surplus, artificial">Standard form: slack, surplus, artificial</td><td>10</td></tr>
+<tr><td>B · Q5</td><td data-lo="ຕາຕະລາງ simplex ເລີ່ມຕົ້ນ, ອັດຕາສ່ວນ, pivot">Initial simplex tableau, ratio test, pivot</td><td>15</td></tr>
+<tr><td>B · Q6</td><td data-lo="ແກ້ simplex ຄົບຖ້ວນ">Complete simplex solution</td><td>25</td></tr></table>
+<div id="cards" class="cards"></div>
+<div class="callout fmt"><p><b data-lo="ຂັ້ນຕອນ simplex ທີ່ຕ້ອງຈື່">Simplex rules to remember</b></p>
+<ol><li data-lo="ຂຽນຮູບແບບມາດຕະຖານ: ເພີ່ມ slack ໃນແຕ່ລະ ≤ ແລະ ຂຽນ z − c₁x₁ − c₂x₂ = 0.">Standard form: add a slack to every ≤ and write z − c₁x₁ − c₂x₂ = 0.</li>
+<li data-lo="ຕົວແປເຂົ້າ: ຄ່າລົບຫຼາຍທີ່ສຸດໃນແຖວ z.">Entering variable: the most negative number in the z-row.</li>
+<li data-lo="ຕົວແປອອກ: ອັດຕາສ່ວນ RHS ÷ (ຄ່າບວກໃນຖັນເຂົ້າ) ທີ່ນ້ອຍທີ່ສຸດ. ຂ້າມຄ່າ 0 ຫຼື ລົບ.">Leaving variable: the smallest ratio RHS ÷ (positive entry of the entering column). Skip zero or negative entries.</li>
+<li data-lo="Pivot: ຫານແຖວ pivot ດ້ວຍ pivot, ແລ້ວເຮັດໃຫ້ຄ່າອື່ນໃນຖັນນັ້ນເປັນ 0 (ລວມແຖວ z).">Pivot: divide the pivot row by the pivot, then make every other entry of that column 0 (including the z-row).</li>
+<li data-lo="ຢຸດເມື່ອທຸກຄ່າໃນແຖວ z ≥ 0. ຕົວແປພື້ນຖານ = RHS, ຕົວແປອື່ນ = 0.">Stop when every z-row entry is ≥ 0. Basic variables = their RHS; all others = 0.</li></ol></div>
+<p><button id="resetL" data-lo="ລຶບຄະແນນທັງໝົດ">Reset all marks</button></p>
+</div>
+<div id="stage" hidden></div>
+</main>
+<script src="lang.js?v=1796559927"></script>
+<script src="lp-data.js?v=1796559927"></script>
+<script src="lp.js?v=1796559927"></script>
+</body>
+</html>

@@ -260,3 +260,14 @@ body.lo .exh{font-family:"Noto Sans Lao",system-ui,sans-serif;text-transform:non
 .qz-exp{border:1px solid;border-radius:10px;padding:10px 14px;margin-top:12px;overflow-x:auto}
 .qz-rev{display:grid;gap:8px}
 .qz-ri{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;overflow-x:auto}
+/* LP & simplex papers */
+.lphead{background:#faf8f3;border:1px solid var(--line);border-radius:8px;padding:.6rem 1rem;margin:12px 0}
+.lphead p{margin:.35em 0}
+.lpq .katex-display,.lpsol .katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 0}
+.lpgw{text-align:center;margin:8px 0}.lpg{width:100%;max-width:440px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.lpt td,.lpt th{padding:4px 10px}.lpt tr.best td{background:#e3f2e7;font-weight:700}.lpt td:first-child{font-weight:400}
+.lpans{display:inline-block;background:#fff;border:2px solid #1f8a4c;border-radius:8px;padding:6px 14px;margin:6px 0;font-weight:700}
+.lpth{font:700 13px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#1f6e3e;margin:16px 0 0;border-top:1px dashed #b9d8c3;padding-top:10px}
+.lpmore{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px}.lpmore summary{cursor:pointer;font-weight:600}
+.lpmark{border-top:1px solid #cfe3d5;padding-top:8px;margin-top:12px}.lpmark input{width:64px;padding:3px 6px}
+.lpol{margin:.3em 0 .6em}.clock.late{color:#c62828}
